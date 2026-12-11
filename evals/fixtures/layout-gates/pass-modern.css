@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; }
+.sheet { transition: opacity 200ms, display 200ms; transition-behavior: allow-discrete; }
+@supports (animation-timeline: view()) {
+  .reveal { animation: fade-in linear both; animation-timeline: view(); animation-range: entry; }
+}
+@keyframes fade-in { from { opacity: 0.6; } }
+@media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
+.archive { content-visibility: auto; contain-intrinsic-size: auto 600px; }
+.card-a.is-active { view-transition-name: gauge; }
+.card-b { view-transition-name: gauge-b; }

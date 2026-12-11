@@ -1,5 +1,5 @@
 /**
- * Design 27 v4.0.0 — Pure-JS WCAG 2.1 Contrast, APCA 0.0.98G-4g Perceptual Contrast, OKLCH & Suggested-Color Math
+ * Design 27 — Pure-JS WCAG 2.1 Contrast, APCA 0.0.98G-4g Perceptual Contrast, OKLCH & Suggested-Color Math
  */
 
 export function parseHex(hex) {
@@ -165,4 +165,21 @@ export function suggestContrastingHex(fg, bg, minRatio = 4.5, minLc = 0) {
     if (!best || Math.abs(far - L0) < best.dist) best = { dist: Math.abs(far - L0), rgb: at(far) };
   }
   return best ? rgbToHex(best.rgb) : null;
+}
+
+/**
+ * Hasler & Süsstrunk (2003) colourfulness M of an 8-bit RGBA buffer (alpha ignored).
+ * About 0 for greyscale, about 33 "fairly colourful", above 80 "extremely colourful". Advisory only (research N10).
+ */
+export function colourfulness(rgba) {
+  let n = 0, sRg = 0, sYb = 0, qRg = 0, qYb = 0;
+  for (let i = 0; i + 2 < rgba.length; i += 4) {
+    const rg = rgba[i] - rgba[i + 1];
+    const yb = 0.5 * (rgba[i] + rgba[i + 1]) - rgba[i + 2];
+    sRg += rg; sYb += yb; qRg += rg * rg; qYb += yb * yb; n += 1;
+  }
+  if (!n) return 0;
+  const mRg = sRg / n, mYb = sYb / n;
+  const vRg = Math.max(0, qRg / n - mRg * mRg), vYb = Math.max(0, qYb / n - mYb * mYb);
+  return Math.sqrt(vRg + vYb) + 0.3 * Math.sqrt(mRg * mRg + mYb * mYb);
 }

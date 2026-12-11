@@ -1,5 +1,5 @@
 /**
- * Design 27 v4.0.0 — Zero-Dependency SARIF 2.1.0 & GitHub Annotations Formatter
+ * Design 27 — Zero-Dependency SARIF 2.1.0 & GitHub Annotations Formatter
  */
 import crypto from "node:crypto";
 import path from "node:path";
@@ -23,8 +23,8 @@ export function buildSarif({ version, rules = [], findings = [], executionSucces
     ruleMap.set(r.id, {
       id: r.id,
       shortDescription: { text: r.message || r.id },
-      defaultConfiguration: { level: r.tier === "FLOOR" ? "error" : "warning" },
-      properties: { tags: ["design27", r.tier.toLowerCase(), r.medium || "all"] },
+      defaultConfiguration: { level: r.tier === "HARD" ? "error" : "warning" },
+      properties: { tags: ["design27", r.tier.toLowerCase(), r.speed] },
     });
   }
   for (const f of findings) {
@@ -32,8 +32,8 @@ export function buildSarif({ version, rules = [], findings = [], executionSucces
       ruleMap.set(f.rule, {
         id: f.rule,
         shortDescription: { text: f.message || f.rule },
-        defaultConfiguration: { level: f.tier === "FLOOR" ? "error" : "warning" },
-        properties: { tags: ["design27", (f.tier || "reflex").toLowerCase()] },
+        defaultConfiguration: { level: f.tier === "HARD" ? "error" : "warning" },
+        properties: { tags: ["design27", (f.tier || "soft").toLowerCase()] },
       });
     }
   }
@@ -56,7 +56,7 @@ export function buildSarif({ version, rules = [], findings = [], executionSucces
       .slice(0, 16);
     return {
       ruleId: f.rule,
-      level: f.tier === "FLOOR" ? "error" : "warning",
+      level: f.tier === "HARD" ? "error" : "warning",
       message: { text: f.fix ? `${f.message} Fix: ${f.fix}` : f.message },
       locations: [location],
       partialFingerprints: { primaryLocationLineHash: fingerprint },

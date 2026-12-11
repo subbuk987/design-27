@@ -1,0 +1,3434 @@
+{
+ "kind": "icons",
+ "generated": "2026-12-09",
+ "sets": {
+  "lucide": {
+   "pkg": "lucide-static",
+   "version": "1.89.0",
+   "licence": "ISC",
+   "grid": 24,
+   "kind": "stroke",
+   "base": "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0",
+   "license": "LICENSE",
+   "nouns": {
+    "home": {
+     "line": "icons/house.svg"
+    },
+    "search": {
+     "line": "icons/search.svg"
+    },
+    "close": {
+     "line": "icons/x.svg"
+    },
+    "menu": {
+     "line": "icons/menu.svg"
+    },
+    "print": {
+     "line": "icons/printer.svg"
+    },
+    "user": {
+     "line": "icons/user.svg"
+    },
+    "users": {
+     "line": "icons/users.svg"
+    },
+    "settings": {
+     "line": "icons/settings.svg"
+    },
+    "mail": {
+     "line": "icons/mail.svg"
+    },
+    "phone": {
+     "line": "icons/phone.svg"
+    },
+    "calendar": {
+     "line": "icons/calendar.svg"
+    },
+    "clock": {
+     "line": "icons/clock.svg"
+    },
+    "bell": {
+     "line": "icons/bell.svg"
+    },
+    "heart": {
+     "line": "icons/heart.svg"
+    },
+    "star": {
+     "line": "icons/star.svg"
+    },
+    "bookmark": {
+     "line": "icons/bookmark.svg"
+    },
+    "share": {
+     "line": "icons/share-2.svg"
+    },
+    "download": {
+     "line": "icons/download.svg"
+    },
+    "upload": {
+     "line": "icons/upload.svg"
+    },
+    "link": {
+     "line": "icons/link.svg"
+    },
+    "external-link": {
+     "line": "icons/external-link.svg"
+    },
+    "edit": {
+     "line": "icons/pencil.svg"
+    },
+    "trash": {
+     "line": "icons/trash-2.svg"
+    },
+    "plus": {
+     "line": "icons/plus.svg"
+    },
+    "minus": {
+     "line": "icons/minus.svg"
+    },
+    "check": {
+     "line": "icons/check.svg"
+    },
+    "info": {
+     "line": "icons/info.svg"
+    },
+    "alert": {
+     "line": "icons/triangle-alert.svg"
+    },
+    "help": {
+     "line": "icons/circle-question-mark.svg"
+    },
+    "lock": {
+     "line": "icons/lock.svg"
+    },
+    "unlock": {
+     "line": "icons/lock-open.svg"
+    },
+    "eye": {
+     "line": "icons/eye.svg"
+    },
+    "eye-off": {
+     "line": "icons/eye-off.svg"
+    },
+    "filter": {
+     "line": "icons/funnel.svg"
+    },
+    "sort": {
+     "line": "icons/arrow-down-up.svg"
+    },
+    "arrow-right": {
+     "line": "icons/arrow-right.svg"
+    },
+    "arrow-left": {
+     "line": "icons/arrow-left.svg"
+    },
+    "arrow-up": {
+     "line": "icons/arrow-up.svg"
+    },
+    "arrow-down": {
+     "line": "icons/arrow-down.svg"
+    },
+    "chevron-right": {
+     "line": "icons/chevron-right.svg"
+    },
+    "chevron-left": {
+     "line": "icons/chevron-left.svg"
+    },
+    "chevron-down": {
+     "line": "icons/chevron-down.svg"
+    },
+    "chevron-up": {
+     "line": "icons/chevron-up.svg"
+    },
+    "cart": {
+     "line": "icons/shopping-cart.svg"
+    },
+    "credit-card": {
+     "line": "icons/credit-card.svg"
+    },
+    "map-pin": {
+     "line": "icons/map-pin.svg"
+    },
+    "globe": {
+     "line": "icons/globe.svg"
+    },
+    "image": {
+     "line": "icons/image.svg"
+    },
+    "file": {
+     "line": "icons/file.svg"
+    },
+    "folder": {
+     "line": "icons/folder.svg"
+    },
+    "copy": {
+     "line": "icons/copy.svg"
+    },
+    "refresh": {
+     "line": "icons/refresh-cw.svg"
+    },
+    "play": {
+     "line": "icons/play.svg"
+    },
+    "pause": {
+     "line": "icons/pause.svg"
+    },
+    "chat": {
+     "line": "icons/message-circle.svg"
+    },
+    "send": {
+     "line": "icons/send.svg"
+    },
+    "sun": {
+     "line": "icons/sun.svg"
+    },
+    "moon": {
+     "line": "icons/moon.svg"
+    },
+    "logout": {
+     "line": "icons/log-out.svg"
+    },
+    "login": {
+     "line": "icons/log-in.svg"
+    },
+    "grid": {
+     "line": "icons/layout-grid.svg"
+    },
+    "list": {
+     "line": "icons/list.svg"
+    },
+    "chart": {
+     "line": "icons/chart-column.svg"
+    },
+    "camera": {
+     "line": "icons/camera.svg"
+    },
+    "video": {
+     "line": "icons/video.svg"
+    },
+    "music": {
+     "line": "icons/music.svg"
+    },
+    "cloud": {
+     "line": "icons/cloud.svg"
+    },
+    "code": {
+     "line": "icons/code.svg"
+    },
+    "terminal": {
+     "line": "icons/terminal.svg"
+    },
+    "gift": {
+     "line": "icons/gift.svg"
+    },
+    "tag": {
+     "line": "icons/tag.svg"
+    },
+    "zap": {
+     "line": "icons/zap.svg"
+    },
+    "shield": {
+     "line": "icons/shield.svg"
+    }
+   }
+  },
+  "tabler": {
+   "pkg": "@tabler/icons",
+   "version": "3.56.0",
+   "licence": "MIT",
+   "grid": 24,
+   "kind": "stroke",
+   "base": "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0",
+   "license": "LICENSE",
+   "nouns": {
+    "home": {
+     "line": "icons/outline/home.svg",
+     "filled": "icons/filled/home.svg"
+    },
+    "search": {
+     "line": "icons/outline/search.svg",
+     "filled": "icons/filled/search.svg"
+    },
+    "close": {
+     "line": "icons/outline/x.svg",
+     "filled": "icons/filled/x.svg"
+    },
+    "menu": {
+     "line": "icons/outline/menu-2.svg",
+     "filled": "icons/filled/menu-2.svg"
+    },
+    "print": {
+     "line": "icons/outline/printer.svg"
+    },
+    "user": {
+     "line": "icons/outline/user.svg",
+     "filled": "icons/filled/user.svg"
+    },
+    "users": {
+     "line": "icons/outline/users.svg"
+    },
+    "settings": {
+     "line": "icons/outline/settings.svg",
+     "filled": "icons/filled/settings.svg"
+    },
+    "mail": {
+     "line": "icons/outline/mail.svg",
+     "filled": "icons/filled/mail.svg"
+    },
+    "phone": {
+     "line": "icons/outline/phone.svg",
+     "filled": "icons/filled/phone.svg"
+    },
+    "calendar": {
+     "line": "icons/outline/calendar.svg",
+     "filled": "icons/filled/calendar.svg"
+    },
+    "clock": {
+     "line": "icons/outline/clock.svg",
+     "filled": "icons/filled/clock.svg"
+    },
+    "bell": {
+     "line": "icons/outline/bell.svg",
+     "filled": "icons/filled/bell.svg"
+    },
+    "heart": {
+     "line": "icons/outline/heart.svg",
+     "filled": "icons/filled/heart.svg"
+    },
+    "star": {
+     "line": "icons/outline/star.svg",
+     "filled": "icons/filled/star.svg"
+    },
+    "bookmark": {
+     "line": "icons/outline/bookmark.svg",
+     "filled": "icons/filled/bookmark.svg"
+    },
+    "share": {
+     "line": "icons/outline/share.svg"
+    },
+    "download": {
+     "line": "icons/outline/download.svg",
+     "filled": "icons/filled/download.svg"
+    },
+    "upload": {
+     "line": "icons/outline/upload.svg"
+    },
+    "link": {
+     "line": "icons/outline/link.svg",
+     "filled": "icons/filled/link.svg"
+    },
+    "external-link": {
+     "line": "icons/outline/external-link.svg",
+     "filled": "icons/filled/external-link.svg"
+    },
+    "edit": {
+     "line": "icons/outline/pencil.svg",
+     "filled": "icons/filled/pencil.svg"
+    },
+    "trash": {
+     "line": "icons/outline/trash.svg",
+     "filled": "icons/filled/trash.svg"
+    },
+    "plus": {
+     "line": "icons/outline/plus.svg",
+     "filled": "icons/filled/plus.svg"
+    },
+    "minus": {
+     "line": "icons/outline/minus.svg"
+    },
+    "check": {
+     "line": "icons/outline/check.svg",
+     "filled": "icons/filled/check.svg"
+    },
+    "info": {
+     "line": "icons/outline/info-circle.svg",
+     "filled": "icons/filled/info-circle.svg"
+    },
+    "alert": {
+     "line": "icons/outline/alert-triangle.svg",
+     "filled": "icons/filled/alert-triangle.svg"
+    },
+    "help": {
+     "line": "icons/outline/help-circle.svg",
+     "filled": "icons/filled/help-circle.svg"
+    },
+    "lock": {
+     "line": "icons/outline/lock.svg",
+     "filled": "icons/filled/lock.svg"
+    },
+    "unlock": {
+     "line": "icons/outline/lock-open.svg"
+    },
+    "eye": {
+     "line": "icons/outline/eye.svg",
+     "filled": "icons/filled/eye.svg"
+    },
+    "eye-off": {
+     "line": "icons/outline/eye-off.svg"
+    },
+    "filter": {
+     "line": "icons/outline/filter.svg",
+     "filled": "icons/filled/filter.svg"
+    },
+    "sort": {
+     "line": "icons/outline/arrows-sort.svg"
+    },
+    "arrow-right": {
+     "line": "icons/outline/arrow-right.svg"
+    },
+    "arrow-left": {
+     "line": "icons/outline/arrow-left.svg"
+    },
+    "arrow-up": {
+     "line": "icons/outline/arrow-up.svg"
+    },
+    "arrow-down": {
+     "line": "icons/outline/arrow-down.svg"
+    },
+    "chevron-right": {
+     "line": "icons/outline/chevron-right.svg",
+     "filled": "icons/filled/chevron-right.svg"
+    },
+    "chevron-left": {
+     "line": "icons/outline/chevron-left.svg"
+    },
+    "chevron-down": {
+     "line": "icons/outline/chevron-down.svg",
+     "filled": "icons/filled/chevron-down.svg"
+    },
+    "chevron-up": {
+     "line": "icons/outline/chevron-up.svg"
+    },
+    "cart": {
+     "line": "icons/outline/shopping-cart.svg",
+     "filled": "icons/filled/shopping-cart.svg"
+    },
+    "credit-card": {
+     "line": "icons/outline/credit-card.svg",
+     "filled": "icons/filled/credit-card.svg"
+    },
+    "map-pin": {
+     "line": "icons/outline/map-pin.svg",
+     "filled": "icons/filled/map-pin.svg"
+    },
+    "globe": {
+     "line": "icons/outline/world.svg",
+     "filled": "icons/filled/world.svg"
+    },
+    "image": {
+     "line": "icons/outline/photo.svg",
+     "filled": "icons/filled/photo.svg"
+    },
+    "file": {
+     "line": "icons/outline/file.svg",
+     "filled": "icons/filled/file.svg"
+    },
+    "folder": {
+     "line": "icons/outline/folder.svg",
+     "filled": "icons/filled/folder.svg"
+    },
+    "copy": {
+     "line": "icons/outline/copy.svg",
+     "filled": "icons/filled/copy.svg"
+    },
+    "refresh": {
+     "line": "icons/outline/refresh.svg"
+    },
+    "play": {
+     "line": "icons/outline/player-play.svg",
+     "filled": "icons/filled/player-play.svg"
+    },
+    "pause": {
+     "line": "icons/outline/player-pause.svg",
+     "filled": "icons/filled/player-pause.svg"
+    },
+    "chat": {
+     "line": "icons/outline/message-circle.svg",
+     "filled": "icons/filled/message-circle.svg"
+    },
+    "send": {
+     "line": "icons/outline/send.svg",
+     "filled": "icons/filled/send.svg"
+    },
+    "sun": {
+     "line": "icons/outline/sun.svg",
+     "filled": "icons/filled/sun.svg"
+    },
+    "moon": {
+     "line": "icons/outline/moon.svg",
+     "filled": "icons/filled/moon.svg"
+    },
+    "logout": {
+     "line": "icons/outline/logout.svg"
+    },
+    "login": {
+     "line": "icons/outline/login.svg"
+    },
+    "grid": {
+     "line": "icons/outline/layout-grid.svg",
+     "filled": "icons/filled/layout-grid.svg"
+    },
+    "list": {
+     "line": "icons/outline/list.svg",
+     "filled": "icons/filled/list.svg"
+    },
+    "chart": {
+     "line": "icons/outline/chart-bar.svg"
+    },
+    "camera": {
+     "line": "icons/outline/camera.svg",
+     "filled": "icons/filled/camera.svg"
+    },
+    "video": {
+     "line": "icons/outline/video.svg",
+     "filled": "icons/filled/video.svg"
+    },
+    "music": {
+     "line": "icons/outline/music.svg"
+    },
+    "cloud": {
+     "line": "icons/outline/cloud.svg",
+     "filled": "icons/filled/cloud.svg"
+    },
+    "code": {
+     "line": "icons/outline/code.svg"
+    },
+    "terminal": {
+     "line": "icons/outline/terminal.svg"
+    },
+    "gift": {
+     "line": "icons/outline/gift.svg",
+     "filled": "icons/filled/gift.svg"
+    },
+    "tag": {
+     "line": "icons/outline/tag.svg",
+     "filled": "icons/filled/tag.svg"
+    },
+    "zap": {
+     "line": "icons/outline/bolt.svg",
+     "filled": "icons/filled/bolt.svg"
+    },
+    "shield": {
+     "line": "icons/outline/shield.svg",
+     "filled": "icons/filled/shield.svg"
+    }
+   }
+  },
+  "phosphor": {
+   "pkg": "@phosphor-icons/core",
+   "version": "2.1.1",
+   "licence": "MIT",
+   "grid": 256,
+   "kind": "fill",
+   "base": "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1",
+   "license": "LICENSE",
+   "nouns": {
+    "home": {
+     "light": "assets/light/house-light.svg",
+     "regular": "assets/regular/house.svg",
+     "bold": "assets/bold/house-bold.svg",
+     "filled": "assets/fill/house-fill.svg"
+    },
+    "search": {
+     "light": "assets/light/magnifying-glass-light.svg",
+     "regular": "assets/regular/magnifying-glass.svg",
+     "bold": "assets/bold/magnifying-glass-bold.svg",
+     "filled": "assets/fill/magnifying-glass-fill.svg"
+    },
+    "close": {
+     "light": "assets/light/x-light.svg",
+     "regular": "assets/regular/x.svg",
+     "bold": "assets/bold/x-bold.svg",
+     "filled": "assets/fill/x-fill.svg"
+    },
+    "menu": {
+     "light": "assets/light/list-light.svg",
+     "regular": "assets/regular/list.svg",
+     "bold": "assets/bold/list-bold.svg",
+     "filled": "assets/fill/list-fill.svg"
+    },
+    "print": {
+     "light": "assets/light/printer-light.svg",
+     "regular": "assets/regular/printer.svg",
+     "bold": "assets/bold/printer-bold.svg",
+     "filled": "assets/fill/printer-fill.svg"
+    },
+    "user": {
+     "light": "assets/light/user-light.svg",
+     "regular": "assets/regular/user.svg",
+     "bold": "assets/bold/user-bold.svg",
+     "filled": "assets/fill/user-fill.svg"
+    },
+    "users": {
+     "light": "assets/light/users-light.svg",
+     "regular": "assets/regular/users.svg",
+     "bold": "assets/bold/users-bold.svg",
+     "filled": "assets/fill/users-fill.svg"
+    },
+    "settings": {
+     "light": "assets/light/gear-light.svg",
+     "regular": "assets/regular/gear.svg",
+     "bold": "assets/bold/gear-bold.svg",
+     "filled": "assets/fill/gear-fill.svg"
+    },
+    "mail": {
+     "light": "assets/light/envelope-light.svg",
+     "regular": "assets/regular/envelope.svg",
+     "bold": "assets/bold/envelope-bold.svg",
+     "filled": "assets/fill/envelope-fill.svg"
+    },
+    "phone": {
+     "light": "assets/light/phone-light.svg",
+     "regular": "assets/regular/phone.svg",
+     "bold": "assets/bold/phone-bold.svg",
+     "filled": "assets/fill/phone-fill.svg"
+    },
+    "calendar": {
+     "light": "assets/light/calendar-light.svg",
+     "regular": "assets/regular/calendar.svg",
+     "bold": "assets/bold/calendar-bold.svg",
+     "filled": "assets/fill/calendar-fill.svg"
+    },
+    "clock": {
+     "light": "assets/light/clock-light.svg",
+     "regular": "assets/regular/clock.svg",
+     "bold": "assets/bold/clock-bold.svg",
+     "filled": "assets/fill/clock-fill.svg"
+    },
+    "bell": {
+     "light": "assets/light/bell-light.svg",
+     "regular": "assets/regular/bell.svg",
+     "bold": "assets/bold/bell-bold.svg",
+     "filled": "assets/fill/bell-fill.svg"
+    },
+    "heart": {
+     "light": "assets/light/heart-light.svg",
+     "regular": "assets/regular/heart.svg",
+     "bold": "assets/bold/heart-bold.svg",
+     "filled": "assets/fill/heart-fill.svg"
+    },
+    "star": {
+     "light": "assets/light/star-light.svg",
+     "regular": "assets/regular/star.svg",
+     "bold": "assets/bold/star-bold.svg",
+     "filled": "assets/fill/star-fill.svg"
+    },
+    "bookmark": {
+     "light": "assets/light/bookmark-simple-light.svg",
+     "regular": "assets/regular/bookmark-simple.svg",
+     "bold": "assets/bold/bookmark-simple-bold.svg",
+     "filled": "assets/fill/bookmark-simple-fill.svg"
+    },
+    "share": {
+     "light": "assets/light/share-network-light.svg",
+     "regular": "assets/regular/share-network.svg",
+     "bold": "assets/bold/share-network-bold.svg",
+     "filled": "assets/fill/share-network-fill.svg"
+    },
+    "download": {
+     "light": "assets/light/download-simple-light.svg",
+     "regular": "assets/regular/download-simple.svg",
+     "bold": "assets/bold/download-simple-bold.svg",
+     "filled": "assets/fill/download-simple-fill.svg"
+    },
+    "upload": {
+     "light": "assets/light/upload-simple-light.svg",
+     "regular": "assets/regular/upload-simple.svg",
+     "bold": "assets/bold/upload-simple-bold.svg",
+     "filled": "assets/fill/upload-simple-fill.svg"
+    },
+    "link": {
+     "light": "assets/light/link-light.svg",
+     "regular": "assets/regular/link.svg",
+     "bold": "assets/bold/link-bold.svg",
+     "filled": "assets/fill/link-fill.svg"
+    },
+    "external-link": {
+     "light": "assets/light/arrow-square-out-light.svg",
+     "regular": "assets/regular/arrow-square-out.svg",
+     "bold": "assets/bold/arrow-square-out-bold.svg",
+     "filled": "assets/fill/arrow-square-out-fill.svg"
+    },
+    "edit": {
+     "light": "assets/light/pencil-simple-light.svg",
+     "regular": "assets/regular/pencil-simple.svg",
+     "bold": "assets/bold/pencil-simple-bold.svg",
+     "filled": "assets/fill/pencil-simple-fill.svg"
+    },
+    "trash": {
+     "light": "assets/light/trash-light.svg",
+     "regular": "assets/regular/trash.svg",
+     "bold": "assets/bold/trash-bold.svg",
+     "filled": "assets/fill/trash-fill.svg"
+    },
+    "plus": {
+     "light": "assets/light/plus-light.svg",
+     "regular": "assets/regular/plus.svg",
+     "bold": "assets/bold/plus-bold.svg",
+     "filled": "assets/fill/plus-fill.svg"
+    },
+    "minus": {
+     "light": "assets/light/minus-light.svg",
+     "regular": "assets/regular/minus.svg",
+     "bold": "assets/bold/minus-bold.svg",
+     "filled": "assets/fill/minus-fill.svg"
+    },
+    "check": {
+     "light": "assets/light/check-light.svg",
+     "regular": "assets/regular/check.svg",
+     "bold": "assets/bold/check-bold.svg",
+     "filled": "assets/fill/check-fill.svg"
+    },
+    "info": {
+     "light": "assets/light/info-light.svg",
+     "regular": "assets/regular/info.svg",
+     "bold": "assets/bold/info-bold.svg",
+     "filled": "assets/fill/info-fill.svg"
+    },
+    "alert": {
+     "light": "assets/light/warning-light.svg",
+     "regular": "assets/regular/warning.svg",
+     "bold": "assets/bold/warning-bold.svg",
+     "filled": "assets/fill/warning-fill.svg"
+    },
+    "help": {
+     "light": "assets/light/question-light.svg",
+     "regular": "assets/regular/question.svg",
+     "bold": "assets/bold/question-bold.svg",
+     "filled": "assets/fill/question-fill.svg"
+    },
+    "lock": {
+     "light": "assets/light/lock-light.svg",
+     "regular": "assets/regular/lock.svg",
+     "bold": "assets/bold/lock-bold.svg",
+     "filled": "assets/fill/lock-fill.svg"
+    },
+    "unlock": {
+     "light": "assets/light/lock-open-light.svg",
+     "regular": "assets/regular/lock-open.svg",
+     "bold": "assets/bold/lock-open-bold.svg",
+     "filled": "assets/fill/lock-open-fill.svg"
+    },
+    "eye": {
+     "light": "assets/light/eye-light.svg",
+     "regular": "assets/regular/eye.svg",
+     "bold": "assets/bold/eye-bold.svg",
+     "filled": "assets/fill/eye-fill.svg"
+    },
+    "eye-off": {
+     "light": "assets/light/eye-slash-light.svg",
+     "regular": "assets/regular/eye-slash.svg",
+     "bold": "assets/bold/eye-slash-bold.svg",
+     "filled": "assets/fill/eye-slash-fill.svg"
+    },
+    "filter": {
+     "light": "assets/light/funnel-light.svg",
+     "regular": "assets/regular/funnel.svg",
+     "bold": "assets/bold/funnel-bold.svg",
+     "filled": "assets/fill/funnel-fill.svg"
+    },
+    "sort": {
+     "light": "assets/light/arrows-down-up-light.svg",
+     "regular": "assets/regular/arrows-down-up.svg",
+     "bold": "assets/bold/arrows-down-up-bold.svg",
+     "filled": "assets/fill/arrows-down-up-fill.svg"
+    },
+    "arrow-right": {
+     "light": "assets/light/arrow-right-light.svg",
+     "regular": "assets/regular/arrow-right.svg",
+     "bold": "assets/bold/arrow-right-bold.svg",
+     "filled": "assets/fill/arrow-right-fill.svg"
+    },
+    "arrow-left": {
+     "light": "assets/light/arrow-left-light.svg",
+     "regular": "assets/regular/arrow-left.svg",
+     "bold": "assets/bold/arrow-left-bold.svg",
+     "filled": "assets/fill/arrow-left-fill.svg"
+    },
+    "arrow-up": {
+     "light": "assets/light/arrow-up-light.svg",
+     "regular": "assets/regular/arrow-up.svg",
+     "bold": "assets/bold/arrow-up-bold.svg",
+     "filled": "assets/fill/arrow-up-fill.svg"
+    },
+    "arrow-down": {
+     "light": "assets/light/arrow-down-light.svg",
+     "regular": "assets/regular/arrow-down.svg",
+     "bold": "assets/bold/arrow-down-bold.svg",
+     "filled": "assets/fill/arrow-down-fill.svg"
+    },
+    "chevron-right": {
+     "light": "assets/light/caret-right-light.svg",
+     "regular": "assets/regular/caret-right.svg",
+     "bold": "assets/bold/caret-right-bold.svg",
+     "filled": "assets/fill/caret-right-fill.svg"
+    },
+    "chevron-left": {
+     "light": "assets/light/caret-left-light.svg",
+     "regular": "assets/regular/caret-left.svg",
+     "bold": "assets/bold/caret-left-bold.svg",
+     "filled": "assets/fill/caret-left-fill.svg"
+    },
+    "chevron-down": {
+     "light": "assets/light/caret-down-light.svg",
+     "regular": "assets/regular/caret-down.svg",
+     "bold": "assets/bold/caret-down-bold.svg",
+     "filled": "assets/fill/caret-down-fill.svg"
+    },
+    "chevron-up": {
+     "light": "assets/light/caret-up-light.svg",
+     "regular": "assets/regular/caret-up.svg",
+     "bold": "assets/bold/caret-up-bold.svg",
+     "filled": "assets/fill/caret-up-fill.svg"
+    },
+    "cart": {
+     "light": "assets/light/shopping-cart-light.svg",
+     "regular": "assets/regular/shopping-cart.svg",
+     "bold": "assets/bold/shopping-cart-bold.svg",
+     "filled": "assets/fill/shopping-cart-fill.svg"
+    },
+    "credit-card": {
+     "light": "assets/light/credit-card-light.svg",
+     "regular": "assets/regular/credit-card.svg",
+     "bold": "assets/bold/credit-card-bold.svg",
+     "filled": "assets/fill/credit-card-fill.svg"
+    },
+    "map-pin": {
+     "light": "assets/light/map-pin-light.svg",
+     "regular": "assets/regular/map-pin.svg",
+     "bold": "assets/bold/map-pin-bold.svg",
+     "filled": "assets/fill/map-pin-fill.svg"
+    },
+    "globe": {
+     "light": "assets/light/globe-light.svg",
+     "regular": "assets/regular/globe.svg",
+     "bold": "assets/bold/globe-bold.svg",
+     "filled": "assets/fill/globe-fill.svg"
+    },
+    "image": {
+     "light": "assets/light/image-light.svg",
+     "regular": "assets/regular/image.svg",
+     "bold": "assets/bold/image-bold.svg",
+     "filled": "assets/fill/image-fill.svg"
+    },
+    "file": {
+     "light": "assets/light/file-light.svg",
+     "regular": "assets/regular/file.svg",
+     "bold": "assets/bold/file-bold.svg",
+     "filled": "assets/fill/file-fill.svg"
+    },
+    "folder": {
+     "light": "assets/light/folder-light.svg",
+     "regular": "assets/regular/folder.svg",
+     "bold": "assets/bold/folder-bold.svg",
+     "filled": "assets/fill/folder-fill.svg"
+    },
+    "copy": {
+     "light": "assets/light/copy-light.svg",
+     "regular": "assets/regular/copy.svg",
+     "bold": "assets/bold/copy-bold.svg",
+     "filled": "assets/fill/copy-fill.svg"
+    },
+    "refresh": {
+     "light": "assets/light/arrow-clockwise-light.svg",
+     "regular": "assets/regular/arrow-clockwise.svg",
+     "bold": "assets/bold/arrow-clockwise-bold.svg",
+     "filled": "assets/fill/arrow-clockwise-fill.svg"
+    },
+    "play": {
+     "light": "assets/light/play-light.svg",
+     "regular": "assets/regular/play.svg",
+     "bold": "assets/bold/play-bold.svg",
+     "filled": "assets/fill/play-fill.svg"
+    },
+    "pause": {
+     "light": "assets/light/pause-light.svg",
+     "regular": "assets/regular/pause.svg",
+     "bold": "assets/bold/pause-bold.svg",
+     "filled": "assets/fill/pause-fill.svg"
+    },
+    "chat": {
+     "light": "assets/light/chat-circle-light.svg",
+     "regular": "assets/regular/chat-circle.svg",
+     "bold": "assets/bold/chat-circle-bold.svg",
+     "filled": "assets/fill/chat-circle-fill.svg"
+    },
+    "send": {
+     "light": "assets/light/paper-plane-right-light.svg",
+     "regular": "assets/regular/paper-plane-right.svg",
+     "bold": "assets/bold/paper-plane-right-bold.svg",
+     "filled": "assets/fill/paper-plane-right-fill.svg"
+    },
+    "sun": {
+     "light": "assets/light/sun-light.svg",
+     "regular": "assets/regular/sun.svg",
+     "bold": "assets/bold/sun-bold.svg",
+     "filled": "assets/fill/sun-fill.svg"
+    },
+    "moon": {
+     "light": "assets/light/moon-light.svg",
+     "regular": "assets/regular/moon.svg",
+     "bold": "assets/bold/moon-bold.svg",
+     "filled": "assets/fill/moon-fill.svg"
+    },
+    "logout": {
+     "light": "assets/light/sign-out-light.svg",
+     "regular": "assets/regular/sign-out.svg",
+     "bold": "assets/bold/sign-out-bold.svg",
+     "filled": "assets/fill/sign-out-fill.svg"
+    },
+    "login": {
+     "light": "assets/light/sign-in-light.svg",
+     "regular": "assets/regular/sign-in.svg",
+     "bold": "assets/bold/sign-in-bold.svg",
+     "filled": "assets/fill/sign-in-fill.svg"
+    },
+    "grid": {
+     "light": "assets/light/squares-four-light.svg",
+     "regular": "assets/regular/squares-four.svg",
+     "bold": "assets/bold/squares-four-bold.svg",
+     "filled": "assets/fill/squares-four-fill.svg"
+    },
+    "list": {
+     "light": "assets/light/list-bullets-light.svg",
+     "regular": "assets/regular/list-bullets.svg",
+     "bold": "assets/bold/list-bullets-bold.svg",
+     "filled": "assets/fill/list-bullets-fill.svg"
+    },
+    "chart": {
+     "light": "assets/light/chart-bar-light.svg",
+     "regular": "assets/regular/chart-bar.svg",
+     "bold": "assets/bold/chart-bar-bold.svg",
+     "filled": "assets/fill/chart-bar-fill.svg"
+    },
+    "camera": {
+     "light": "assets/light/camera-light.svg",
+     "regular": "assets/regular/camera.svg",
+     "bold": "assets/bold/camera-bold.svg",
+     "filled": "assets/fill/camera-fill.svg"
+    },
+    "video": {
+     "light": "assets/light/video-camera-light.svg",
+     "regular": "assets/regular/video-camera.svg",
+     "bold": "assets/bold/video-camera-bold.svg",
+     "filled": "assets/fill/video-camera-fill.svg"
+    },
+    "music": {
+     "light": "assets/light/music-note-light.svg",
+     "regular": "assets/regular/music-note.svg",
+     "bold": "assets/bold/music-note-bold.svg",
+     "filled": "assets/fill/music-note-fill.svg"
+    },
+    "cloud": {
+     "light": "assets/light/cloud-light.svg",
+     "regular": "assets/regular/cloud.svg",
+     "bold": "assets/bold/cloud-bold.svg",
+     "filled": "assets/fill/cloud-fill.svg"
+    },
+    "code": {
+     "light": "assets/light/code-light.svg",
+     "regular": "assets/regular/code.svg",
+     "bold": "assets/bold/code-bold.svg",
+     "filled": "assets/fill/code-fill.svg"
+    },
+    "terminal": {
+     "light": "assets/light/terminal-light.svg",
+     "regular": "assets/regular/terminal.svg",
+     "bold": "assets/bold/terminal-bold.svg",
+     "filled": "assets/fill/terminal-fill.svg"
+    },
+    "gift": {
+     "light": "assets/light/gift-light.svg",
+     "regular": "assets/regular/gift.svg",
+     "bold": "assets/bold/gift-bold.svg",
+     "filled": "assets/fill/gift-fill.svg"
+    },
+    "tag": {
+     "light": "assets/light/tag-light.svg",
+     "regular": "assets/regular/tag.svg",
+     "bold": "assets/bold/tag-bold.svg",
+     "filled": "assets/fill/tag-fill.svg"
+    },
+    "zap": {
+     "light": "assets/light/lightning-light.svg",
+     "regular": "assets/regular/lightning.svg",
+     "bold": "assets/bold/lightning-bold.svg",
+     "filled": "assets/fill/lightning-fill.svg"
+    },
+    "shield": {
+     "light": "assets/light/shield-light.svg",
+     "regular": "assets/regular/shield.svg",
+     "bold": "assets/bold/shield-bold.svg",
+     "filled": "assets/fill/shield-fill.svg"
+    }
+   }
+  }
+ },
+ "files": {
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/LICENSE": {
+   "sha256": "ddbe6082ec3cf979db47e5af549d2849c5d6182b3e005ef91ce1dbb9eb122f11",
+   "bytes": 1092,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/arrow-clockwise-bold.svg": {
+   "sha256": "773d814cdf564a4d0db6e0408a60e5bd97c76c90293aaf383c72399ce2e034a1",
+   "bytes": 356,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/arrow-down-bold.svg": {
+   "sha256": "193222b87a796f1c56336f51cb041cfd2a6c899ae0a027248a63fc183758a364",
+   "bytes": 226,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/arrow-left-bold.svg": {
+   "sha256": "7588792d7824e7c5337bca7b5de96ad0685ddea0a5732dfb62701d163a076563",
+   "bytes": 239,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/arrow-right-bold.svg": {
+   "sha256": "aa0f883acecf63d9140ad7cd51910fa4b723671c400772a3c621c9cc16b1687b",
+   "bytes": 235,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/arrow-square-out-bold.svg": {
+   "sha256": "68348bacc7f539b8d73de92d7c120f22e424b4364374ccab01719ada8c8a12aa",
+   "bytes": 353,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/arrow-up-bold.svg": {
+   "sha256": "87dade5b87b48190dae13370375e2d84f6c22548eebac93ff2f46d091882fb78",
+   "bytes": 249,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/arrows-down-up-bold.svg": {
+   "sha256": "174464c54af7273e46a6fc204ebd0fc1da75906573880687836b314e3fbdb85e",
+   "bytes": 366,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/bell-bold.svg": {
+   "sha256": "5e63a3fb68acd80f4fe9c7478c2c9f8b175999b4da6393a45195211e6504fd1b",
+   "bytes": 468,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/bookmark-simple-bold.svg": {
+   "sha256": "10d2be281a40fb4042945403d5d6cda2d54bec06aace1aee795b05fa79dc946a",
+   "bytes": 277,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/calendar-bold.svg": {
+   "sha256": "b35a6e74cea1fcf3392e8feac12218063c6d6b2384e6d6a1c339587952dacbef",
+   "bytes": 618,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/camera-bold.svg": {
+   "sha256": "0cc16a982a54cc58c6a0368ff73b36da62ca94e06b22a826d86f9e5347784ecb",
+   "bytes": 498,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/caret-down-bold.svg": {
+   "sha256": "76a97545e1b923bc13bcc15d7bcbb7f5530105e6eaa98a18c1e30d23e3622843",
+   "bytes": 202,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/caret-left-bold.svg": {
+   "sha256": "b78b6f532b53b9847340961848cb9e4f5be7e1da07e9dcf11c60cf64aa3986b7",
+   "bytes": 188,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/caret-right-bold.svg": {
+   "sha256": "03cadd956d715541432ec8dc2eda1c53ca341af7d3ccecb8dd32c5b9747e290f",
+   "bytes": 210,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/caret-up-bold.svg": {
+   "sha256": "daf7107329787e8f4fd5b5ccf194cf5ae00a0d44d004421696dad770da06371a",
+   "bytes": 225,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/chart-bar-bold.svg": {
+   "sha256": "dec4c21084915b1115d14bce389b66c2c6af19abdb1b61d8e752b74ecd91a404",
+   "bytes": 301,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/chat-circle-bold.svg": {
+   "sha256": "375e207246b7b9ce782b26621d829dbb70a7cf2822e890921e7ed80b859aa894",
+   "bytes": 335,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/check-bold.svg": {
+   "sha256": "d0ca4e324ff5bb3a1a3bacb9f7580359b8e03cc6862a614d5ed14458db64bedf",
+   "bytes": 203,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/clock-bold.svg": {
+   "sha256": "45cf8bb6e1929b4d7fcbf52d83b35c6d130f4ea12d981db19370392cba724f4a",
+   "bytes": 301,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/cloud-bold.svg": {
+   "sha256": "e7a4dcc3458e07de80e0b411faef905e8b60316f970915bc15912a44c3eabf7f",
+   "bytes": 265,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/code-bold.svg": {
+   "sha256": "9ea667d9633ab1e91b17f5779ad379e2bf46f24baca533f5267dd61d8fea7056",
+   "bytes": 476,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/copy-bold.svg": {
+   "sha256": "204e84365593c418c71d9ce0674be3dd3e5ff13d0dc13e1f728249ef9571bf9e",
+   "bytes": 307,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/credit-card-bold.svg": {
+   "sha256": "50a1fce58dfc479ffb59d2ef51c3b4ea87f12e0b0f88b031500e8bbf79bfd5f2",
+   "bytes": 369,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/download-simple-bold.svg": {
+   "sha256": "3ca0b8bba15633eb29f9818fe3670d6438bcbc897649c767e491a411e696e2d3",
+   "bytes": 316,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/envelope-bold.svg": {
+   "sha256": "975d0e6c4f62305d4852d10417f23bd2c2979bdcb9ba06563dfd5cb66f09851a",
+   "bytes": 346,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/eye-bold.svg": {
+   "sha256": "766b10b6ed7d8a899a76ba28f3f066ca49e8ce0a75ae68b65bfec0e615d8130d",
+   "bytes": 743,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/eye-slash-bold.svg": {
+   "sha256": "2c90457e608c86c1e880b897f2258eeea8ea7f60e7eaf61592b9674d7978647e",
+   "bytes": 768,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/file-bold.svg": {
+   "sha256": "b74d67f0af33fc62e83fbb2c7c8189f37713f482f06685088d46f8592f0e660f",
+   "bytes": 293,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/folder-bold.svg": {
+   "sha256": "3f564dd4a0d27706ff9cb2d9738cef9ac1009b70f82d1da6d3bac119e41949a0",
+   "bytes": 303,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/funnel-bold.svg": {
+   "sha256": "122a795ba42839596d1c4d439e32f5ac979fadf356c00a4259976820b598c725",
+   "bytes": 371,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/gear-bold.svg": {
+   "sha256": "b70f71ce6d08d59ee13575d7278737ff6dc2011adb5d126c9090641bc783fdd2",
+   "bytes": 1971,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/gift-bold.svg": {
+   "sha256": "8225a62e6da3e5386012911b9a5ce9b674bda61ecc5857a1d5d28a4266a137c4",
+   "bytes": 865,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/globe-bold.svg": {
+   "sha256": "b1dff2302e56cfc39cb704bb109486ee53d29a9a65f5a02f50e258259fbf743e",
+   "bytes": 895,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/heart-bold.svg": {
+   "sha256": "786ecbd4cb71cf3356bc3da191185084693fc278dc3aaf389bcdeb8b10fc7104",
+   "bytes": 559,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/house-bold.svg": {
+   "sha256": "25f4b1504212c7c064054bd1d02ddaaf0a4e16ed49c6b08b23c3dc1f74e1d446",
+   "bytes": 383,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/image-bold.svg": {
+   "sha256": "d99ef65cc79a3db6a0b213c878238e06689ef701285f207629b49868808b852e",
+   "bytes": 413,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/info-bold.svg": {
+   "sha256": "b8241eb546c8764cda301e10c63fc2a9c52c36d75a568832ef7244cb10d15d9b",
+   "bytes": 348,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/lightning-bold.svg": {
+   "sha256": "8b9fe64519b0b2e3dfccefa18d0c76d4a8a8aa3e93ae00437705aaed084c0e3d",
+   "bytes": 415,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/link-bold.svg": {
+   "sha256": "087d63d78d4a37d570853cb62e688323759cda2081b22455674544f87adc3444",
+   "bytes": 708,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/list-bold.svg": {
+   "sha256": "eebf2179178a5d4e93097a35f6a02efec45db6a88c1fbbc027fe81a167fd910f",
+   "bytes": 269,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/list-bullets-bold.svg": {
+   "sha256": "2de13b3d4a2f892aeb32102ffa4ce94e7bca5e4f4d572f60b40c5a251bfea8b4",
+   "bytes": 394,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/lock-bold.svg": {
+   "sha256": "ab4870ee89aa374f2df8c9ff11c2c1ae4f4fcc28b5221503bb3d3c8d3da721ab",
+   "bytes": 321,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/lock-open-bold.svg": {
+   "sha256": "f8b5719f4b488fa9d58c1aa5519775013e8ca454ee03d95c0a65c1772cb18285",
+   "bytes": 392,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/magnifying-glass-bold.svg": {
+   "sha256": "b73e393b20bff0aaee96b9e325d0276fe1ab5fc81b5080633a95827bd14ebae6",
+   "bytes": 228,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/map-pin-bold.svg": {
+   "sha256": "07bb9883e9e324d0043309d8f7e41a1b2a8db80acb8371be8294edd9135f3b69",
+   "bytes": 511,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/minus-bold.svg": {
+   "sha256": "f9be4875a49d6bc9931891127335a396beacb420c7076e068abd9e1505348396",
+   "bytes": 171,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/moon-bold.svg": {
+   "sha256": "a7c2585ba405cda2f7d20620244bb68955b93928f671f853a82451458c72b10c",
+   "bytes": 481,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/music-note-bold.svg": {
+   "sha256": "2656bbe1295fc097a6f029148c45660c45186d6ccf7453d5968216a1f2e31c55",
+   "bytes": 313,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/paper-plane-right-bold.svg": {
+   "sha256": "6952ad0ffc0f565a00231f797891d001e0e36b68255cb402b13bccf881f8d27f",
+   "bytes": 332,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/pause-bold.svg": {
+   "sha256": "0aa900d04cc01d716ecfb668cdc3e3f2bca7fe21a1faa80a11dc342440e22a47",
+   "bytes": 322,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/pencil-simple-bold.svg": {
+   "sha256": "163a4e787655de6b5b50bfb0dc0e6818c015ba32106eb14fe12c3daf033a892b",
+   "bytes": 339,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/phone-bold.svg": {
+   "sha256": "61826bd13e5100b0079815888c38338ef4586d0febb96ad0e8c9420f5ea27a60",
+   "bytes": 719,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/play-bold.svg": {
+   "sha256": "f54e774d80d2b4d134a4babd3c03ee2a217aa4856566ed0a288e48e1a2f29d16",
+   "bytes": 246,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/plus-bold.svg": {
+   "sha256": "3d20a4b2e00657baeb922bed94f13fbfa288968b738991d047dd252cb64005d8",
+   "bytes": 224,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/printer-bold.svg": {
+   "sha256": "5eee9387f5a147c4cb772d42cd2988351b89b50936676e16cba96ea5c0881728",
+   "bytes": 511,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/question-bold.svg": {
+   "sha256": "605254a6f6dc50f1a34bf7d8995d01902e064c2e459fbe8108b8f7890de7c259",
+   "bytes": 454,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/share-network-bold.svg": {
+   "sha256": "519afbbc535df7d5cf7ebe8bd771b1714937bf17493ec7fea74c8205f1c868f7",
+   "bytes": 406,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/shield-bold.svg": {
+   "sha256": "3810d8314875bc8cb9301d0631cc931707305cfcb46486178a12f5a211985ece",
+   "bytes": 441,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/shopping-cart-bold.svg": {
+   "sha256": "d64d6605c5c0fab616c1fbb9c0b45b2f4b1995ed8a4446c58978bcac850dfc6c",
+   "bytes": 500,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/sign-in-bold.svg": {
+   "sha256": "daf2e688394a27ea4a69bb247072516e8b5a0f2cad2369c089398db3551f6756",
+   "bytes": 333,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/sign-out-bold.svg": {
+   "sha256": "7e7a96557804b578ec40ce2365f4bcea7c8fdec4f49068724d27fc03272d0156",
+   "bytes": 352,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/squares-four-bold.svg": {
+   "sha256": "db99890c7157c19dce8f9db2c9ef812c50e7ae31e3cd8fa112004eb191c8b952",
+   "bytes": 546,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/star-bold.svg": {
+   "sha256": "e456b195ce0f28235d63c0612b835fd120c747a8132d2be984863e2125674240",
+   "bytes": 611,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/sun-bold.svg": {
+   "sha256": "b1949871cab00cfea93d083ea5c3966b8f9618b5ac408767c6f9b3651805bf2d",
+   "bytes": 682,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/tag-bold.svg": {
+   "sha256": "75ecd1fbfc0df822aa5671c73530cf9d7d7149e95556d2c4e2159510c8ab6aaf",
+   "bytes": 366,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/terminal-bold.svg": {
+   "sha256": "aab8b6bcbb9d35af36cceef510b7308648e5742a360804b539bdb75586793966",
+   "bytes": 242,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/trash-bold.svg": {
+   "sha256": "14f3fa7bf3588b279a104e6a19b16809fa54f1c2185e2811d3c47cab559f79d5",
+   "bytes": 407,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/upload-simple-bold.svg": {
+   "sha256": "777d53f2af2560c2284d6bd3767a4c8ff1ab83a1209bd78c2873cd250b57653e",
+   "bytes": 322,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/user-bold.svg": {
+   "sha256": "a4739174a602675d627b029aa524dd9345c56838ed1da34b5e1c3d02611792d5",
+   "bytes": 335,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/users-bold.svg": {
+   "sha256": "3483c79bd35afe632197363741da6018b1204b168cf3f34e7073f574306677a8",
+   "bytes": 513,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/video-camera-bold.svg": {
+   "sha256": "1c9ce26c2682f693603519c54392924581cd19393e52792d27ceab51ca8f9eb2",
+   "bytes": 351,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/warning-bold.svg": {
+   "sha256": "c473db9807bb726638eefcdc70554078cd2a195313d87e28a70498531ec106c0",
+   "bytes": 539,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/bold/x-bold.svg": {
+   "sha256": "d540487912a267d83c495954b24ca07981002fda05ee2ea0b492d8fc188d1c3e",
+   "bytes": 256,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/arrow-clockwise-fill.svg": {
+   "sha256": "78963c5a0ad83b74ab6b382640759bc3b8b4f57afb770e7575ad884586476bd6",
+   "bytes": 310,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/arrow-down-fill.svg": {
+   "sha256": "e01cabbc9d683e45fbfd8bde2403a213df64e3d4a3893e806b5e14656bad9767",
+   "bytes": 212,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/arrow-left-fill.svg": {
+   "sha256": "cc845017409d1e731d3b7bffca192cc276074002c585e8930032a5858074b8f6",
+   "bytes": 223,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/arrow-right-fill.svg": {
+   "sha256": "b2b6dd337492218b781ec35371c648d9cbca5f81e169249bfe75f37466cb5119",
+   "bytes": 219,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/arrow-square-out-fill.svg": {
+   "sha256": "1b26879605d3490b52b0dfa2b5ccaa52cad9e33607011c56f023c3bcb15f2984",
+   "bytes": 351,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/arrow-up-fill.svg": {
+   "sha256": "34268ddce0a1aed339b27cf87cb97ab8b9eece8239df016cf06f1031c3a6507e",
+   "bytes": 237,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/arrows-down-up-fill.svg": {
+   "sha256": "f454333f30a47f3ed6dcbd2691913dec6876bd6e77a507da5f5cb14cbb297762",
+   "bytes": 345,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/bell-fill.svg": {
+   "sha256": "26437565edc7418a2c326a74078fb4519aa2316e84fcf1adefbdd1b2c89f4ac5",
+   "bytes": 324,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/bookmark-simple-fill.svg": {
+   "sha256": "379dfd32059dc79b50e9e51a92ff94e028f0325262a985ad8136b0d4c661db65",
+   "bytes": 217,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/calendar-fill.svg": {
+   "sha256": "71c7fb2e276cb81b6f396869a10c8c2f78d96fa778837ea0aed9a3eb7c97431e",
+   "bytes": 542,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/camera-fill.svg": {
+   "sha256": "c7528f079621e9b93eded98c1579463ec3b888dc821d5c238fc50287431d46c6",
+   "bytes": 310,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/caret-down-fill.svg": {
+   "sha256": "33550432966b277d6cf891f4db186357f4a83b1f8a5c7770c6ad6f5dee9b0b34",
+   "bytes": 188,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/caret-left-fill.svg": {
+   "sha256": "a6300d93ee3016043fe02af787421093bedd301a0da992337d07b16404e65fa5",
+   "bytes": 181,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/caret-right-fill.svg": {
+   "sha256": "c62278a701f1e4c08f424ce4b5cac69c8adb23b496dae489d5545ea7e6c019ef",
+   "bytes": 193,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/caret-up-fill.svg": {
+   "sha256": "a4703a6e23011c86e9d7d18234b30bba36ba04f43f37ca08bb3d04beb9e3770b",
+   "bytes": 211,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/chart-bar-fill.svg": {
+   "sha256": "a417cc075c304374043e7d47f7622606b15f14e4c65663fd7a8a9898d768362a",
+   "bytes": 283,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/chat-circle-fill.svg": {
+   "sha256": "ea4d05ca384dde5c67fb5b15b36e1c6734400147b41471b13665fac87520506b",
+   "bytes": 207,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/check-fill.svg": {
+   "sha256": "d114007dc371976dc3e8f4ebc59c5aef429fae59ae58d56acdf231a52b4700be",
+   "bytes": 308,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/clock-fill.svg": {
+   "sha256": "4abe98cfc61350de60baf70ce93e85b3a9acbb80e34f9cf19688661aaddbc140",
+   "bytes": 222,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/cloud-fill.svg": {
+   "sha256": "f6cd33004a4073b56c2df63264711617c8a6cddfba89b19c7029b77b43f55ece",
+   "bytes": 377,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/code-fill.svg": {
+   "sha256": "51cc35968a2f0960da2d7555e5b80925a0fcece8b277f816f549211482da10cb",
+   "bytes": 453,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/copy-fill.svg": {
+   "sha256": "eac5e853ad04f714e8d7f74932b62a6227d0853c9f31550e006c9b20f469172f",
+   "bytes": 261,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/credit-card-fill.svg": {
+   "sha256": "65f1fb499538f5743e257c6788afc61ae16af5ec0f405eac2cf5d9bf9b93b768",
+   "bytes": 301,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/download-simple-fill.svg": {
+   "sha256": "dee151da85ad71e90a882a556481e2069a154b8892063c9f91b621a0e06ad479",
+   "bytes": 292,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/envelope-fill.svg": {
+   "sha256": "e91e28364c2c7b348ff6ab8360a7f261de499c87d5bddafddd29060d170301dd",
+   "bytes": 309,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/eye-fill.svg": {
+   "sha256": "86381b51cb6f305019503b4c5d4b02fe8df5941bab3f1475ee873006a8708420",
+   "bytes": 437,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/eye-slash-fill.svg": {
+   "sha256": "fc34ad807da63ae5f99a235618cddc1b2bef8d98d7c95004d38b61312540b90d",
+   "bytes": 603,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/file-fill.svg": {
+   "sha256": "d6fe00691e45b5e9b87ccc5a8fc9022485935408167ab1234817915df4fd1ca4",
+   "bytes": 246,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/folder-fill.svg": {
+   "sha256": "2217bd2f730884d7a8aec3e3358eb7500448b0e3d86f33a63142f40f0622bfe9",
+   "bytes": 287,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/funnel-fill.svg": {
+   "sha256": "fd3cd3e6c43a5f76b34e1bb987061c7bff95133d94d4d72668c123e782747417",
+   "bytes": 265,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/gear-fill.svg": {
+   "sha256": "564f53f72b0bd4371dc14a3d39a3fcf4c5a1a74d285eb56fff465a954f993ec8",
+   "bytes": 993,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/gift-fill.svg": {
+   "sha256": "a75154d0e841a2ede50032b4d0e7f1375987367091a3786a36aeb5553626f7c9",
+   "bytes": 875,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/globe-fill.svg": {
+   "sha256": "13c9e6860d02e943124e0fd55cd593dff53d5efe713f7ec39f68acdbfaa04150",
+   "bytes": 609,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/heart-fill.svg": {
+   "sha256": "d90560d4f762f1b345bd2322cd1ef696926ffa74b0c1396933b6d926faf8341e",
+   "bytes": 292,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/house-fill.svg": {
+   "sha256": "4783cdf0ae5f5ec363df6f77167a41642aac42fe8d73251b9a61232ab43f355d",
+   "bytes": 293,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/image-fill.svg": {
+   "sha256": "4f4dbea3adfc054509fed7f8e0f7d50fbf716904e37fc55387d29018d15b52fd",
+   "bytes": 380,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/info-fill.svg": {
+   "sha256": "8240b810f7a3b076271a829dff61c7dd64257a781c30f29c938f88835f11136a",
+   "bytes": 282,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/lightning-fill.svg": {
+   "sha256": "024d190cc1ce86eb59184eb7a598604ad28946248243fbc0cf07b9887babf88d",
+   "bytes": 250,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/link-fill.svg": {
+   "sha256": "4e8e152f54c627e0a7b2bebfbcf5cab5346ff3c0c95e52c6529c4a26a678c561",
+   "bytes": 644,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/list-bullets-fill.svg": {
+   "sha256": "94c390559d409fa0d6f99733b940159d908735cb8fef1214b173dcca568ee7a6",
+   "bytes": 456,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/list-fill.svg": {
+   "sha256": "1df4bd0e497c551871da87fc5de752a81ff397c9b8fd9da10e319630e60d412f",
+   "bytes": 327,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/lock-fill.svg": {
+   "sha256": "7c3bb342922c2eb313d14a196d50dd897f7048e336da9382c418242e59c4cf79",
+   "bytes": 298,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/lock-open-fill.svg": {
+   "sha256": "b756044ca9e264caf7ddba2bb24d440bf0b659017734177014ef2189db6b4df5",
+   "bytes": 368,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/magnifying-glass-fill.svg": {
+   "sha256": "e7cf953bb787af2a4b11f8a248f35b56aab2f2b44f535d03593f490a4a633244",
+   "bytes": 305,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/map-pin-fill.svg": {
+   "sha256": "0480a057e6ae95fc2176e33564b1ea6d6b6e31e2398bd9e789f7097baf3315df",
+   "bytes": 272,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/minus-fill.svg": {
+   "sha256": "fc5b1fa0d71db88886b70da6a675f7de3e7d4007444e87ba68f174a9ecef037e",
+   "bytes": 241,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/moon-fill.svg": {
+   "sha256": "099574dba1662cf9cdff50a1859ae8cc605a9b6a10bace00d89a0f52205e76df",
+   "bytes": 288,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/music-note-fill.svg": {
+   "sha256": "389d6ef434ff1b488c9c67c882c41f701abd15fa07d46d4fa708cf28ab93850b",
+   "bytes": 224,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/paper-plane-right-fill.svg": {
+   "sha256": "a8e6f3a92755f1bc79bcfd691e794709bec6b13d68b948adc1eb035a2ddd8fff",
+   "bytes": 356,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/pause-fill.svg": {
+   "sha256": "156d3cdfa5cea803caec50b35f49bc635070c8bd84e7fe78df94b025017ccee1",
+   "bytes": 287,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/pencil-simple-fill.svg": {
+   "sha256": "b78e7b71cb19d43e235983a883d50ab78cf9227f9864106e1aa4f366ee317aa8",
+   "bytes": 310,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/phone-fill.svg": {
+   "sha256": "4546c9d7d0a26f08ec5a35f2ca3e12d8ef76767ba60c2effa6f214d7f070dcb6",
+   "bytes": 425,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/play-fill.svg": {
+   "sha256": "6d2a75bc5700a68dec50516ebae121c307807e4e6fcca5c863e5b4af006df880",
+   "bytes": 290,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/plus-fill.svg": {
+   "sha256": "64ef1a2c9f693a531ddb970a6c6e7c9dcd9bf36a58afec66ecb57355449ce3d2",
+   "bytes": 290,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/printer-fill.svg": {
+   "sha256": "c572a5ccb2cb313da2a40152bfb594876f9b368c648aec4b331c07fab51d3fae",
+   "bytes": 367,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/question-fill.svg": {
+   "sha256": "91390e2c8d076dedcf73ec4ffc5ac6531dbf93aadac7e0907ba1cfb9e95a145b",
+   "bytes": 387,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/share-network-fill.svg": {
+   "sha256": "1b23169dd2d0cb3bb748fcd61b222089aefdecbeef7ca7a0f49d26ef0378cf3e",
+   "bytes": 255,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/shield-fill.svg": {
+   "sha256": "799e2b0224cb1bdcd2b228609c0494e2e4e4e74a59df92612499803bd7090f9d",
+   "bytes": 291,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/shopping-cart-fill.svg": {
+   "sha256": "32193c360cbdce38028355bb0b20143e19c351c2ca5c8d7256e42cbe2643c59b",
+   "bytes": 486,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/sign-in-fill.svg": {
+   "sha256": "e8463a01be6d39d6ae18c76c390defe64eff998039e8ef6a076c46f4fe78c9b5",
+   "bytes": 308,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/sign-out-fill.svg": {
+   "sha256": "2f2f2255d122c68badef3828451ac608c35b0a4b50a70242ca1a18029d44dd8f",
+   "bytes": 319,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/squares-four-fill.svg": {
+   "sha256": "728b2dbfa447ec3fec54f0f8b3b52cec573c51da00c00a6d73f699027758340c",
+   "bytes": 475,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/star-fill.svg": {
+   "sha256": "42451b34121b695bdaab88fdcf3eacec9cda9ac36d222349609426dcb9f04b48",
+   "bytes": 356,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/sun-fill.svg": {
+   "sha256": "343fb225b7f7dddd7b6b80e1cec533cf7839da96e0513c6da40e88dd24306154",
+   "bytes": 632,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/tag-fill.svg": {
+   "sha256": "e47e31e6769f655f8a58ad4d243c6fdba13902b02eb70fa3126e58d9b5febb5b",
+   "bytes": 307,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/terminal-fill.svg": {
+   "sha256": "9e2f83a87c43cef7a3f5bf8877a70fcf7877c45f6899edebce8886dc676312c6",
+   "bytes": 346,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/trash-fill.svg": {
+   "sha256": "f78767cc15e1a7d6eea49c4efb515cf6fceaf07fbc421e8ce18373d07c14b673",
+   "bytes": 368,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/upload-simple-fill.svg": {
+   "sha256": "3d1c38449725c61048e136e7ab491b020fbf92bffc5581c3abf59b363323d8af",
+   "bytes": 291,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/user-fill.svg": {
+   "sha256": "9e011a83732426181c4e18ebfe0322635ed7a222ccd572072b1233a91f88fd0b",
+   "bytes": 261,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/users-fill.svg": {
+   "sha256": "6104c0634ed5b574e261acc05a3575db8abfb4ccbcb3bf12f5359a431303783b",
+   "bytes": 509,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/video-camera-fill.svg": {
+   "sha256": "daf72fb4e3f7978254c2ac1959db6d855f12bb0d9b7504309d2e6270b7192933",
+   "bytes": 367,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/warning-fill.svg": {
+   "sha256": "90595f8a478ac1f156871ac8d8a35c7c4e372b8d101dad9aeb1bceadf9a2c7f0",
+   "bytes": 373,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/fill/x-fill.svg": {
+   "sha256": "6ec0689770c1fb1dc7018039bef101079d2d20931c4661c3981cbe956f20c872",
+   "bytes": 379,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/arrow-clockwise-light.svg": {
+   "sha256": "5622fda1cd6a4e34233810b7e585119e109bf50013601f4f719deb59d061519d",
+   "bytes": 314,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/arrow-down-light.svg": {
+   "sha256": "f05bddad29e8f49bbca166729a48fa1c2289cc51cbcaf5582f8fbe348cc2ce11",
+   "bytes": 234,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/arrow-left-light.svg": {
+   "sha256": "8825835a66e7f6111adf539ca971cf03996aae184e69b2b6d3a597943050eb3e",
+   "bytes": 243,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/arrow-right-light.svg": {
+   "sha256": "546e2ebfd0cae821c9a192ef8169eac2f1944688a373e3cb158316c311ca773a",
+   "bytes": 241,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/arrow-square-out-light.svg": {
+   "sha256": "8d689243a98e594e6c9a88f3dc42cfb9fe4b1342a4d936e6dfc6005e589a3769",
+   "bytes": 387,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/arrow-up-light.svg": {
+   "sha256": "c06d325e0f16034a32df2b60379dfa65598b0d2572ff5e7652eb2d1f498ee39f",
+   "bytes": 253,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/arrows-down-up-light.svg": {
+   "sha256": "4c7a0a0275e0ef13935264daf4a644f3f9965436c7b395e9a7ad4e0dcaff612d",
+   "bytes": 378,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/bell-light.svg": {
+   "sha256": "f75c226ae3ce1512f99a9d1f370c341c31ecd1a49047364a499a66c9cdc03109",
+   "bytes": 482,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/bookmark-simple-light.svg": {
+   "sha256": "bea0f4423317aad20bfc3fff6a248bfc9193b825efc0f02d720760e306dd8571",
+   "bytes": 295,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/calendar-light.svg": {
+   "sha256": "4f368d6625b0bf0d21fb8ed43bb62827d219b149f41df64a141951613b620216",
+   "bytes": 616,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/camera-light.svg": {
+   "sha256": "30a9a9b0ed639882520eb3a603ef81fec2a5cc66c7e395fc5bcfd0121132d1d3",
+   "bytes": 498,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/caret-down-light.svg": {
+   "sha256": "f90a5ae97d000696a67c5a7787a78620bb3744648a63b0fe9cdbdc10476fecab",
+   "bytes": 209,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/caret-left-light.svg": {
+   "sha256": "bb62f6e4bbe3839b94d03f02c6fc82ae9e87bfb2f4ed76530fc51172a2c00709",
+   "bytes": 195,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/caret-right-light.svg": {
+   "sha256": "9a98fc23239b7a368f52eca8c1dd400808f1812a3ec1b6b7234c74f48e8ba428",
+   "bytes": 215,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/caret-up-light.svg": {
+   "sha256": "4e596b888a146c867faba93c5ef2e53a360a70c76ce45b94a3936f7cef4d97cd",
+   "bytes": 228,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/chart-bar-light.svg": {
+   "sha256": "d0c7d17f260288cf5fa85b4cb02a2030439f5e54a39fe5ecd5c1860d5c692f36",
+   "bytes": 283,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/chat-circle-light.svg": {
+   "sha256": "3c0ba1cd74a9bc4b9d2f04558934ff05a944a1f7b6b91bc76e959dbb269e4d97",
+   "bytes": 360,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/check-light.svg": {
+   "sha256": "f9669722a39144a637ee4a1dcfe52e655384baab1b32245b7b0d196727cfa04b",
+   "bytes": 210,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/clock-light.svg": {
+   "sha256": "54651e7a959c0fff191dbd0c00f7cfb1bd81b9bebc7b5acb494cb94063f017ed",
+   "bytes": 287,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/cloud-light.svg": {
+   "sha256": "4a44a5e3f4c6debaec895e91e53366aadf23143b15d1d3913f954f085c98ef67",
+   "bytes": 290,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/code-light.svg": {
+   "sha256": "7e1eafad649a79f5bf381ef23ab697557f8fe44529e4517aea10a3cc589e7bf5",
+   "bytes": 440,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/copy-light.svg": {
+   "sha256": "b21ef559e819123a013d96d82be8525f9e35abe09a07ad4092ab8096f38b877a",
+   "bytes": 279,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/credit-card-light.svg": {
+   "sha256": "9ae8f56c0c80b5022281e19563257617aba0b03cd243f44947760467b1ecf97b",
+   "bytes": 423,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/download-simple-light.svg": {
+   "sha256": "dea5e244ee9cc9f78a9832b690f124d86cf71bc33b7a3ec809d53ecc3ba6b4a2",
+   "bytes": 311,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/envelope-light.svg": {
+   "sha256": "ec683a143453d87e638e89606197e06e786db397c0bb18de7e859a1b9315424c",
+   "bytes": 339,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/eye-light.svg": {
+   "sha256": "d7caa325711784ed9cda49b32da9ee49705fce80825b40c0ba43b82e14d216cf",
+   "bytes": 689,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/eye-slash-light.svg": {
+   "sha256": "3c5f3a2fc315dbb256f10bfde67963f092c4b4d47cef46605bd92271b995a198",
+   "bytes": 969,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/file-light.svg": {
+   "sha256": "cb5a5a6cc4696f43c6e40755b338842d009735140f5ef20560c824e5feb990f9",
+   "bytes": 342,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/folder-light.svg": {
+   "sha256": "d616c4b88c133d3569fa40e5488bc2ff17a0c8cc0bfcca61caeba5a5f498efe1",
+   "bytes": 418,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/funnel-light.svg": {
+   "sha256": "5b496dae4149c8b396b9543e8a79e1f964001f0614ccbf63d8574c380e934683",
+   "bytes": 493,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/gear-light.svg": {
+   "sha256": "f31ef3e36fb8ffdbdffba0cff464412fe3f903c606e06438129f7a7937b366e8",
+   "bytes": 2039,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/gift-light.svg": {
+   "sha256": "c0758d51733acbe07efd2bcc6d4817fd5410a241b0bb92e1b02910021f641360",
+   "bytes": 1101,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/globe-light.svg": {
+   "sha256": "e3dcd7e7b26e07e1f0b1f878681d826da58aeb54aaf7e256f031e8fc21efc67a",
+   "bytes": 978,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/heart-light.svg": {
+   "sha256": "31da0cda5c912f82683da466b76161b244275d34ac28b9099222925951df8b0c",
+   "bytes": 549,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/house-light.svg": {
+   "sha256": "490d0a589e421622cdc0bbb511dc6fd6959fbee6c4b7b56229b05f95ae5444ac",
+   "bytes": 405,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/image-light.svg": {
+   "sha256": "148e506672999a455eb0f735e7730eee308d0140a8efab228b937025134b4a20",
+   "bytes": 530,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/info-light.svg": {
+   "sha256": "c57885e282dd796185bd330356a96cd2090313b3bedafaf41f97dd304df9c87c",
+   "bytes": 378,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/lightning-light.svg": {
+   "sha256": "fd7d6084635ba1ba9143e053aae3117a89a9e37505e453068e471a1bde11c0de",
+   "bytes": 424,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/link-light.svg": {
+   "sha256": "3de71f61349a9dc7a14d0b1d40849b565777e697560cef67107918ab7aa85d0a",
+   "bytes": 731,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/list-bullets-light.svg": {
+   "sha256": "ac4f1eaf4da5e9e7f5bd8adc3fb27ef270cbd6832a312b94ec4026ab0467dff0",
+   "bytes": 377,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/list-light.svg": {
+   "sha256": "88b0c0129f0d5caa35694c71c0a0a55462517facfb052ba44f6507903785a101",
+   "bytes": 253,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/lock-light.svg": {
+   "sha256": "0ec0e2155dd42cc5fd990234ab806600a5aac0ba992fb4687704cf017a00f7f3",
+   "bytes": 373,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/lock-open-light.svg": {
+   "sha256": "21a5de96148a3956450ddeeaed8e023c03394409bdcf5b38a8ff75aaca7bc268",
+   "bytes": 444,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/magnifying-glass-light.svg": {
+   "sha256": "e24a8c8778901b20b37d025f49c72ebfaa28c5f46d68c6c4fea82fa8f8bf1ee3",
+   "bytes": 239,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/map-pin-light.svg": {
+   "sha256": "7a257e8be5893a9b917ca1740c540d256356e78b2dd7894d1ad1a95b86ef6edf",
+   "bytes": 469,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/minus-light.svg": {
+   "sha256": "6ae8184346320ed2efc54c34739d56a463f3c441ae1790260957dee18428e4eb",
+   "bytes": 163,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/moon-light.svg": {
+   "sha256": "949a1ab1483df14e4d25db4839d6430baed5adca66f50cd58026f3c7fa7c64c6",
+   "bytes": 421,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/music-note-light.svg": {
+   "sha256": "d3b3f44956c5a1cccf29af1a6eaecaa0adfeb87ac96e85aa6409f5694874b752",
+   "bytes": 307,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/paper-plane-right-light.svg": {
+   "sha256": "9b9a2086f838b0863eb4aa80ee294883139617231d064087528613e2c06ed18f",
+   "bytes": 472,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/pause-light.svg": {
+   "sha256": "147247f306ee08381b5f43bfd2dda840b7f4d798e264eac86c3bb8ca6b0c3092",
+   "bytes": 432,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/pencil-simple-light.svg": {
+   "sha256": "c6e700d0430923f8496c51813b81d63623bcb714777461d2914396d35ffa7790",
+   "bytes": 455,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/phone-light.svg": {
+   "sha256": "1264578a0558ae059629d1c764cc3f163bb7c409652865ddc5b72794f45b01b2",
+   "bytes": 791,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/play-light.svg": {
+   "sha256": "9d9ac3f00479550fecdd3f0cb11d131c555ceca77bff4c1ef5bf21c770ec1488",
+   "bytes": 437,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/plus-light.svg": {
+   "sha256": "d924e999d110e1f84c3197dba33206d46fb94cb28a2b53f6ca35217466e3c92e",
+   "bytes": 212,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/printer-light.svg": {
+   "sha256": "3b88e55369c8152593e8b3ba5cfdb3a33b27ec976f159831f528708f5e4443ed",
+   "bytes": 487,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/question-light.svg": {
+   "sha256": "c122a1cc393313d1e969e6ae873cf72353198590e50195826a265b65afb38dc0",
+   "bytes": 444,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/share-network-light.svg": {
+   "sha256": "946c5d6d0a51f4e58e0d675c44b6ceeb881dc8c99bd91269085d749ac16dc2ee",
+   "bytes": 407,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/shield-light.svg": {
+   "sha256": "7730b53eca1725ba8309bcad28462412607d768c3b9e712947234f9e2ea8e349",
+   "bytes": 466,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/shopping-cart-light.svg": {
+   "sha256": "519b7bbad28c686c9de727e7c5bbf6339d2061bc95e51a2ac777cb587f59dbc4",
+   "bytes": 530,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/sign-in-light.svg": {
+   "sha256": "08a2bb6d5c52f6fe55efdf3439566d9c68d8c618a436981e309db23d8034d9ee",
+   "bytes": 329,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/sign-out-light.svg": {
+   "sha256": "df41aa98d3397c2081d40cf50301d881a790dd6d8072479d64310618e73c2f19",
+   "bytes": 342,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/squares-four-light.svg": {
+   "sha256": "ee7c387692cd3d2d6029dd3dc1f94a7bc7502e00ecc3a85e73daefd9fd382629",
+   "bytes": 764,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/star-light.svg": {
+   "sha256": "513d052171854cfafb91aeca3f87e978d8c9d5d79b9424478a437f59bc9e7ec9",
+   "bytes": 905,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/sun-light.svg": {
+   "sha256": "bc3557822da55c4ebe6f80d68a0a7992b13060c0754a0ad7953d2321530777f6",
+   "bytes": 671,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/tag-light.svg": {
+   "sha256": "962e8da3ffb037103d6e613d8b160eb12c1402730994d4154106f1d39854c32f",
+   "bytes": 450,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/terminal-light.svg": {
+   "sha256": "e08bb949c665bc46dde68183733a19ac1c2561fc84bb90922d6d8ecc5432648f",
+   "bytes": 230,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/trash-light.svg": {
+   "sha256": "66c779b57b990777b9f2d311d5957b19269ccf9f79d73c5eed6d0f6a2aae3370",
+   "bytes": 432,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/upload-simple-light.svg": {
+   "sha256": "5edf1473c405eed3d11252da3b8da4b89d56f57d3bef1dbf6a5861ed13c24012",
+   "bytes": 319,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/user-light.svg": {
+   "sha256": "b26184abbe006d1874c2cf7bee91e13b807731966c1326b485431fbe3e4d9b57",
+   "bytes": 339,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/users-light.svg": {
+   "sha256": "c7207ced94f5e276daf3f42e18eaecadc7ab05e8950858f1c9456349c18847aa",
+   "bytes": 488,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/video-camera-light.svg": {
+   "sha256": "757ed7e34d12a92217acc2a127f1a60d6fb9ae9154e06c833dbf900ff95b0192",
+   "bytes": 393,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/warning-light.svg": {
+   "sha256": "62ed0d3ff4272a0e975a617a2af99d3e93c6dc0e314c4cb2d82e0a5bae652598",
+   "bytes": 559,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/light/x-light.svg": {
+   "sha256": "7f3f44f5e9fdc40d7d8ecaf49c9b2cca95a6f7b944f81f7ae5d8d8bb674d8d91",
+   "bytes": 276,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-clockwise.svg": {
+   "sha256": "4a78a777b692cb74826e3071ae7049cc0d3927e68a7b8272e7251b1760cd771f",
+   "bytes": 296,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-down.svg": {
+   "sha256": "cc6416ae83e20660f14b11f5525c6d05ee679c3f26cee41b696cb37aa905d4f5",
+   "bytes": 239,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-left.svg": {
+   "sha256": "3c2001cf957d182fc54927e4b286cc8cf66dd97830f441ca2650d42a63a9006a",
+   "bytes": 248,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-right.svg": {
+   "sha256": "e45bc4a12592b8723110db42c6deffdf177e4fe7704cf50324963fa0a59b2d74",
+   "bytes": 245,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-square-out.svg": {
+   "sha256": "8610e8f5c7d4952ae1ada34ef56fa7cbab1780bc85f25a5c9482b74144790fc8",
+   "bytes": 347,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-up.svg": {
+   "sha256": "361aa9f9c52a759bf598faf6ed38ccd426f949f541d662c65b5b5d868fa76980",
+   "bytes": 257,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrows-down-up.svg": {
+   "sha256": "64046920e174a406b080ec61e040bf73bf231be019d92ce8caec14d2035e167d",
+   "bytes": 387,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/bell.svg": {
+   "sha256": "439b02c746ff59945b6175c6d327113ca3f7a729a43d5bcafb278a0f11ee34b5",
+   "bytes": 400,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/bookmark-simple.svg": {
+   "sha256": "493a836009ab98f8d4ca84f088cc03f2785cdee86daa1643e003865ff3168b41",
+   "bytes": 273,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/calendar.svg": {
+   "sha256": "3b589be35978b8c400a60d6c2154885ea648c20b8947e376ccabfde66ddabda5",
+   "bytes": 580,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/camera.svg": {
+   "sha256": "e1fb071d5326bc4de193746b38457a6f73c89df90d65d33eaa8386eb22b219f5",
+   "bytes": 499,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/caret-down.svg": {
+   "sha256": "53f0cf2d0b144ac3cb07e353e0cd0853ffb3ed432d741460ce288edfcb0924b1",
+   "bytes": 214,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/caret-left.svg": {
+   "sha256": "623bf248fe21a8170344e168aaac2e174119cea5d7c5d0fb0dc84f581009475f",
+   "bytes": 200,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/caret-right.svg": {
+   "sha256": "e6dec01e074807965b7f3146b976a9b5e82c31d9c2c88aeb52e77cc2ab16c1d7",
+   "bytes": 219,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/caret-up.svg": {
+   "sha256": "bccc26004e73e5de783ac6dde607e3671e776261d81972ccdbd296b4aca21ca9",
+   "bytes": 232,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/chart-bar.svg": {
+   "sha256": "d161e503af4f5386a370ffd742d19d85e98625fd6d6eadbabbdb36d58dcca22c",
+   "bytes": 282,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/chat-circle.svg": {
+   "sha256": "09e36aa820a39bbc8cffe705ad84c836d1e5733f83dc1d2212a965fdacdf4a67",
+   "bytes": 319,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/check.svg": {
+   "sha256": "cbb89a8c42f283d4f846eb935e05d88c1be04462f16480e068c0f82b9ce40b12",
+   "bytes": 215,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/clock.svg": {
+   "sha256": "b8c6c2899d2b9af48a55ba02ba6d7faf89b757915772dd24f5397f7b0d02aa5c",
+   "bytes": 287,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/cloud.svg": {
+   "sha256": "a72f1f201500924d20a30d7190a3277e411ab526d5b71a6f6a91b0812a09c669",
+   "bytes": 277,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/code.svg": {
+   "sha256": "882462ff89cc7b864cb2af1a3a2660bd796f01bdac35b6d4cff7c131fb74e3dc",
+   "bytes": 451,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/copy.svg": {
+   "sha256": "5a892fc6a72866e60c67db2088a87653cf44b57b1a5d183b36e950cdc5dd66b3",
+   "bytes": 279,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/credit-card.svg": {
+   "sha256": "15aa383eedde1f3d95df3749b30ad1ba986f0522ef8784a68f9039f18efdc5eb",
+   "bytes": 354,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/download-simple.svg": {
+   "sha256": "c48678aa09b44ba4974954690ee6cc846379c448a7214f8c802604c2a1562014",
+   "bytes": 317,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/envelope.svg": {
+   "sha256": "1cacf2964607ad27bcb6c55117e5c7275cfb3c206f799b720f095b63965efdc4",
+   "bytes": 336,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/eye-slash.svg": {
+   "sha256": "070b0296a7df89ebf4cec12436e323b5531d458aa9aed3608924085889e1fd17",
+   "bytes": 1000,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/eye.svg": {
+   "sha256": "91d39f20bf95e0f36c07bd79b83a85fe6ff4ca20e2759c4afee7419ef80403fe",
+   "bytes": 701,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/file.svg": {
+   "sha256": "eb2dcc530fb0727a1718dfdc55a466479bb5ad7c8f0e45f1993541093c747e06",
+   "bytes": 296,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/folder.svg": {
+   "sha256": "4a882bcd4a91ae0a01887024f08d358932f183b6b171e87a3e48c5910364d507",
+   "bytes": 305,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/funnel.svg": {
+   "sha256": "26b847aa9f8566707443669502dcf08bf0a2d1d3cfb2dc1136842f4033104abb",
+   "bytes": 385,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/gear.svg": {
+   "sha256": "5c0cb3ba307c72babf78d952d9140c682ff30307fedc7fbb87c9a293c1e2fd64",
+   "bytes": 1977,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/gift.svg": {
+   "sha256": "07d48f577b1f377ea58df3620f78616199f24c431c3c86975c74159cb2d8699c",
+   "bytes": 908,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/globe.svg": {
+   "sha256": "3b53d207c09fc72de699c8b2149892e065b570b3ae144412ae53244b0a0f7977",
+   "bytes": 856,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/heart.svg": {
+   "sha256": "312dee73d1d969631d5498012f619ccf4edbdf31e1be3e65af4f4f1b3ac1b2dd",
+   "bytes": 489,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/house.svg": {
+   "sha256": "180e9259e99e23da197b59b19394d006d6a5d33e384cc2b9c8381cb0214a5716",
+   "bytes": 356,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/image.svg": {
+   "sha256": "642a0575f7b5a7ea2f5fefa6f27a5dc57683911845b85213a7e33652c2a3179d",
+   "bytes": 400,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/info.svg": {
+   "sha256": "438a1f319d53d86e840af73fb7b1d224c9224a437b9fa449a4e2cb45a82a3552",
+   "bytes": 348,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/lightning.svg": {
+   "sha256": "3a50c776266b21812f8ec5b5a841a81f54aa942569a31eb03a36fb0a5bfbe66e",
+   "bytes": 376,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/link.svg": {
+   "sha256": "526d89480e3064c614b7d46a93888c187696d7776f684527d48eb94e2d7cd5d4",
+   "bytes": 690,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/list-bullets.svg": {
+   "sha256": "5c685a673fbd053a3c548039725d1a9f902938fbcddaef3c5f958f0a64c19341",
+   "bytes": 376,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/list.svg": {
+   "sha256": "fb1851842c74b40a3f42ce3d6ae0e67ede556b624218e79c0f4ead7d9ceec51f",
+   "bytes": 253,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/lock-open.svg": {
+   "sha256": "8b9f2b734cf20b70327b569ae4e254d5899771b6ea886bb6e9a2facde5582c04",
+   "bytes": 389,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/lock.svg": {
+   "sha256": "7f9e0acc09a417a48328cd5b74e95de98989c5af1710ca5da705179da75c72d9",
+   "bytes": 321,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/magnifying-glass.svg": {
+   "sha256": "f9fa2561978a9a3291e8ae0ebfcb651104f5069fade8f84871627bca68889cde",
+   "bytes": 243,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/map-pin.svg": {
+   "sha256": "523f024fa467fc285d95c1db4ed6c32b640513c79780d14310bebf342b6f94fb",
+   "bytes": 459,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/minus.svg": {
+   "sha256": "5a068d1cfd707fde5ddb0ce0623958123b6a5afba98401318983aeb0fdad6382",
+   "bytes": 163,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/moon.svg": {
+   "sha256": "5c91f82aea4e7b53305bf29628caebc22a1198ba9fa46c62eef13fb8b3c3f21d",
+   "bytes": 467,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/music-note.svg": {
+   "sha256": "433d99d789fa7f1f43fe9e75e68eb3c546ef7ea7a4c6545c73f2f48f32f376fa",
+   "bytes": 303,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/paper-plane-right.svg": {
+   "sha256": "60c83f74dd5e1e2860dd2bb780afa6bec9f8b7d523a87c3e996c34b2d4c12d4c",
+   "bytes": 354,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/pause.svg": {
+   "sha256": "7a9a8fe311234262b85c6e332f77db4ba9a59b6ca4292c41d327977cf61a2fc9",
+   "bytes": 320,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/pencil-simple.svg": {
+   "sha256": "999530da442f44d8cf0054364373d16150f3e082c2ac294a4988a9c3a4295c28",
+   "bytes": 348,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/phone.svg": {
+   "sha256": "a6eaa18b76ebeff885aad0eff89dc286a659f263bea801359a6fe2d15cde24f8",
+   "bytes": 709,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/play.svg": {
+   "sha256": "885b3ed2095889c4ff063dac35dc424cb9f6c00273ab44e2f90dc9dadbee661a",
+   "bytes": 293,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/plus.svg": {
+   "sha256": "d688feb9dd2e41c1721d6906a05a2a42e18cd774762fe706d72b2bdfd91cddc4",
+   "bytes": 212,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/printer.svg": {
+   "sha256": "398705192743d7ced5da5ca18f2b9e69759284276596f3dd3787720093d3f57e",
+   "bytes": 481,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/question.svg": {
+   "sha256": "fd9a87cfce2abaa9113058be90e5281da58f665e2185974b80c7425d5c7fe2d6",
+   "bytes": 442,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/share-network.svg": {
+   "sha256": "e6923db3591f797c89c36671aad3e20effd7b06e6eb400b2a7ffb6daaed0474a",
+   "bytes": 407,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/shield.svg": {
+   "sha256": "ac5af74bb9729d9ba0e3a8796e300e016e2f07997f2d4b67071defce18503f1f",
+   "bytes": 430,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/shopping-cart.svg": {
+   "sha256": "c972c761af11dcf0308abedac84543d235062d073d11b2119d0da870465ad474",
+   "bytes": 537,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/sign-in.svg": {
+   "sha256": "4f9ac62582c9319778af5aef0865ba15b777378d222f4475be72ba1115bba076",
+   "bytes": 333,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/sign-out.svg": {
+   "sha256": "511fe7958ef31f8904185631fd7045c11f35c8034a2a64ccb3bdcc4dfa81df77",
+   "bytes": 346,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/squares-four.svg": {
+   "sha256": "f70d6b20e08e028ab5b1714077681910a2431092cf7a23b82366ddaec554ab87",
+   "bytes": 552,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/star.svg": {
+   "sha256": "165cd96e51d60442fb9c7aa89592fa6ef28f22d18368c85771be302c2e977101",
+   "bytes": 810,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/sun.svg": {
+   "sha256": "8df1c7b747774f8b2c1fe353b1b785c74aac35bfa50f2ed7d8d9a85a4191b2ac",
+   "bytes": 685,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/tag.svg": {
+   "sha256": "56633631b2e56436c33010c432f5da46533d2cfcae9773e694ee90ad43d96d69",
+   "bytes": 345,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/terminal.svg": {
+   "sha256": "41a1f59cc15a3f2603c7493a82adb040fce1fa61f4aa439be0d6d875af466769",
+   "bytes": 241,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/trash.svg": {
+   "sha256": "e6a830c0409f9e101e3695c981eef98427d39fd01f502b9cbd6900930b01f19c",
+   "bytes": 391,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/upload-simple.svg": {
+   "sha256": "d2b22b75affd718a4a24d71ee71586b277cf48ddb7d52b7d7d0a85b47f8b12d1",
+   "bytes": 324,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/user.svg": {
+   "sha256": "787434f7fef95f20e137d309d3c6b8b471548c55c9dfc137ae10625d70959d11",
+   "bytes": 340,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/users.svg": {
+   "sha256": "b3385e4c6aa03f7e16d1b03887c2cdff9900f5a7edbd5ea5176055938ccfb908",
+   "bytes": 506,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/video-camera.svg": {
+   "sha256": "3c9eaa197d77d45496d35be0a750095b643cf7a3685e3b067049b587368acce2",
+   "bytes": 352,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/warning.svg": {
+   "sha256": "047c8edbdfddb9f1692bbf56acc85b7e4649b567c60eb39470e98e4f9ddc6a2e",
+   "bytes": 543,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/x.svg": {
+   "sha256": "7397b15e1fa66eaf6ff9b59fe91d483cb5c3bcf75b2fe052097ab6f0593b513a",
+   "bytes": 284,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/LICENSE": {
+   "sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db",
+   "bytes": 1073,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/alert-triangle.svg": {
+   "sha256": "41bacdec3fc84bc7392ab0a387168feff90bed42ac170280820c9153f29e7607",
+   "bytes": 672,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/bell.svg": {
+   "sha256": "9402403627963fb59ae878347450343da13b634943bf46076230014b507d7731",
+   "bytes": 814,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/bolt.svg": {
+   "sha256": "daef69e85c24bb814110e840e6bcaac8ceaea165ceefaa5dc94d6ba3bc58538c",
+   "bytes": 907,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/bookmark.svg": {
+   "sha256": "722968c7d4caeaaa18715860f29ea8bdceeb4740ca134d54358342f8b60bea66",
+   "bytes": 384,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/calendar.svg": {
+   "sha256": "890802c61fae8dc824eef90ddd79db5da90d6d4efcf0b42f1ae0f31c285b766c",
+   "bytes": 609,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/camera.svg": {
+   "sha256": "fe6a25c8737ef79f73578c6db54ba2f975f83e32dbed9aab1975e96378dee99e",
+   "bytes": 603,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/check.svg": {
+   "sha256": "4a79a34138d91b7a95fce7aff52d3455aadec4ef5a555cd2dd9ce713025c9445",
+   "bytes": 386,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/chevron-down.svg": {
+   "sha256": "e99058f539d8eea6038e9f9900c9c53ac6c55403478b9f2d556417cb380dd28b",
+   "bytes": 391,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/chevron-right.svg": {
+   "sha256": "e0bdd49a3d6f7d4742068f9c92a5aa4d6256ff3cd4e5ba34b1f36c77273b5da3",
+   "bytes": 378,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/clock.svg": {
+   "sha256": "d6fce1c5ac374ca07823f58754713ae44f855d7a0f1a20848bb3fa750be24229",
+   "bytes": 562,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/cloud.svg": {
+   "sha256": "5ba83eacfe0cba5dae586195bd69d8bdbde2af901861a9c5586eb20e81e5570f",
+   "bytes": 616,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/copy.svg": {
+   "sha256": "a14aeedc3a2c4dff68c4170f3acdbcad219fca3405157e26da7eb5869f39652c",
+   "bytes": 714,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/credit-card.svg": {
+   "sha256": "92f884fddbc944aab9313b1ffc5b685bcc4effe829e38b12b0c22b27e230167f",
+   "bytes": 443,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/download.svg": {
+   "sha256": "48a16757a3b7c151cfda23cbfae6cc3a6e9a050c38beb5756910a3ef62b69524",
+   "bytes": 646,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/external-link.svg": {
+   "sha256": "8cb71998feff6b118fe624d5738db9171a6d5f72c457c3bb7a8fcf1749b75081",
+   "bytes": 650,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/eye.svg": {
+   "sha256": "63fbfbdbd3a5b87e611ba0b5cbd736742f21127eb696022e7693fc4aa56c9c15",
+   "bytes": 597,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/file.svg": {
+   "sha256": "fd20c600c6182e6f491056f0ee6772400e4d7d485d034ff8e60eb262d407a0b7",
+   "bytes": 541,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/filter.svg": {
+   "sha256": "eb1d37c40010e56b214e30f72d0c79dcc109bab4c8495a0d3c1b2e747258f943",
+   "bytes": 459,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/folder.svg": {
+   "sha256": "336bbd07b4ff287fbde14c28f04ff5d41dd9fcb4a5905b807c3f55e25ecd145b",
+   "bytes": 457,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/gift.svg": {
+   "sha256": "b31ea47115fde3ceac1b33ce5296d0db25faac118c304cba6c9b7b989abc8650",
+   "bytes": 760,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/heart.svg": {
+   "sha256": "fda560a840160ff3a16adef70619cb0a627b41fd772f6dfbd2fa6ff3098f0876",
+   "bytes": 472,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/help-circle.svg": {
+   "sha256": "8c3cbf018b7fd863aeb6635bf27ab155b3a2dd6cad6668959df305cb337831d5",
+   "bytes": 659,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/home.svg": {
+   "sha256": "23e18ff2cba0e47f2d319b7f9513a43309fd0f00e0a17b927de5fd2242343496",
+   "bytes": 535,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/info-circle.svg": {
+   "sha256": "a24d68b5ebf2f848886dd9faba5461a990c8294c8c3be279df91e10c07993a9a",
+   "bytes": 704,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/layout-grid.svg": {
+   "sha256": "268a4f14233377321514124c870bea1e351ceff6115037ad5994ec4e0744c369",
+   "bytes": 607,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/link.svg": {
+   "sha256": "2bdeeae73f0300af7bd31100128a9eb863844eafff5be5b5610f16c52081d658",
+   "bytes": 862,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/list.svg": {
+   "sha256": "aa736c1742107277f347f0d3e1ad327a6517cc479b335a946359aaf7c047b181",
+   "bytes": 820,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/lock.svg": {
+   "sha256": "b8b0946430cc541c8bb8e473cab0e57eaf5d06f31fd46e5e21f7dd47b6ce355d",
+   "bytes": 460,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/mail.svg": {
+   "sha256": "43a88596a4d20d352f52e9bf60f4cb6aa7c61c059e8530b221e1482e267465e4",
+   "bytes": 536,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/map-pin.svg": {
+   "sha256": "3c2cc730b26b4805b04f766a60f91e2fc0763df009a201848a873c1f4c5bb885",
+   "bytes": 433,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/menu-2.svg": {
+   "sha256": "b9c569c797aa7dc8d88275b7d32234d4ab57dfda34f580f0ce49a1d577ca7e5c",
+   "bytes": 460,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/message-circle.svg": {
+   "sha256": "a2b247ee0a447f6511d24ede32827b329479595dcc437a95bec4558eedbc5cd5",
+   "bytes": 1251,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/moon.svg": {
+   "sha256": "86f4dd8822aec2c6b9ea9a9286371136587ec0c748cf52d815e3c0ff934879d2",
+   "bytes": 430,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/pencil.svg": {
+   "sha256": "a37648fada6f2d87995014ccfd4529168f364966b1bee4c83abdc3e8d954d5f5",
+   "bytes": 466,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/phone.svg": {
+   "sha256": "47b29a4c8702bfa1e1aa0de9a15c7056e7724d35e27c75dc2349dfba089ce87e",
+   "bytes": 570,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/photo.svg": {
+   "sha256": "ee2d290dc70640ef8cf89f14b49828f79862e29d449f2b6e4b136c3fe8de6b68",
+   "bytes": 894,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/player-pause.svg": {
+   "sha256": "bb1386fd0e04b18f46d0399610b234cf7bca059638a3d3bd3f022ad54a48ac6b",
+   "bytes": 435,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/player-play.svg": {
+   "sha256": "2ba08da4e3f0d78b6a957e355c948bf8d5cd4241286aa8bb48a54d97e767929b",
+   "bytes": 346,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/plus.svg": {
+   "sha256": "59b8f796e69059d3f86302d23e9fe65854e2758fb359b587b7aedf5bc747aa4f",
+   "bytes": 354,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/search.svg": {
+   "sha256": "19955395a8597adfa93c42a6243e3410c0a45e46ae640ae5b392ce7ecdc5e0b2",
+   "bytes": 362,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/send.svg": {
+   "sha256": "2dc8d7a8115ef1358844470e57651b69653662eee64cf6b0285176c5ea4b47ca",
+   "bytes": 457,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/settings.svg": {
+   "sha256": "3b1f13b4a5dd2740497056316a7ee42bf7f3c2b005f5e191a486b757fd0d9231",
+   "bytes": 814,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/shield.svg": {
+   "sha256": "4f219d2400841e44d50222fbe0d0263b3c266ec78891ac6f9bde5f0d91387a5a",
+   "bytes": 625,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/shopping-cart.svg": {
+   "sha256": "094c24686bcf891e85f76e930e122f73df2bf56f03e936ca322e55257eacc8e3",
+   "bytes": 704,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/star.svg": {
+   "sha256": "50ade4fd4b67aff7eca0a9f2ad0e8c52ef4cea659be4a1fff8f03a1a9647aec7",
+   "bytes": 526,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/sun.svg": {
+   "sha256": "91c6966504af4b913d7e231804b91a9bf1bce5b42ba5bc9d08c8e52cf0ebfb0c",
+   "bytes": 1222,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/tag.svg": {
+   "sha256": "4fb7cb2eb48f79edc049de4d4dedc86696a71f741af1deff12dbcd7e349e8bdf",
+   "bytes": 473,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/trash.svg": {
+   "sha256": "495edfc86e4e8f9d5162a4ce8d84becf89c78c62ce7a377487952ac87b3142ce",
+   "bytes": 697,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/user.svg": {
+   "sha256": "94b4684f43584fd3d033d77197b5c0156b7c7b80172c7ae01a7830cb604489b8",
+   "bytes": 405,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/video.svg": {
+   "sha256": "d181218593cc32018fab33751b38255dc0b42adf7cb8a9abe7a63b3a7cf182f3",
+   "bytes": 486,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/world.svg": {
+   "sha256": "874d9f037bc51303e8f78f32295bb436304c9f4b04af94bcac6b11fa3f224e93",
+   "bytes": 1040,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/filled/x.svg": {
+   "sha256": "fe975ad9b88fd1b439bce9c463f26afc5897f9f7789b730a2aa7bdc32f7a95ad",
+   "bytes": 461,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/alert-triangle.svg": {
+   "sha256": "92a951d8e90c1b1d986449e74a8b2e1c52982dc3dbe09b141ac11990420408f4",
+   "bytes": 538,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/arrow-down.svg": {
+   "sha256": "d93ab1438f948f861b952e833662d14a34d940baff647fef1131e2f61c9babb7",
+   "bytes": 411,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/arrow-left.svg": {
+   "sha256": "cca229008bada786cf2f052b5374047478562cb3de0ca1fe7b2a3db61882a2c0",
+   "bytes": 410,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/arrow-right.svg": {
+   "sha256": "fbd84a5780a8b2c6d4efc5f3376675e999d11eb43fadf7b9cbf2848b3120a7da",
+   "bytes": 412,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/arrow-up.svg": {
+   "sha256": "8df94a0c56f27d53a5126c78a4c46e87c58bf1709c8db2ab03f70660c763bb53",
+   "bytes": 411,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/arrows-sort.svg": {
+   "sha256": "7a2f34451812e9a2e3c207f31193eadbef4da5ef99dadf234bbd62a1965a7470",
+   "bytes": 413,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/bell.svg": {
+   "sha256": "789a6c831d146674d2cd6c75623988bc57ff0f3af85e718cb01b6b963ff01c58",
+   "bytes": 469,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/bolt.svg": {
+   "sha256": "01406965f01ce9076cda12228f13fd6a52bbc0dd36485303122da38e7b120bf6",
+   "bytes": 378,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/bookmark.svg": {
+   "sha256": "fc2b4785d0ecac0c8c45988e558d4a4fffcf051dc36f606de4d103f2a6d42152",
+   "bytes": 401,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/calendar.svg": {
+   "sha256": "15f82786ddd7df6dcf1a5ea83934a67d477f7a1f36783113d4de3767c4c1ec9f",
+   "bytes": 494,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/camera.svg": {
+   "sha256": "e2d695f97f075ccab08d13595aeb3e86c351d3736372cb88e69153cbaf233984",
+   "bytes": 532,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/chart-bar.svg": {
+   "sha256": "a1d87c710350f12cbf7b31de29074bb719ea9ebbd308ee842067cf62c1eb4fae",
+   "bytes": 638,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/check.svg": {
+   "sha256": "012d69548a769f4287e0af4c535b2cdf6e40457651de8078c4e588f0488952d6",
+   "bytes": 360,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/chevron-down.svg": {
+   "sha256": "a3a801faaeeb084e8a96897a5e2f355870b861e9606a1b50a89011b2718cc322",
+   "bytes": 364,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/chevron-left.svg": {
+   "sha256": "55836d95fec17c6eaafa376b1c203c79fd04baf32fe1cd528a6df6884e16e866",
+   "bytes": 365,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/chevron-right.svg": {
+   "sha256": "0142561fc2fd1b6a18b2cb0c08959b6037643aecf6adc6612aefe16ec4f39f0f",
+   "bytes": 365,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/chevron-up.svg": {
+   "sha256": "b832f0550c1d0ea213538fb55d1849e080a0c5e9c86063913b061d81b41fe31c",
+   "bytes": 363,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/clock.svg": {
+   "sha256": "bb93c8284b6da432fafa0c9d210df3d43e4cc3b537aaf85cb4a2351933cd43b1",
+   "bytes": 407,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/cloud.svg": {
+   "sha256": "c4f9da1cdfa1ffe874580fce24905f42df1079fcaa56366911bde7d108a9e57e",
+   "bytes": 603,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/code.svg": {
+   "sha256": "5346a2b3e357ae031abe7b4c256869099dfb63dcfc7866114fa2805c8a45deb3",
+   "bytes": 413,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/copy.svg": {
+   "sha256": "01da13d33d6163f37ee81f397e567832068d836af0307118156370716357be07",
+   "bytes": 612,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/credit-card.svg": {
+   "sha256": "31ec3ee91099a3d2d0930f8127079714e0efb5e51676ca9f7f9ef073ddf23b8f",
+   "bytes": 507,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/download.svg": {
+   "sha256": "cbd1714bda2ebd0fa70ab725a6845be0853ba908b2c05a7cadf2ba4fef41cbdf",
+   "bytes": 445,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/external-link.svg": {
+   "sha256": "21623891fb11b028b31ad59e8f864592ea1fcb3900607e70366f9157dc107b7a",
+   "bytes": 465,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/eye-off.svg": {
+   "sha256": "0b761c8c6d812f3e40068454614b49e372df1546d74f718988365b423ff9adac",
+   "bytes": 619,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/eye.svg": {
+   "sha256": "d74739aaa5c3e99e9b6519cd70089e550593b9495d39ac586de601c49ceaa9a6",
+   "bytes": 474,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/file.svg": {
+   "sha256": "5bc2f4793403e41bb0b0fa160d82f150199d8d0f97bbc6b4d4ca52227dc55984",
+   "bytes": 451,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/filter.svg": {
+   "sha256": "eb4cf4b099901c28fab2e13a70c52e3318cee10e918bd99c39373c2b19085deb",
+   "bytes": 447,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/folder.svg": {
+   "sha256": "5b833a4f1806d54fcf41cb4324c31830c9045e495e6de50ff01c06035e33cf76",
+   "bytes": 427,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/gift.svg": {
+   "sha256": "2d6e7bf8f1306d591082a4237f2540515fbad3f186c8468cfb73e92d67449482",
+   "bytes": 605,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/heart.svg": {
+   "sha256": "792ee4a8e053991aba1552bbefae32a25cf60804f61e9cff7b575d34ab8682ce",
+   "bytes": 420,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/help-circle.svg": {
+   "sha256": "74ae26c8029b6aa824a688207a5c3cd54e08b611dc35e3faa593165cab48517b",
+   "bytes": 484,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/home.svg": {
+   "sha256": "cb742a3b1aa0007ec0c3f26f898e5833c6e67476e136b8eae3c52e2f2c751b5c",
+   "bytes": 482,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/info-circle.svg": {
+   "sha256": "bf4377dff0aaaddf1676a4bb7292f90f1102f19daaca7021331ba6a191317c1c",
+   "bytes": 439,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/layout-grid.svg": {
+   "sha256": "eedad40587cfc6420b3c4dd734fa591b552b2c1eb7348e415471c694e6d7dabe",
+   "bytes": 706,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/link.svg": {
+   "sha256": "63c88f996a6c8c3a1687b92f75ef11cab9a549a1408f9ed85d7baf78c7cad12d",
+   "bytes": 516,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/list.svg": {
+   "sha256": "c1565949477ea4fbc1d7ca9c5839720584f25f5a080cc3a20958314a38ddcccf",
+   "bytes": 484,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/lock-open.svg": {
+   "sha256": "681702f968770541c584a4002f800de73b74c625d91442f13b17cb053816d917",
+   "bytes": 516,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/lock.svg": {
+   "sha256": "748ef36a7e3b7a4dc2b44a16576dc60123968a6c8184155015f85cfa442ce7d7",
+   "bytes": 511,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/login.svg": {
+   "sha256": "514aa3507360ec312d49fcb6a97e6e0136a3195adc3e5ad81c3c0f237d219e36",
+   "bytes": 482,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/logout.svg": {
+   "sha256": "8ecb5c05b9b0c7b21e43cac7a449c6c03c7c3834338944759186b6f8b79892c6",
+   "bytes": 481,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/mail.svg": {
+   "sha256": "9a4b0aa0ebf5959b9b097a9290412c53e6327bfc953ba49a515cf31b664a48ab",
+   "bytes": 450,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/map-pin.svg": {
+   "sha256": "4ca0c252b79ea1dd51d6ad73e4187427a32db8b5d8b5225b40c3b5e132c4824c",
+   "bytes": 475,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/menu-2.svg": {
+   "sha256": "a7630e8fc37c090e8d665c8739ea838566db4bcf79c7710a554ace3bf4733e04",
+   "bytes": 406,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/message-circle.svg": {
+   "sha256": "5ceee2b67520bdeadbb44e53a6180859d6016ae21ec1ce4ae93a643f6ba2bf5c",
+   "bytes": 527,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/minus.svg": {
+   "sha256": "cf4f0524ab16cd0a8db04fa9f35a2e419fb4a41808d739938848b6e77ce39026",
+   "bytes": 354,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/moon.svg": {
+   "sha256": "57372c0f83966692ec9c8dfea4c28503df2d5a260825d24a230fab86bcbb3bdb",
+   "bytes": 427,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/music.svg": {
+   "sha256": "223cd6fb311bb378b525a88126b1f6620aecbceba6c0139b4cc06c7e072ad2d5",
+   "bytes": 483,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/pencil.svg": {
+   "sha256": "61c3c827745d917f5fb153bd052209210f190af5f446284326421e5421cdbb25",
+   "bytes": 429,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/phone.svg": {
+   "sha256": "e8e01c914ec201647affe477f597ac827e63d07b3a22b59043bd4adbdd48158b",
+   "bytes": 444,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/photo.svg": {
+   "sha256": "9aa0bd44bef46e1b80445220ea04499ca145fb3339005e13f1da1b17ad8ac159",
+   "bytes": 562,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/player-pause.svg": {
+   "sha256": "a797446af04bd77bfbf008bab59eaa51c3a45c879247b58299f8a97efc5c137c",
+   "bytes": 524,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/player-play.svg": {
+   "sha256": "9726d5358929fbfe4a4cbd08131a5f1b4246ca01125f5108e7221b9c73e101ff",
+   "bytes": 370,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/plus.svg": {
+   "sha256": "c273c746b4db19bebe87aaad5142f649c8e60cecfeb63d457ad4633d9907d17d",
+   "bytes": 379,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/printer.svg": {
+   "sha256": "22a181440be67971be015d4b81a37db513c95668dc4164cc3e834e44adc364e4",
+   "bytes": 578,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/refresh.svg": {
+   "sha256": "9fc98696bf2fbdd64e4f258c615aec25462761c673a66ca88e9ce4f0184cab42",
+   "bytes": 439,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/search.svg": {
+   "sha256": "57e054b6c1508be40d5eba1ea434b702f5ff55dca04e28e5e3f22472c2f6176d",
+   "bytes": 409,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/send.svg": {
+   "sha256": "f113c08fed00aa7363586bb680216c88893b8782a3aa16a366b0009427c8a0bf",
+   "bytes": 447,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/settings.svg": {
+   "sha256": "f885061801bae8e3d0bcead9ee473f7831d8a5dfe78506a17f8202f7a1949505",
+   "bytes": 919,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/share.svg": {
+   "sha256": "73577e440cd98afe46e07ec7eeec3068b42ada44cf1fc1c462147881e928df8b",
+   "bytes": 546,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/shield.svg": {
+   "sha256": "8f144d67b902fd2084d4a8dc2f8fd1f6264180ed65fa5d1537b0b6a0019ccbb8",
+   "bytes": 428,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/shopping-cart.svg": {
+   "sha256": "26d8fc190a20d614e1beafb2c2738bcb56ccc918ea8acf346a2490c97085934f",
+   "bytes": 504,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/star.svg": {
+   "sha256": "9903f4359966f48225710d78088db8fdfbc30eb82596a4bb28bc49b56399465d",
+   "bytes": 461,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/sun.svg": {
+   "sha256": "1753d34d4c09f4a0e32afbb417defeded055a88f8ac33963556570a53a76dfa9",
+   "bytes": 482,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/tag.svg": {
+   "sha256": "4309c8b8115bfd5bebb59e18cd45df5b385a43c65176ab0952445a050a630ff4",
+   "bytes": 555,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/terminal.svg": {
+   "sha256": "e32fc709eeb0f2f9e0346b359c74199706d6bdaf6123cfd3d6acdbe607739b9b",
+   "bytes": 386,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/trash.svg": {
+   "sha256": "94176fd47075e845088ac13745104d722daae7fa8be94ae9665c143f8e2705a7",
+   "bytes": 523,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/upload.svg": {
+   "sha256": "7f0524e0eb36c694dda24352199d1b2b4609b98a0096d10cf1eb0f82cf8084d8",
+   "bytes": 442,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/user.svg": {
+   "sha256": "89eb991dd629ba6ad556608bf70528de1e1ca7801a3c9d5566d4f1506e4404c6",
+   "bytes": 433,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/users.svg": {
+   "sha256": "d101892f8e25d628d32a9011f75a7582878d917892c0a055ea1c80ffbf4b4340",
+   "bytes": 519,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/video.svg": {
+   "sha256": "205bc8d225cc07925d86f653d07b22c265ecabab18251a72f001d73232a9d9aa",
+   "bytes": 521,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/world.svg": {
+   "sha256": "25fd225860a3fefe84a028c0dc88b9335c9fca1d8e4b72f5f441f2e9c81c4a68",
+   "bytes": 515,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/@tabler/icons@3.56.0/icons/outline/x.svg": {
+   "sha256": "445e1b53563ad7e089f94dee923c2ef3444c63d45294a733687471a76a3c3b8d",
+   "bytes": 378,
+   "licence": "MIT"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/LICENSE": {
+   "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+   "bytes": 3208,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/arrow-down-up.svg": {
+   "sha256": "9873abf350a664988e89c00a92f999a5e95471f18f00c6ba2b3412e1e538210e",
+   "bytes": 397,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/arrow-down.svg": {
+   "sha256": "e6ad96fd7ded38582ff2dd7d9d4859abb70319f85e5f91531484d1ac50d500a4",
+   "bytes": 343,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/arrow-left.svg": {
+   "sha256": "9e450b171247193ce55fe2c5b8a48dad937ef53aed64edf7574dc37d5773d4a0",
+   "bytes": 343,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/arrow-right.svg": {
+   "sha256": "893304f6e4abaa6708f15ab635d431fe51eeb9a4423327dde2054813058ae2a9",
+   "bytes": 343,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/arrow-up.svg": {
+   "sha256": "ed3a40149299342cdae7617a5898f3ef550986064eeeecba9648bb961bfb8155",
+   "bytes": 340,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/bell.svg": {
+   "sha256": "8e3134be07f338c52368ce3a1f972a7fc8f280de93e4d5e13b95b8d83656e189",
+   "bytes": 468,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/bookmark.svg": {
+   "sha256": "763012440b0249943eb6c72496b6e84a83260604c1b8cb19b32e9bd171838821",
+   "bytes": 421,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/calendar.svg": {
+   "sha256": "490564a2a77a0cb905254aa157ad26d96f0770e46175da3755ee1805df4598f3",
+   "bytes": 408,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/camera.svg": {
+   "sha256": "46620e4bb7e884517fe71775f6805ad551ee8f595c4be3cc9e01e35b0c1d42e2",
+   "bytes": 514,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/chart-column.svg": {
+   "sha256": "88f4cfc3864a0f28b9336c685e8cfa92cb84691ace8ea092e883eb4949692eab",
+   "bytes": 403,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/check.svg": {
+   "sha256": "027d4fa3cf9054584977e4e5bf2765dbf3eaa95b70badb35e41a87e0d678fdb9",
+   "bytes": 315,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/chevron-down.svg": {
+   "sha256": "c9dfcc557dc1e5c71055e68f94b661c1f703788ffcd3c2cbd5cf54a75333a576",
+   "bytes": 319,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/chevron-left.svg": {
+   "sha256": "ffb678a9a03df6ac58b75c44707c861ee9308cf577103871cc4767f37f2346a6",
+   "bytes": 321,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/chevron-right.svg": {
+   "sha256": "6647647fdef9bba3a0c0a60159b1b458fb04cb89c4a09fc7b6cc4c940ec27033",
+   "bytes": 321,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/chevron-up.svg": {
+   "sha256": "da4703a98604858e83122c2a06e5efa78ffcf13081ee5ae761f0c260e3ca5b51",
+   "bytes": 319,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/circle-question-mark.svg": {
+   "sha256": "e9ff05d9b3e9321bba37602a5e7c9dc5d64a22c4cb4b8709f4c5ac5e5689d391",
+   "bytes": 413,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/clock.svg": {
+   "sha256": "38e36c0c07d08bcfa2da23138079ed497a87f706ddbcfc0a540a9b9eeb59aa07",
+   "bytes": 347,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/cloud.svg": {
+   "sha256": "9bf777720e55bc491037df6854d53c70ebd19f5d8df4e35320404d1ff6698e81",
+   "bytes": 350,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/code.svg": {
+   "sha256": "bb187fee2afaadd153233571f5b4a9908f37ab9d328ca51a6835611249806104",
+   "bytes": 341,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/copy.svg": {
+   "sha256": "a0d43351f88944f9dd05e20174608f51cd9d417b19752a2473e6c5df5b3b4005",
+   "bytes": 414,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/credit-card.svg": {
+   "sha256": "684f85da7382275ec13ad6222dde7d15f2d2041b3154d31e86605fcd8be3439f",
+   "bytes": 408,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/download.svg": {
+   "sha256": "414bbc013600711435fc1e92ceaa807a280e9c368fac0464e82a7d58c99a0e81",
+   "bytes": 397,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/external-link.svg": {
+   "sha256": "50c7e5ab08812981b8482449e65559f0c5bccf5f0b76054fd7ce62a500c77010",
+   "bytes": 416,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/eye-off.svg": {
+   "sha256": "94930a182bf5cc1d7972dd2c74172d7f6fac860baa2a461606784af7638f5de9",
+   "bytes": 578,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/eye.svg": {
+   "sha256": "79087f0039b22fe368f2fa54a1dde4fc07461e6bbc2f7e0cee7846a945bec908",
+   "bytes": 434,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/file.svg": {
+   "sha256": "5cb42b213fbf78e76c1d8583cf01950da3150062c3a81a6645722d633495095a",
+   "bytes": 448,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/folder.svg": {
+   "sha256": "6f438f174773e49a98f0168c830d1ce34c64409240e225873989db2e9778afd3",
+   "bytes": 419,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/funnel.svg": {
+   "sha256": "b140fec84b24d69b9d79d068ed552c5cfd80f1d606cd7d45802163246378ab29",
+   "bytes": 447,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/gift.svg": {
+   "sha256": "234af1ade87a525ce4b067dd434986996651f3e57d826bdac8a9e5a5f9331390",
+   "bytes": 501,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/globe.svg": {
+   "sha256": "56f4d752291af2200b56fb01d9b6e3c863241c30291dbfac62c663b048a6144e",
+   "bytes": 407,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/heart.svg": {
+   "sha256": "9943568daadafe219288d9bf84b7b0f69eb0da1e532bfd8676adbfcc7f078fdb",
+   "bytes": 449,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/house.svg": {
+   "sha256": "289225a02d05503e03439c9810d8dcfe47c7675f7205c3f059f347869b20909a",
+   "bytes": 459,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/image.svg": {
+   "sha256": "284d8f8134219174be8adc5b556bc90e0b951f1942c7e5eab9989430c8321a7b",
+   "bytes": 434,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/info.svg": {
+   "sha256": "a900cd9dec47d0a29461f6b1a121a267c80fe288c3b18ae0ff3a2807530ef6b1",
+   "bytes": 369,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/layout-grid.svg": {
+   "sha256": "88d3b9f4967280e538b7edba4ebc6ffe48aa74a3c58e2efb04f9b5aea7cde6bf",
+   "bytes": 498,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/link.svg": {
+   "sha256": "4bba9f801ead7c9c2ac50e55ce3639afdf8389ed53abdc8286e01136b3d26003",
+   "bytes": 459,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/list.svg": {
+   "sha256": "f9396c8ba3ac1de065ec9ee6b381a39e103877cfa7fd74057b3b365ad1b18beb",
+   "bytes": 428,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/lock-open.svg": {
+   "sha256": "fefa58a7dbe8d019e17c71fcc66699cd5121263255bce2c1b3ca70901ffb4f17",
+   "bytes": 388,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/lock.svg": {
+   "sha256": "7b693cee70b75ef6b582e017259c4dd0e9c27accdd01c88f5168e7dee315b2a8",
+   "bytes": 384,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/log-in.svg": {
+   "sha256": "a5b0602a0a30aa3fe5f41351a443efb68c5b3fe5457e212d44d77414cd73f793",
+   "bytes": 396,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/log-out.svg": {
+   "sha256": "712abfba22460207d65f3bbff50f1d76a55cf242a73aec203f4c4f7cea55739a",
+   "bytes": 395,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/mail.svg": {
+   "sha256": "985ca1351fd6eea4a5a7802326c997c8d0514b307a1a503d2b15db0d8aa61467",
+   "bytes": 391,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/map-pin.svg": {
+   "sha256": "8406f68c03ed23ad5d301428fd0b6a013808e276f5c3a048ba2a4b9b529efa95",
+   "bytes": 437,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/menu.svg": {
+   "sha256": "c0ae1bc0ccc9d875821951aec3057332c7067b9c5af4048c4e50d7a2c6c97767",
+   "bytes": 354,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/message-circle.svg": {
+   "sha256": "e53da72139f5b5e6a3167ff71f9685d438faae62a9bae892aa82ede1d5bb4e5c",
+   "bytes": 432,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/minus.svg": {
+   "sha256": "768345f58c8ac543d84d0c28421311a42e1e19ed111e5398c487ea71621195be",
+   "bytes": 308,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/moon.svg": {
+   "sha256": "5dcb8936cb5af818e1c57e8388156c20706e696b12e751deb89ef8795f3fb3f3",
+   "bytes": 409,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/music.svg": {
+   "sha256": "726b4e07f311ee08780e147b92a842738f3a66c741ce6dcad42b4bdef296cd3a",
+   "bytes": 426,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/pause.svg": {
+   "sha256": "d1647846b0edbd04fe0f3deaee64ab6dff7a630e12e8469bc33e8f85c09ee813",
+   "bytes": 389,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/pencil.svg": {
+   "sha256": "3127d07696623dce592d7c9490b78e23b9013d7f332d0446b958852df6dfbe00",
+   "bytes": 454,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/phone.svg": {
+   "sha256": "d12383308917c274fb80399767d3687b28c167e0db252578a39d3e482ada3083",
+   "bytes": 513,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/play.svg": {
+   "sha256": "af17e7cc9024d396bf8561a3a964723c09862c3d30d3cfde4525981169c9a688",
+   "bytes": 381,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/plus.svg": {
+   "sha256": "5dd4c4355396953d696641a33f63f392b8da6ded0a198a70a74169cee0e1e1e5",
+   "bytes": 331,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/printer.svg": {
+   "sha256": "b563d6a368aabe8fbace41bca471df5f7d4b0a0a5b8c53873102d774b959399f",
+   "bytes": 484,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/refresh-cw.svg": {
+   "sha256": "4ec2aa97a75897802ff2d4d3d801fe8f24d0fd448bd25194b0fba3dc02142de2",
+   "bytes": 473,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/search.svg": {
+   "sha256": "288ca0408c791f94aa6a5607161982d35f0172f9641056fc3762129bed2444ab",
+   "bytes": 352,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/send.svg": {
+   "sha256": "f97e47218aeaddf7038d55a92aa48293b820ef3e2e71d613c44bc128455b91e6",
+   "bytes": 442,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/settings.svg": {
+   "sha256": "ee8bca3c67b825299f106e5b6fd0d2d85cc62e27f18c26b6baf54934e60e9916",
+   "bytes": 665,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/share-2.svg": {
+   "sha256": "c380c261b69f8ee70780d8dea6bd9a0b34bf5e41a5dc917f7a0d4538961b59c7",
+   "bytes": 496,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/shield.svg": {
+   "sha256": "9f201d615e5f5033fb0108e2f8fdbefb52254197695e9c50331f3f377db7afe8",
+   "bytes": 463,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/shopping-cart.svg": {
+   "sha256": "5ddd51267a9b574f721b8681149d1001a6fbdf7dbeac7ef251add4a3e0fccf8b",
+   "bytes": 541,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/star.svg": {
+   "sha256": "e6149a63fc0e0159f4502b0d62c06552fce714154f61c35ef34185416f021513",
+   "bytes": 653,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/sun.svg": {
+   "sha256": "c12fe016811cf701766ab8c6d180487fd442df16ee9a1ebe6acec3bab0cc8bcf",
+   "bytes": 559,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/tag.svg": {
+   "sha256": "7687f4f5a06af3b09998d83a901c5eddf6eb9c4dafd8102f9213c6d03095122b",
+   "bytes": 504,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/terminal.svg": {
+   "sha256": "3baecd481ac14f4e3afd827a48f126000baa05e26c1d01f3e7909d4febbba219",
+   "bytes": 340,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/trash-2.svg": {
+   "sha256": "ba4185af0c15db768e7bcedc5b5961280ff8a5f7707c872a1618b43ac6aed41c",
+   "bytes": 467,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/triangle-alert.svg": {
+   "sha256": "648806a420c6dff9bb648b48a0643b17624d7f1c34c4f446dcd771b60f320c60",
+   "bytes": 430,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/upload.svg": {
+   "sha256": "dceeacfcf733ec2b82419c9dc36b05b08dd2b92e7d78da8b0947fca3a6260f92",
+   "bytes": 395,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/user.svg": {
+   "sha256": "06f27267297ed4e3d9fd5cbf14571a4194bd6eeed6c10e8ebe5557ef330049b0",
+   "bytes": 374,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/users.svg": {
+   "sha256": "0663d9c08b38231b37828a12a8c05153d0bf5c94e199122d847522e6893be550",
+   "bytes": 459,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/video.svg": {
+   "sha256": "fdb4d9fef3c1e3b82193c10a3af00203cdb870761f7a49d22576e4014f16694f",
+   "bytes": 426,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/x.svg": {
+   "sha256": "89bdd38b28b5d3f19ddc4e1ba1be40e183840ec0c8754a1a3541c078bd4419fa",
+   "bytes": 332,
+   "licence": "ISC"
+  },
+  "https://cdn.jsdelivr.net/npm/lucide-static@1.89.0/icons/zap.svg": {
+   "sha256": "bab1a9cc7068e56a543a0dcaf1aaea03ac203a59efc55ff564711a304f69aefb",
+   "bytes": 474,
+   "licence": "ISC"
+  }
+ }
+}

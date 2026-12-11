@@ -1,0 +1,28 @@
+{
+  "name": "design-27",
+  "version": "5.0.0",
+  "description": "Web design for coding agents: websites, web apps, dashboards and UI motion. Every check ends with a receipt and a grade.",
+  "author": {
+    "name": "Subbuk987",
+    "url": "https://github.com/Subbuk987"
+  },
+  "homepage": "https://github.com/Subbuk987/design-27",
+  "repository": "https://github.com/Subbuk987/design-27",
+  "license": "MIT",
+  "keywords": ["web-design", "frontend", "accessibility", "design-checker", "offline"],
+  "skills": "./",
+  "interface": {
+    "displayName": "Design 27",
+    "shortDescription": "Web design that checks its own work and prints a receipt.",
+    "longDescription": "Design 27 builds websites, web apps and dashboards, then checks them with an offline checker. The receipt lists what ran, what stayed unverified, and a grade: PASS, PASS-UNVERIFIED or FAIL.",
+    "developerName": "Subbuk987",
+    "category": "Design",
+    "capabilities": [],
+    "websiteURL": "https://github.com/Subbuk987/design-27",
+    "defaultPrompt": [
+      "Build a landing page for my product and check it with Design 27.",
+      "Check this page and fix every HARD finding.",
+      "Review this dashboard with Design 27 read. Make no edits."
+    ]
+  }
+}

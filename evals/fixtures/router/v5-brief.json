@@ -1,0 +1,173 @@
+{
+  "tool": "d27-brief",
+  "schemaVersion": 5,
+  "version": "5.0.0",
+  "generatedAt": "2026-12-09T14:02:19.904Z",
+  "surfaceMode": "pitch",
+  "idea": "",
+  "primary": {
+    "slug": "riso-flamingo",
+    "label": "Riso Flamingo Two-Spot",
+    "surfaceWorld": "Fluorescent-pink stock printed in one riso blue + 8-14px soft radii + visible misregistration offsets",
+    "tokens": {
+      "surfaceCanvas": "#FAD0DC",
+      "surfaceElevated": "#FCE0E8",
+      "inkPrimary": "#14123F",
+      "inkSecondary": "#2E2A66",
+      "accentFocal": "#1F3BC2",
+      "accentInk": "#FFFFFF"
+    },
+    "oklchNote": "Flamingo stock oklch(90% 0.050 359); riso blue #1F3BC2",
+    "fonts": {
+      "display": "Rubik Mono One",
+      "body": "Figtree",
+      "mono": "Martian Mono"
+    },
+    "materialRegister": "Two-Spot Riso Print & Misregistered Ink",
+    "motionPhysics": "Springy 220-340ms with 3-6% overshoot",
+    "compatibleSurfaces": [
+      "pitch",
+      "stage"
+    ],
+    "domains": [
+      "kids",
+      "children",
+      "education",
+      "music",
+      "event",
+      "festival",
+      "playful",
+      "candy",
+      "game",
+      "games",
+      "toy",
+      "pop"
+    ]
+  },
+  "alternate": {
+    "slug": "vellum-monograph",
+    "label": "Vellum Monograph",
+    "surfaceWorld": "Archival vellum + Tufte sidenote rail + 0px corners + 0.5-1px rules",
+    "tokens": {
+      "surfaceCanvas": "#F4F0E6",
+      "surfaceElevated": "#EBE5D8",
+      "inkPrimary": "#191714",
+      "inkSecondary": "#4A433B",
+      "accentFocal": "#8C241E",
+      "accentInk": "#FFFBF5"
+    },
+    "oklchNote": "Archival vellum oklch(96% 0.014 89); oxblood rubric #8C241E",
+    "fonts": {
+      "display": "Newsreader",
+      "body": "Literata",
+      "mono": "IBM Plex Mono"
+    },
+    "materialRegister": "Archival Vellum & Rag Monograph",
+    "motionPhysics": "Poised 320-480ms quintic settle",
+    "compatibleSurfaces": [
+      "guide",
+      "pitch"
+    ],
+    "domains": [
+      "bookshop",
+      "publishing",
+      "history",
+      "archive",
+      "library",
+      "academic",
+      "research",
+      "essay",
+      "law",
+      "scholarship"
+    ]
+  },
+  "rootCss": ":root{--surface-canvas:#FAD0DC;--surface-elevated:#FCE0E8;--ink-primary:#14123F;--ink-secondary:#2E2A66;--accent-focal:#1F3BC2;--accent-ink:#FFFFFF;--motion-base:300ms;--type-display:\"Rubik Mono One\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif;--type-body:\"Figtree\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif}",
+  "themeCss": "@theme inline{--color-canvas:var(--surface-canvas);--color-elevated:var(--surface-elevated);--color-ink:var(--ink-primary);--color-ink-2:var(--ink-secondary);--color-accent:var(--accent-focal);--color-accent-ink:var(--accent-ink);--font-display:var(--type-display);--font-sans:var(--type-body)}",
+  "macrostructure": {
+    "slug": "split-monograph",
+    "label": "Split Monograph",
+    "blueprint": "Sticky left thesis & proof control -> scrolling right specimen plates & falsifiable benchmarks"
+  },
+  "emotion": {
+    "target": "inviting",
+    "valence": "positive",
+    "arousal": "mid",
+    "accentChroma": [
+      0.45,
+      0.9
+    ],
+    "motionMs": [
+      200,
+      400
+    ],
+    "shape": "curved",
+    "complexity": "mid",
+    "accentTuning": null
+  },
+  "domainMatch": null,
+  "campaign": null,
+  "verifiedContrast": {
+    "primaryRatio": 12.73,
+    "secondaryRatio": 9.22,
+    "primaryApcaLc": 83,
+    "secondaryApcaLc": 77.5,
+    "floorMet": true
+  },
+  "signatureContract": {
+    "requireDiegeticMetaphor": true,
+    "requireInteractiveProof": true
+  },
+  "bannedCliche": {
+    "id": "no-badge-stack",
+    "label": "No sparkle or badge pills stacked above section headings"
+  },
+  "bannedDefaults": {
+    "fonts": [
+      "Inter",
+      "Roboto",
+      "Poppins",
+      "Montserrat",
+      "Arial"
+    ],
+    "colors": [
+      "#6366f1",
+      "#a855f7",
+      "#ec4899"
+    ],
+    "patterns": [
+      "generic-purple-gradient",
+      "3-column-icon-cards",
+      "floating-blob-hero"
+    ]
+  },
+  "floors": {
+    "minBodyPx": 16,
+    "minContrastNormal": 4.5,
+    "minContrastLarge": 3,
+    "viewports": [
+      "390x844",
+      "1440x900"
+    ]
+  },
+  "assertions": [
+    {
+      "kind": "aboveTheFold",
+      "selector": "h1"
+    },
+    {
+      "kind": "before",
+      "a": "h1",
+      "b": "main a, main button, .hero a, .hero button"
+    },
+    {
+      "kind": "staysInFrame",
+      "selector": "img, svg, canvas"
+    }
+  ],
+  "requiredRefs": [
+    "SKILL.md",
+    "references/pages.md",
+    "references/words.md"
+  ],
+  "clearedRecent": []
+}

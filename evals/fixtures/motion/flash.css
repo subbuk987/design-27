@@ -1,0 +1,5 @@
+/* M3 fail: an opacity blink 5 times a second. */
+@media (prefers-reduced-motion: no-preference) {
+  .alert { animation: blink 200ms steps(2) infinite; }
+}
+@keyframes blink { 50% { opacity: 0; } }

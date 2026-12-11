@@ -1,214 +1,196 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Design 27 v4.0.0 — Live Interactive DOM Gallery</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design27 v5.0.0: makes the parts and proves the page</title>
+  <meta name="description" content="Design27 writes a palette, type with self-hosted fonts, icons, a logo, motion tokens and a signature figure as real files, wires them into a page, and checks the page offline with a receipt.">
   <style>
     :root {
-      --surface-canvas: #F4F1EA;
-      --surface-elevated: #FFFFFF;
-      --ink-primary: #141210;
-      --ink-secondary: #4A4640;
-      --hairline: rgba(20, 18, 16, 0.16);
-      --accent-focal: #1746D1;
-      --accent-ink: #FFFFFF;
-      --pass: #065F46;
-      --fail: #991B1B;
+      --canvas: #F4F7FD;
+      --panel: #FFFFFF;
+      --ink: #1A1D24;
+      --ink-soft: #464B55;
+      --line: #CDD2DC;
+      --accent: #3E6093;
+      --term-bg: #10131A;
+      --term-ink: #E3E8F1;
+      --term-pass: #8FE0B8;
     }
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     html, body {
       margin: 0;
       overflow-x: clip;
-      background: var(--surface-canvas);
-      color: var(--ink-primary);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: clamp(1rem, 0.2vw + 0.95rem, 1.0625rem);
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size: clamp(1rem, 0.2vw + 0.95rem, 1.125rem);
+      line-height: 1.6;
+    }
+    main { max-width: 72rem; margin-inline: auto; padding: 3rem clamp(1.25rem, 4vw, 2.5rem) 4rem; }
+    .prose { max-width: 44rem; }
+    h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 1rem; text-wrap: balance; }
+    h2 { font-size: 1.5rem; margin: 3rem 0 0.75rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+    .version { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9375rem; color: var(--ink-soft); margin: 0 0 0.5rem; }
+    .pitch { font-size: 1.25rem; margin: 0 0 1.5rem; }
+    a { color: var(--accent); text-underline-offset: 0.2em; transition: text-decoration-color 160ms ease-out; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, pre:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+    pre {
+      background: var(--term-bg);
+      color: var(--term-ink);
+      padding: 1.25rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.875rem;
       line-height: 1.55;
     }
-    header, main {
-      max-width: 82rem;
-      margin-inline: auto;
-      padding-inline: clamp(1.25rem, 4vw, 3rem);
-    }
-    header {
-      padding-block: 2.25rem 1.75rem;
-      border-bottom: 1px solid var(--hairline);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 1.25rem;
-    }
-    .eyebrow {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink-secondary);
-      margin: 0 0 0.5rem;
-    }
-    h1 {
-      margin: 0;
-      font-size: clamp(2rem, 4vw, 3.125rem);
-      line-height: 1.04;
-      letter-spacing: -0.025em;
-      text-wrap: balance;
-    }
-    .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
-    button {
-      font: 600 0.875rem/1 system-ui, sans-serif;
-      padding: 0.65rem 1rem;
-      border: 1px solid var(--hairline);
-      border-radius: 2px;
-      background: var(--surface-elevated);
-      color: var(--ink-primary);
-      cursor: pointer;
-      transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), color 160ms, border-color 160ms;
-    }
-    button[aria-pressed="true"] {
-      background: var(--ink-primary);
-      color: var(--surface-canvas);
-      border-color: var(--ink-primary);
-    }
-    button:focus-visible, a:focus-visible {
-      outline: 2px solid var(--accent-focal);
-      outline-offset: 2px;
-    }
-    .stage-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      padding-block: 1.15rem;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.8125rem;
-    }
-    .pillar-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      padding-bottom: 1rem;
-    }
-    .badge-pass { color: var(--pass); font-weight: 700; }
-    .badge-fail { color: var(--fail); font-weight: 700; }
-    .viewport-wrap {
-      background: #1B1C20;
-      padding: clamp(0.75rem, 2vw, 1.5rem);
-      border-radius: 4px;
-      display: flex;
-      justify-content: center;
-      overflow-x: auto;
-    }
-    iframe {
-      width: 100%;
-      max-width: 1280px;
-      height: 580px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 2px;
-      background: #fff;
-      transition: max-width 220ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+    .p { color: var(--term-pass); }
+    .note { color: var(--ink-soft); font-size: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.5rem; margin: 1.5rem 0; }
+    .grid figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    .grid img { width: 100%; height: auto; display: block; }
+    .grid figcaption { font-size: 1rem; color: var(--ink-soft); padding: 0.75rem 1rem 1rem; border-top: 1px solid var(--line); }
+    .grid figcaption strong { color: var(--ink); }
+    .grid code { overflow-wrap: anywhere; }
+    .wide img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 8px; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; background: var(--panel); font-size: 1rem; }
+    th, td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-weight: 650; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+    footer { max-width: 72rem; margin-inline: auto; padding: 0 clamp(1.25rem, 4vw, 2.5rem) 3rem; color: var(--ink-soft); font-size: 1rem; }
     @media (prefers-reduced-motion: reduce) {
-      button, iframe { transition: none; }
+      a { transition: none; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div>
-      <p class="eyebrow">Design 27 v4.0.0 · Live Interactive DOM Gallery</p>
-      <h1>Inspect real output across pillars and viewports.</h1>
-    </div>
-    <div class="controls" role="group" aria-label="Toggle Design 27 vs Stock AI Baseline">
-      <button id="btn-d27" aria-pressed="true">Design 27 v4.0 Reference (Exit 0)</button>
-      <button id="btn-slop" aria-pressed="false">Stock AI Baseline (Exit 2)</button>
-    </div>
-  </header>
-  <main>
-    <div class="stage-bar">
-      <div id="status" class="badge-pass">d27-check.mjs: EXIT 0 · 0 FLOOR fails · 0 REFLEX warnings</div>
-      <div class="controls" role="group" aria-label="Viewport width">
-        <button data-width="1280px" aria-pressed="true">Desktop 1280px</button>
-        <button data-width="768px" aria-pressed="false">Tablet 768px</button>
-        <button data-width="390px" aria-pressed="false">Mobile 390px</button>
-      </div>
-    </div>
-    <div class="pillar-bar">
-      <div class="controls" role="group" aria-label="Select fixture pillar">
-        <button data-pillar="web" aria-pressed="true">Web + Interactive Gain Bench</button>
-        <button data-pillar="mascot" aria-pressed="false">Mascot Cutout Silhouette</button>
-        <button data-pillar="thumb" aria-pressed="false">YouTube Thumbnail + 160×90 Feed</button>
-      </div>
-    </div>
-    <div class="viewport-wrap">
-      <iframe id="preview" src="../evals/fixtures/design27-saas.html" title="Live rendered fixture"></iframe>
-    </div>
-  </main>
-  <script>
-    const FIXTURES = {
-      web: {
-        d27: "../evals/fixtures/design27-saas.html",
-        slop: "../evals/fixtures/slop-saas.html",
-        passText: "d27-check.mjs: EXIT 0 · 0 FLOOR fails · 0 REFLEX warnings (Web + Interactive Proof)",
-        failText: "d27-check.mjs: EXIT 2 · 6 FLOOR fails · 5 REFLEX warnings (Stock AI Web Slop)"
-      },
-      mascot: {
-        d27: "../evals/fixtures/clean-mascot.html",
-        slop: "../evals/fixtures/slop-mascot.html",
-        passText: "d27-check.mjs --medium=mascot: EXIT 0 · 6 named <g id> groups · --m-cut verified",
-        failText: "d27-check.mjs --medium=mascot: EXIT 2 · blind brightness(0) + missing <g id> groups"
-      },
-      thumb: {
-        d27: "../evals/fixtures/clean-thumb.html",
-        slop: "../evals/fixtures/slop-thumb.html",
-        passText: "d27-check.mjs --medium=thumbnail: EXIT 0 · 3-word hook · 14:28 dead-zone clear",
-        failText: "d27-check.mjs --medium=thumbnail: EXIT 2 · 9-word ceiling fail + dead-zone collision"
-      }
-    };
+<main>
+  <div class="prose">
+    <p class="version">Design27 v5.0.0 &middot; MIT</p>
+    <h1>Design27 makes the parts and proves the page.</h1>
+    <p class="pitch">It writes colours, type with self-hosted fonts, icons, a logo, motion and a signature figure as real files. It wires them into a page. Then an offline checker tests the page and prints a receipt.</p>
+    <p class="note">Every image on this page is real command output from 2026-12-09, made in an empty folder for &ldquo;Rivermark&rdquo;, a made-up product.</p>
+  </div>
 
-    const iframe = document.getElementById("preview");
-    const status = document.getElementById("status");
-    const btnD27 = document.getElementById("btn-d27");
-    const btnSlop = document.getElementById("btn-slop");
+  <h2 id="parts">The six parts</h2>
+  <div class="grid">
+    <figure>
+      <img src="../assets/toolkit/palette.png" width="1200" height="735" alt="Palette sheet: accent and neutral scales in 11 steps, sequential, diverging and categorical chart sets">
+      <figcaption><strong>palette</strong><br><code>WCAG 62/62 pairs light+dark</code></figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/type.png" width="1200" height="540" alt="Type specimen: Figtree at seven scale steps from display to small">
+      <figcaption><strong>type</strong><br><code>1/2 families, fonts 20/120 KB, SHA-256 pinned</code></figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/icons.png" width="750" height="150" alt="Five icons on one grid and one stroke: home, search, menu, close, heart">
+      <figcaption><strong>icons</strong><br><code>sanitised 5/5, stroke 1.75 from body 400</code><br>Offline test icons in Lucide's file layout.</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/logo.png" width="560" height="480" alt="Rivermark logo: a round mark with two chevrons, horizontal and stacked lockups, one-colour versions">
+      <figcaption><strong>logo</strong><br><code>glyphs 9/9 in Figtree, 16px test, 18 files</code></figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/motion.png" width="720" height="450" alt="Motion tokens, calm: enter, exit and reduced-motion durations per tier, and three easing curves">
+      <figcaption><strong>motion</strong><br><code>exit &lt;= 0.85x enter, reduced-motion twin present</code><br>Drawn from the generated <code>motion.tokens.json</code>.</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/figure-gauge.png" width="600" height="400" alt="Cutfold gauge figure: a paper-cut dial with a needle and a blue red-line arc">
+      <figcaption><strong>figure</strong><br><code>483 B brotli, A8 contrast 8/8 pairs</code></figcaption>
+    </figure>
+  </div>
 
-    let activePillar = "web";
-    let activeVariant = "d27";
+  <h2 id="page">The page</h2>
+  <div class="wide">
+    <img src="../assets/toolkit/page-1440.png" width="1440" height="900" alt="Rivermark page skeleton at 1440 px: the logo in the nav, a large name, one button, and the tape-reels figure in the hero">
+  </div>
+  <p class="note prose"><code>page</code> wrote this skeleton with every part wired in. The section titles are slots for the agent's copy.</p>
+  <pre tabindex="0" aria-label="Real receipt for the page"><code><span class="p">Receipt: PASS | 1 file(s), 71 rules | HARD 0, SOFT 0, waived 0 | render: chrome-cdp 390x844 1440x900 1440x2600</span></code></pre>
 
-    function renderFrame() {
-      const cfg = FIXTURES[activePillar];
-      iframe.src = cfg[activeVariant];
-      const isPass = activeVariant === "d27";
-      btnD27.setAttribute("aria-pressed", String(isPass));
-      btnSlop.setAttribute("aria-pressed", String(!isPass));
-      status.className = isPass ? "badge-pass" : "badge-fail";
-      status.textContent = isPass ? cfg.passText : cfg.failText;
-    }
+  <h2 id="figures">Cutfold figures</h2>
+  <p class="prose">A paper cut-out seen from the front: solid fills and a hard offset shadow. Each figure shows one value and moves with the pointer or the keyboard. Under reduced motion, it lands in one frame.</p>
+  <div class="grid">
+    <figure>
+      <img src="../assets/toolkit/figure-gauge.png" width="600" height="400" alt="Gauge: a dial with a needle and a red-line arc">
+      <figcaption><strong>gauge</strong>: load as a share of capacity</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/figure-lighthouse.png" width="600" height="400" alt="Lighthouse: a tower whose beam turns toward a small ship">
+      <figcaption><strong>lighthouse</strong>: bearing of a watched service</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/figure-tape-reels.png" width="600" height="400" alt="Tape reels: two reels joined by a tape, with a progress bar">
+      <figcaption><strong>tape-reels</strong>: position in an event stream</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/figure-balance-scale.png" width="600" height="400" alt="Balance scale: a beam with two pans and a sliding weight">
+      <figcaption><strong>balance-scale</strong>: budget left over or overspent</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/figure-orrery.png" width="600" height="400" alt="Orrery: rings around a centre, with planets on arms">
+      <figcaption><strong>orrery</strong>: how many agents work in a run</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/toolkit/figure-prism.png" width="600" height="400" alt="Prism: a beam enters a triangle and splits into bands">
+      <figcaption><strong>prism</strong>: how many segments the data splits into</figcaption>
+    </figure>
+  </div>
 
-    btnD27.addEventListener("click", () => {
-      activeVariant = "d27";
-      renderFrame();
-    });
-    btnSlop.addEventListener("click", () => {
-      activeVariant = "slop";
-      renderFrame();
-    });
-    document.querySelectorAll("[data-pillar]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activePillar = btn.dataset.pillar;
-        document.querySelectorAll("[data-pillar]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-        renderFrame();
-      });
-    });
-    document.querySelectorAll("[data-width]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        iframe.style.maxWidth = btn.dataset.width;
-        document.querySelectorAll("[data-width]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-      });
-    });
-  </script>
+  <h2 id="try">Try it in 30 seconds</h2>
+  <pre tabindex="0" aria-label="Try-it commands"><code>d27() { npx -y github:Subbuk987/design-27#v5.0.0 "$@"; }
+d27 brief --prompt "A field log for river survey teams" --category saas --tone calm
+d27 palette
+d27 motion calm
+d27 figure gauge
+d27 page --name "Rivermark"
+d27 check index.html --full</code></pre>
+  <p class="note prose">None of these commands use the network. Node 18 or later. Without Chrome, the best grade is <code>PASS-UNVERIFIED</code>.</p>
+
+  <h2 id="commands">23 commands in 4 families</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Family</th><th scope="col">Commands</th></tr></thead>
+      <tbody>
+        <tr><td>Make</td><td><code>brief</code> <code>palette</code> <code>type</code> <code>icons</code> <code>logo</code> <code>motion</code> <code>figure</code> <code>page</code></td></tr>
+        <tr><td>Refine</td><td><code>polish</code> <code>bolder</code> <code>quieter</code> <code>simplify</code> <code>recolor</code> <code>typeset</code> <code>animate</code> <code>adapt</code> <code>harden</code></td></tr>
+        <tr><td>System</td><td><code>extract</code> <code>export</code> <code>doctor</code></td></tr>
+        <tr><td>Show</td><td><code>variants</code> <code>check</code> <code>compare</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="network">The network rule</h2>
+  <ul class="prose">
+    <li><code>check</code> and the render never use the network.</li>
+    <li>Only <code>type</code>, <code>icons</code> and <code>logo</code> download, and only files pinned in <code>data/manifest/</code> by SHA-256. A mismatch stops the command.</li>
+    <li><code>--offline</code> turns any download into an error. The receipt lists every download on a <code>fetched:</code> line.</li>
+    <li>Zero runtime dependencies. No telemetry. Threat model: <a href="https://github.com/Subbuk987/design-27/blob/main/SECURITY.md">SECURITY.md</a>.</li>
+  </ul>
+
+  <h2 id="install">Install</h2>
+  <pre tabindex="0" aria-label="Install commands"><code>/plugin marketplace add Subbuk987/design-27          # Claude Code
+/plugin install design-27@design-27
+
+npx skills add Subbuk987/design-27#v5.0.0 -g --agent codex     # or cursor, claude-code
+
+git clone --branch v5.0.0 https://github.com/Subbuk987/design-27 ~/.claude/skills/design-27</code></pre>
+
+  <h2 id="credits">Inspired by</h2>
+  <ul class="prose">
+    <li><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a>: command families for design work.</li>
+    <li><a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a>: a floor that cannot be waived.</li>
+    <li><a href="https://github.com/lucasmarkes/hairline">lucasmarkes/hairline</a>: interactive figures from a product's own domain. Cutfold has its own style, code and objects.</li>
+    <li><a href="https://github.com/GoogleChrome/modern-web-guidance">GoogleChrome/modern-web-guidance</a>: modern platform patterns.</li>
+  </ul>
+  <p class="note prose">No text or code is copied. Fonts and icons keep their own licences (OFL 1.1 or Apache 2.0 fonts; Lucide ISC, Tabler MIT, Phosphor MIT); each command writes a <code>LICENSES.md</code>.</p>
+</main>
+<footer>
+  <p>Design27 is MIT licensed. Source and tests: <a href="https://github.com/Subbuk987/design-27">github.com/Subbuk987/design-27</a>.</p>
+</footer>
 </body>
 </html>

@@ -1,8 +1,8 @@
 /**
- * Design 27 v4.0.0 — Linear Comment-Only Inline Disable & Scoped Opt-Out Waiver Parser
+ * Design 27 inline waiver parser (comment-only, linear time).
  * Supports: d27-disable, d27-disable-next-line, d27-disable-line, d27-allow, and data-d27-allow="..."
  * Security: linear-time parsing (no ReDoS), comment-only extraction (no string-literal spoofing),
- *           and blanket `all` waivers can NEVER suppress unwaivable Tier 1 FLOOR rules.
+ *           blanket `all` waivers never suppress HARD rules, and a waiver needs a reason of 20+ characters.
  */
 
 const MAX_DIRECTIVE_LINE_LEN = 512;
@@ -87,16 +87,20 @@ export function parseIgnores(content) {
   return directives;
 }
 
-export function matchIgnore(directives, ruleId, lineNum, tier = "REFLEX") {
+const MIN_REASON_CHARS = 20;
+
+export function matchIgnore(directives, ruleId, lineNum, tier = "SOFT") {
   const id = ruleId.toLowerCase();
   for (const d of directives) {
     const explicitMatch = d.rules.has(id);
     const wildcardMatch = d.rules.has("all");
-    // Blanket `all` waivers cannot silence unwaivable Tier 1 FLOOR rules
-    if (!explicitMatch && !(wildcardMatch && tier !== "FLOOR")) continue;
+    // Blanket `all` waivers cannot silence HARD rules; a waiver without a real reason silences nothing.
+    if (!explicitMatch && !(wildcardMatch && tier !== "HARD")) continue;
+    if (d.reason.length < MIN_REASON_CHARS) continue;
     if (d.targetLine === null || d.targetLine === lineNum) {
       d.hitCount += 1;
-      return d;
+      // An explicit waiver on a HARD rule is refused, and the caller reports it.
+      return explicitMatch && tier === "HARD" ? { hardRefused: true, line: d.line, reason: d.reason } : d;
     }
   }
   return null;
@@ -108,7 +112,7 @@ export function getUnusedIgnores(directives, relFile) {
     .map((d) => ({
       file: relFile,
       line: d.line,
-      tier: "REFLEX",
+      tier: "SOFT",
       rule: "d27/unused-ignore",
       message: `Inline directive \`${d.kind}: ${[...d.rules].join(", ")}\` suppressed zero findings.`,
       fix: "Remove the stale inline ignore comment so future regressions are not silently swallowed.",

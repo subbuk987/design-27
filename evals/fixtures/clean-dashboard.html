@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tracewell: incidents</title>
+  <style>
+    :root {
+      --surface-canvas: #F4F5F2;
+      --surface-panel: #FFFFFF;
+      --ink-primary: #15181B;
+      --ink-secondary: #3F454C;
+      --accent-focal: #1F5F8B;
+      --accent-ink: #FFFFFF;
+      --line: #D5D8D3;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; font-size: 1rem; line-height: 1.5; background: var(--surface-canvas); color: var(--ink-primary); overflow-x: clip; }
+    .shell { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); min-height: 100vh; }
+    nav { border-right: 1px solid var(--line); padding: 1rem; }
+    nav a { display: block; padding: 0.5rem 0.75rem; min-block-size: 2.75rem; color: var(--ink-primary); text-decoration: none; border-radius: 6px; }
+    nav a[aria-current="page"] { background: var(--surface-panel); }
+    main { padding: 1.5rem; min-width: 0; }
+    h1 { font-size: 1.5rem; margin: 0 0 1rem; }
+    .meta { color: var(--ink-secondary); }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; background: var(--surface-panel); font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: 0.625rem 0.75rem; border-bottom: 1px solid var(--line); }
+    th { font-weight: 600; color: var(--ink-secondary); }
+    .btn { display: inline-flex; align-items: center; min-block-size: 2.75rem; padding: 0 1rem; border: 0; border-radius: 6px; background: var(--accent-focal); color: var(--accent-ink); font: inherit; cursor: pointer; transition: background-color 160ms var(--ease-out); }
+    .btn:hover { background: #174A6D; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent-focal); outline-offset: 2px; }
+    @media (max-width: 720px) { .shell { grid-template-columns: minmax(0, 1fr); } nav { border-right: 0; border-bottom: 1px solid var(--line); } }
+    @media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <nav aria-label="Main">
+      <a href="#incidents" aria-current="page">Incidents</a>
+      <a href="#services">Services</a>
+      <a href="#on-call">On-call</a>
+    </nav>
+    <main>
+      <h1>Open incidents</h1>
+      <p class="meta">3 open, oldest opened 42 minutes ago.</p>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Service</th><th scope="col">Status</th><th scope="col">p99 latency</th><th scope="col">Owner</th></tr></thead>
+        <tbody>
+          <tr><td>checkout-api</td><td>Investigating</td><td>4,810 ms</td><td>R. Okafor</td></tr>
+          <tr><td>search-index</td><td>Mitigated</td><td>612 ms</td><td>L. Brandt</td></tr>
+          <tr><td>email-relay</td><td>Monitoring</td><td>238 ms</td><td>S. Iyer</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p><button class="btn" type="button">Acknowledge checkout-api</button></p>
+    </main>
+  </div>
+</body>
+</html>

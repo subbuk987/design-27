@@ -1,38 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" data-asset="verified" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Design 27 v4.0 CLI deterministic verification output: EXIT 2 on stock slop vs EXIT 0 on Design 27 build">
-  <!-- d27-disable: no-overflow-x-hidden, no-transition-all : left panel depicts CLI failure output -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t2">
+  <title id="t2">Design 27 v5.0.0 checker output: a real FAIL receipt (3 of 14 findings shown), and the PASS-UNVERIFIED form without Chrome</title>
   <rect width="1200" height="320" rx="10" fill="#0D0F14"/>
-  <rect width="1200" height="38" rx="10" fill="#161922"/>
-  <rect y="28" width="1200" height="10" fill="#161922"/>
-  <text x="20" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#A6ACB8">DETERMINISTIC FLOOR CHECKER — node evals/run-eval.mjs</text>
-  <text x="1180" y="24" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">ZERO DEPENDENCIES · NODE ESM</text>
-
-  <!-- Left: Stock Slop Output -->
-  <g transform="translate(24, 58)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
-    <text x="0" y="16" fill="#9CA3AF">$ node scripts/d27-check.mjs evals/fixtures/slop-saas.html</text>
-    <text x="0" y="42" font-weight="700" fill="#F87171">Scanned 1 file(s): 6 FLOOR fail(s), 5 REFLEX warning(s)  [EXIT 2]</text>
-    <text x="0" y="70" fill="#FCA5A5">  [FLOOR]  slop-saas.html:7  (no-overflow-x-hidden)</text>
-    <text x="0" y="88" fill="#9CA3AF">           Fix: Replace overflow-x: hidden with overflow-x: clip.</text>
-    <text x="0" y="114" fill="#FCA5A5">  [FLOOR]  slop-saas.html:9  (no-transition-all)</text>
-    <text x="0" y="132" fill="#9CA3AF">           Fix: Name explicit GPU properties (transform, opacity).</text>
-    <text x="0" y="158" fill="#FCD34D">  [REFLEX] slop-saas.html:11 (no-purple-slop-gradient)</text>
-    <text x="0" y="176" fill="#9CA3AF">           Fix: Replace with brief-calibrated 60/30/10 :root tokens.</text>
-    <text x="0" y="202" fill="#FCD34D">  [REFLEX] slop-saas.html:24 (no-emoji-ui-icon · no-hype-copy)</text>
-    <text x="0" y="220" fill="#9CA3AF">           Fix: Remove emoji &amp; rewrite hype copy in plain language.</text>
-  </g>
-
-  <line x1="628" y1="54" x2="628" y2="296" stroke="#272B36" stroke-width="1"/>
-
-  <!-- Right: Design 27 Clean Output -->
-  <g transform="translate(652, 58)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
-    <text x="0" y="16" fill="#9CA3AF">$ node scripts/d27-check.mjs evals/fixtures/design27-saas.html --render</text>
-    <text x="0" y="42" font-weight="700" fill="#34D399">Scanned 1 file(s) [chrome-cdp]: 0 FLOOR, 0 REFLEX  [EXIT 0]</text>
-
-    <text x="0" y="82" fill="#9CA3AF">$ node scripts/d27-deal.mjs --prompt "Audio field recorder" --medium web</text>
-    <text x="0" y="108" fill="#60A5FA">{</text>
-    <text x="0" y="128" fill="#ECEEF2">  "schemaVersion": 4, "medium": "web",</text>
-    <text x="0" y="148" fill="#ECEEF2">  "primary": { "slug": "academy-film-leader" },</text>
-    <text x="0" y="168" fill="#ECEEF2">  "macrostructure": { "slug": "interactive-oscilloscope" },</text>
-    <text x="0" y="188" fill="#FCD34D">  "signatureContract": { "requireInteractiveProof": true }</text>
-    <text x="0" y="208" fill="#60A5FA">}</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    <text x="24" y="30" font-weight="700" fill="#C9CED8">node scripts/d27-cli.mjs check evals/fixtures/slop-saas.html --full</text>
+    <text x="1176" y="30" text-anchor="end" fill="#6EE7B7">ZERO DEPENDENCIES &#183; ZERO NETWORK</text>
+    <text x="24" y="66" fill="#FCA5A5">HARD slop-saas.html:1 body-font-floor: Body copy is below the 16px floor (static CSS).</text>
+    <text x="24" y="86" fill="#C9CED8">  Fix: Set `body { font-size: clamp(1rem, 0.25vw + 0.95rem, 1.125rem); }` (`&gt;= 16px`).</text>
+    <text x="24" y="112" fill="#FCA5A5">HARD slop-saas.html:8 wcag-contrast-fail: `.btn` text #fff on #6366f1 has ratio 4.47:1 (&lt; 4.5:1).</text>
+    <text x="24" y="132" fill="#C9CED8">  Fix: no text lightness passes on this background: change the background</text>
+    <text x="24" y="158" fill="#FCD34D">SOFT slop-saas.html:18 no-ai-slop-vocabulary: Generic AI phrasing (seamless).</text>
+    <text x="24" y="178" fill="#C9CED8">  Fix: Name the concrete mechanism, number or object instead.</text>
+    <text x="24" y="210" font-weight="700" fill="#FCA5A5">Receipt: FAIL | 1 file(s), 46 rules | HARD 9, SOFT 5, waived 0 | render: chrome-cdp 390x844 1440x900</text>
+    <text x="24" y="250" fill="#C9CED8">on a machine without Chrome, the render does not run:</text>
+    <text x="24" y="278" font-weight="700" fill="#6EE7B7">Receipt: PASS-UNVERIFIED | ... | render: not run | unverified: render</text>
+    <text x="24" y="302" fill="#C9CED8">  A skipped render is never a PASS.</text>
   </g>
 </svg>

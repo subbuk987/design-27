@@ -1,0 +1,15 @@
+/* Hand-written motion that follows every rule: tiers on the grid, short exits, a reduce twin. */
+:root {
+  --d27-dur-component: 250ms;
+  --d27-dur-component-exit: 200ms;
+  --d27-ease-enter: cubic-bezier(0, 0, 0, 1);
+  --d27-ease-exit: cubic-bezier(0.3, 0, 1, 1);
+  --d27-shift: 8px;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --d27-dur-component: 150ms; --d27-dur-component-exit: 100ms; --d27-shift: 0px; }
+}
+.toast { animation: toast-in var(--d27-dur-component) var(--d27-ease-enter) both; }
+.spinner { animation: spin 800ms linear infinite; }
+@keyframes toast-in { from { opacity: 0; transform: translateY(var(--d27-shift)); } }
+@keyframes spin { to { transform: rotate(1turn); } }

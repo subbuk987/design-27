@@ -1,0 +1,13 @@
+{
+  "name": "design-27",
+  "version": "5.0.0",
+  "description": "Web design for coding agents: websites, web apps, dashboards and UI motion. Every check ends with a receipt and a grade.",
+  "author": {
+    "name": "Subbuk987",
+    "url": "https://github.com/Subbuk987"
+  },
+  "homepage": "https://github.com/Subbuk987/design-27",
+  "repository": "https://github.com/Subbuk987/design-27",
+  "license": "MIT",
+  "keywords": ["web-design", "frontend", "accessibility", "design-checker", "offline"]
+}

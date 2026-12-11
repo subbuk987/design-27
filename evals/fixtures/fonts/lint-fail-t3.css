@@ -1,0 +1,3 @@
+:root { --text-base: 15px; --text-xl: clamp(18px, 2vw, 30px); --leading-body: 1.5; --measure: 65ch; --font-body: "Figtree", sans-serif; }
+body { font-family: var(--font-body); font-size: var(--text-base); line-height: var(--leading-body); }
+p { max-inline-size: var(--measure); }

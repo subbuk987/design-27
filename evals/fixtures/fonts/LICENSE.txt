@@ -1,0 +1,2 @@
+Figtree by Erik Kennedy. Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree). SIL Open Font License 1.1 (https://openfontlicense.org).
+Files are the unmodified Google Fonts downloads pinned in data/manifest/fonts.json; used for offline tests.

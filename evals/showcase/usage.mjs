@@ -1,7 +1,28 @@
 #!/usr/bin/env node
 // Sum tokens, cost and wall time from Claude Code subagent transcripts (JSONL).
 // Usage: node evals/showcase/usage.mjs <label>=<a.jsonl>[,<nested.jsonl>...] ...
+//        node evals/showcase/usage.mjs --load-sets   (bytes and ~tokens of each v5 task load set)
 import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+// Same load sets and byte budgets as the Token Budget eval (bytes / 4 = tokens).
+export const LOAD_SETS = {
+  "Pitch (landing)": { files: ["SKILL.md", "references/pages.md", "references/worlds.md", "references/words.md"], budget: 25600 },
+  "Desk (dashboard)": { files: ["SKILL.md", "references/apps.md", "references/interaction.md"], budget: 20480 },
+  "read (review only)": { files: ["SKILL.md", "references/review.md"], budget: 10240 },
+};
+
+if (process.argv[2] === "--load-sets") {
+  console.log("| Task | Files | Bytes | ~Tokens | Budget |");
+  console.log("|---|---|---:|---:|---:|");
+  for (const [task, { files, budget }] of Object.entries(LOAD_SETS)) {
+    const bytes = files.reduce((n, f) => n + (fs.existsSync(path.join(repo, f)) ? fs.statSync(path.join(repo, f)).size : 0), 0);
+    console.log(`| ${task} | ${files.join(" + ")} | ${bytes} | ${Math.round(bytes / 4)} | ${budget} |`);
+  }
+  process.exit(0);
+}
 
 // USD per 1M tokens, Anthropic first-party rates (claude-api skill, cached 2026-11-03).
 // Cache write: 1.25x input (5m TTL), 2x input (1h TTL).

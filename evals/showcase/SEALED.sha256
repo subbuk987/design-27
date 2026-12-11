@@ -1,0 +1,2 @@
+# Note: SHA-256 of skills27/.arena/prompts/sealed.json (10 held-out prompts, kept outside the repo). Check: cd .arena/prompts && shasum -a 256 -c <this file>
+0e243943d0e7f6ed412cc930df7e4f9ee0e130c6aa152b3c91ab5eab00b3b7f2  sealed.json

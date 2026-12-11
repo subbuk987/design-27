@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tide table</title>
+<style>
+:root { color-scheme: light dark; --d27-bg: #ffffff; --d27-text: #1a1a1a; }
+body { background: var(--d27-bg); color: var(--d27-text); line-height: 1.5; }
+h1 { font-size: clamp(1.5rem, 1rem + 3vw, 3.5rem); }
+.lede { font-size: 1.125rem; }
+img { max-inline-size: 100%; height: auto; }
+:focus:not(:focus-visible) { outline: none; }
+:focus-visible { outline: 2px solid #1a1a1a; outline-offset: 2px; }
+@media print { .lede { font-size: 12px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Tide table for March</h1>
+<p class="lede">High water at 06:12 and 18:40.</p>
+<img src="harbour.jpg" alt="The harbour at low tide" width="1200" height="800" fetchpriority="high">
+<img src="pier-960.jpg" srcset="pier-480.jpg 480w, pier-960.jpg 960w" sizes="(min-width: 60rem) 50vw, 100vw" alt="The north pier" width="960" height="640" fetchpriority="high">
+<picture><source srcset="gauge.avif 1x, gauge@2x.avif 2x" type="image/avif"><img src="gauge.jpg" alt="The tide gauge" style="aspect-ratio: 4 / 3" loading="lazy"></picture>
+<dialog id="saved"><p>Tide alert saved.</p><form method="dialog"><button>Close the alert</button></form></dialog>
+</main>
+</body>
+</html>

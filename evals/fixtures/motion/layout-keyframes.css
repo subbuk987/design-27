@@ -1,0 +1,6 @@
+/* M11 fail: keyframes animate layout. M4 fail: 120ms is off the 50 ms grid. */
+:root { --d27-dur-feedback: 120ms; }
+@media (prefers-reduced-motion: no-preference) {
+  .drawer { animation: grow var(--d27-dur-feedback) cubic-bezier(0, 0, 0, 1) both; }
+}
+@keyframes grow { from { width: 0; margin-left: 40px; } to { width: 320px; } }

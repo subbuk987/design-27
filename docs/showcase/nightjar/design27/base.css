@@ -1,0 +1,26 @@
+/* Nightjar shared base. Colours come from palette.css, type from type.css, motion from motion.css. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--d27-bg);color:var(--d27-text);font-family:var(--font-body);font-size:var(--text-base);line-height:1.55;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+img,svg{max-inline-size:100%;display:block}
+a{color:var(--d27-link)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--d27-focus);outline-offset:2px}
+.vh{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;inset-inline-start:.5rem;inset-block-start:-6rem;z-index:100;padding:.75rem 1rem;background:var(--d27-raised);color:var(--d27-text);border:2px solid var(--d27-focus)}
+.skip:focus{inset-block-start:.5rem}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.logo{display:inline-flex;align-items:center;gap:.6rem;color:inherit;text-decoration:none;min-block-size:44px;font-family:var(--font-display);font-weight:700;font-size:1.35rem;letter-spacing:-.01em}
+.logo img{inline-size:28px;block-size:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-block-size:48px;padding-inline:1.25rem;border:1.5px solid var(--d27-text);background:transparent;color:var(--d27-text);font-weight:600;text-decoration:none;cursor:pointer;transition:background-color var(--d27-dur-feedback) var(--d27-ease-move),color var(--d27-dur-feedback) var(--d27-ease-move),transform var(--d27-dur-feedback) var(--d27-ease-move)}
+.btn:hover{background:var(--d27-text);color:var(--d27-bg)}
+.btn:active{transform:translateY(1px)}
+.btn--primary{background:var(--d27-accent);border-color:var(--d27-accent);color:var(--d27-on-accent)}
+.btn--primary:hover{background:color-mix(in oklab,var(--d27-accent),white 14%);border-color:color-mix(in oklab,var(--d27-accent),white 14%);color:var(--d27-on-accent)}
+.btn .d27-icon{inline-size:1.1em;block-size:1.1em}
+.btn--sm{min-block-size:40px;padding-inline:1rem;font-size:.95rem}
+kbd{font-family:var(--font-mono);font-size:.78rem;padding:.05rem .4rem;border:1px solid var(--d27-border-strong);border-block-end-width:2px;background:var(--d27-raised)}
+li,dd,dt{max-inline-size:none}

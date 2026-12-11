@@ -1,0 +1,21 @@
+{
+  "color": {
+    "$type": "color",
+    "light": {
+      "bg": { "$value": "#f4f7fb" },
+      "raised": { "$value": "#fcfdff" },
+      "border": { "$value": "#d5d7dc" },
+      "border-strong": { "$value": "#c9ccd2" },
+      "text": { "$value": "#1b1d22" },
+      "accent": { "$value": "#ffe066" }
+    },
+    "dark": {
+      "bg": { "$value": "#0e0f12" },
+      "raised": { "$value": "#212223" },
+      "border": { "$value": "#313336" },
+      "border-strong": { "$value": "#7c8088" },
+      "text": { "$value": "#e5e8ee" },
+      "accent": { "$value": "#00c7df" }
+    }
+  }
+}

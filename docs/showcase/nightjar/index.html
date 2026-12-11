@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-d27-category="landing">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Nightjar: error and performance monitoring that logs each bug once</title>
+<meta name="description" content="Nightjar groups production errors by stack trace, ties them to releases, and keeps the performance traces and session context that explain them. Sample site with sample data.">
+<link rel="icon" href="design27/logo/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="design27/palette.css">
+<link rel="stylesheet" href="design27/type.css">
+<link rel="stylesheet" href="design27/motion.css">
+<link rel="stylesheet" href="design27/icons/icons.css">
+<link rel="stylesheet" href="design27/base.css">
+<link rel="stylesheet" href="site.css">
+<link rel="preload" href="design27/fonts/newsreader-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<!-- d27:genome {"radius":0,"ratio":1.2,"density":"regular","hero":"split","heroFill":"bg","rule":1} -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="top" data-d27-region="header">
+  <div class="wrap">
+    <div data-d27-region="header-start"><a class="logo" href="index.html" data-d27-object="logo" aria-label="Nightjar home"><img src="design27/logo/mark.svg" alt="" width="28" height="28"><span>Nightjar</span></a></div>
+    <nav data-d27-object="nav" aria-label="Main">
+      <ul>
+        <li><a href="#nightfall">Nightfall</a></li>
+        <li><a href="#perch">Perch</a></li>
+        <li><a href="#field-log">Field log</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+    </nav>
+    <div data-d27-region="header-end"><a class="btn btn--primary btn--sm" data-d27-object="cta" href="dashboard.html">Log your first sighting</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" data-d27-region="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="hero-copy">
+        
+        <h1 id="h1">Every production bug is a <span class="hl">sighting</span>. Nightjar logs it once.</h1>
+        <p class="lede">The watch for software teams that ship at all hours. Nightjar groups errors by stack trace, ties each one to the release that brought it, and keeps the traces and session context that explain it.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" data-d27-object="hero-cta" href="dashboard.html">Log your first sighting <svg class="d27-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <button class="btn" type="button" id="catch">Release a bug</button>
+        </div>
+        <p class="hero-note">The scene and the panel are live. Release a bug and watch the bird log it. The site and every number on it are sample data.</p>
+      </div>
+
+      <div class="stage">
+        <div class="art" id="hero-art">
+          <svg viewBox="0 0 720 640" preserveAspectRatio="xMidYMid slice" data-art="hero" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop class="s-top" offset="0"/><stop class="s-mid" offset=".55"/><stop class="s-low" offset="1"/></linearGradient>
+              <radialGradient id="halo"><stop class="h-in" offset="0"/><stop class="h-out" offset="1"/></radialGradient>
+            </defs>
+            <g id="sky" class="ent ent-sky" data-plane style="--k:2">
+              <rect width="720" height="640" fill="url(#skyg)"/>
+              <circle cx="560" cy="118" r="230" fill="url(#halo)"/>
+              <g class="f-star">
+                <circle class="twinkle" cx="60" cy="60" r="1.6"/><circle class="twinkle" cx="140" cy="130" r="1.2"/><circle class="twinkle" cx="236" cy="48" r="1.8"/><circle class="twinkle" cx="320" cy="108" r="1.2"/><circle class="twinkle" cx="388" cy="40" r="1.5"/><circle class="twinkle" cx="454" cy="150" r="1.1"/><circle class="twinkle" cx="660" cy="46" r="1.6"/><circle class="twinkle" cx="690" cy="196" r="1.2"/><circle class="twinkle" cx="30" cy="190" r="1.4"/><circle class="twinkle" cx="190" cy="206" r="1.1"/><circle class="twinkle" cx="300" cy="196" r="1.5"/>
+              </g>
+              <circle class="f-moon" cx="560" cy="118" r="56"/>
+              <circle class="f-crater" cx="540" cy="102" r="11"/><circle class="f-crater" cx="582" cy="136" r="8"/><circle class="f-crater" cx="556" cy="142" r="5"/>
+            </g>
+            <g id="far" class="ent ent-far" data-plane style="--k:5">
+              <path class="f-ridge1" d="M0 420 C70 360 130 372 200 392 C270 412 330 340 420 352 C520 366 590 330 720 372 L720 640 L0 640Z"/>
+              <path class="f-ridge2" d="M0 470 C90 430 170 452 260 440 C360 426 440 466 540 448 C620 434 680 440 720 452 L720 640 L0 640Z"/>
+              <g class="f-ridge2"><path d="M606 440 l10 -46 l10 46Z"/><path d="M630 444 l12 -58 l12 58Z"/><path d="M660 442 l9 -40 l9 40Z"/><path d="M52 458 l9 -38 l9 38Z"/><path d="M74 456 l11 -50 l11 50Z"/></g>
+            </g>
+            <g id="subject" class="ent ent-subject" data-plane style="--k:9">
+              <path class="f-branch" d="M-30 312 C150 304 420 296 760 270 L760 296 C450 326 150 340 -30 352Z"/>
+              <path class="f-bark" d="M-30 312 C150 304 420 296 760 270 L760 275 C450 301 150 309 -30 317Z"/>
+              <path class="f-branch" d="M500 292 C540 262 590 246 650 244 C600 262 566 280 548 300Z"/>
+              <g transform="translate(78 148) scale(1.22)">
+                <g id="bird" class="breathe">
+                  <path class="f-bird" d="M0 40 L22 30 C30 6 70 -6 108 2 C150 8 190 20 236 40 C290 62 340 82 392 112 L432 128 L422 144 C380 136 330 134 290 134 C220 138 150 126 104 100 C70 88 40 70 20 56Z"/>
+                  <path class="f-shade" d="M92 44 C150 46 250 72 386 126 L340 128 C250 114 150 94 108 70Z"/>
+                  <path class="f-rim" d="M108 2 C150 8 190 20 236 40 C290 62 340 82 392 112 C340 92 290 72 236 50 C190 30 150 16 108 9Z"/>
+                  <g class="f-mottle"><ellipse cx="150" cy="30" rx="22" ry="5"/><ellipse cx="205" cy="52" rx="26" ry="5"/><ellipse cx="262" cy="78" rx="26" ry="5"/><ellipse cx="320" cy="100" rx="22" ry="4"/><ellipse cx="96" cy="18" rx="10" ry="3.5"/><path d="M340 124 l50 6 l-2 8 l-50 -6Z"/><path d="M372 130 l40 6 l-2 8 l-40 -6Z"/></g>
+                  <path class="f-throat" d="M20 56 C32 68 54 76 76 80 C54 86 28 76 14 62Z"/>
+                  <circle class="f-eye eyeglow" cx="62" cy="26" r="20" opacity=".35"/>
+                  <circle class="f-eye" cx="62" cy="26" r="12"/>
+                  <ellipse class="f-pupil" cx="60" cy="26" rx="4.5" ry="9"/>
+                  <ellipse class="f-lid lid" cx="62" cy="26" rx="14" ry="13"/>
+                </g>
+              </g>
+            </g>
+            <g id="near" class="ent ent-near" data-plane style="--k:14">
+              <path class="f-leaf" d="M-10 0 C60 10 120 40 150 100 C100 80 40 70 -10 90Z"/>
+              <path class="f-leaf" d="M70 0 C110 30 150 40 220 36 C190 70 140 80 100 70Z"/>
+              <path class="f-leaf" d="M0 640 L0 560 C20 520 24 580 40 540 C46 580 60 520 74 560 C84 590 94 540 110 586 L120 640Z"/>
+              <path class="f-leaf" d="M720 640 L720 570 C700 520 696 580 680 536 C672 586 656 530 642 574 C632 600 618 560 600 606 L596 640Z"/>
+            </g>
+            <g id="fx" class="ent ent-fx" data-plane style="--k:18">
+              <g class="drift"><g class="moth" transform="translate(300 120) scale(1.5)"><ellipse class="w f-moth" cx="-6" cy="0" rx="7" ry="5"/><ellipse class="w f-moth" cx="6" cy="0" rx="7" ry="5"/><rect class="f-pupil" x="-1" y="-4" width="2" height="9"/></g></g>
+              <g class="drift b"><g class="moth" transform="translate(440 200) scale(1.5)"><ellipse class="w f-moth" cx="-5" cy="0" rx="6" ry="4"/><ellipse class="w f-moth" cx="5" cy="0" rx="6" ry="4"/><rect class="f-pupil" x="-1" y="-3" width="2" height="7"/></g></g>
+              <g id="catchMoth" opacity="0" transform="translate(700 40)"><circle class="f-glow" r="16" opacity=".25"/><ellipse class="w f-moth" cx="-6" cy="0" rx="8" ry="6"/><ellipse class="w f-moth" cx="6" cy="0" rx="8" ry="6"/><rect class="f-pupil" x="-1" y="-5" width="2" height="10"/></g>
+              <circle id="snap" class="f-glow" cx="76" cy="196" r="4" opacity="0"/>
+            </g>
+          </svg>
+          <div class="veil"></div>
+        </div>
+        <div class="art-tools"><button class="chip-btn" type="button" data-d27-pause aria-pressed="false"><svg class="d27-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="4" width="4" height="16"/><rect x="6" y="4" width="4" height="16"/></svg><span>Pause scene</span></button></div>
+
+        <div class="d27-demo" data-d27-object="demo" data-d27-demo data-state="perch" role="region" aria-label="Product demo with sample data">
+          <div class="d27-demo-head">
+            <p class="d27-demo-title">Sighting board <span class="mono" id="logged" style="font-weight:400;font-size:.78rem"></span></p>
+            <p class="d27-demo-note">Sample data</p>
+          </div>
+          <fieldset class="d27-demo-switch">
+            <legend class="d27-demo-vh">Show the board in a state</legend>
+            <label><input type="radio" name="d27-demo-state" value="perch" checked> Perch</label>
+            <label><input type="radio" name="d27-demo-state" value="nightfall"> Nightfall</label>
+            <label><input type="radio" name="d27-demo-state" value="field-log"> Field log</label>
+          </fieldset>
+          <div class="d27-demo-frame">
+            <div class="d27-demo-state" data-d27-state="perch">
+              <p class="d27-demo-status" data-status="info">Watching shop-web: 3 open, none new</p>
+              <ul class="d27-demo-rows">
+                <li><span class="t">TypeError</span><span class="m" title="Cannot read properties of undefined (reading 'items')">Cannot read 'items' of undefined</span><span class="n">41</span></li>
+                <li><span class="t">TimeoutError</span><span class="m">POST /api/checkout over 8s</span><span class="n">12</span></li>
+                <li><span class="t">ChunkLoadError</span><span class="m">Loading chunk 31 failed</span><span class="n">6</span></li>
+              </ul>
+            </div>
+            <div class="d27-demo-state" data-d27-state="nightfall">
+              <p class="d27-demo-status" data-status="danger">Spike: 2.14.0 shipped at 09:42</p>
+              <ul class="d27-demo-rows">
+                <li><span class="t">TimeoutError</span><span class="m">POST /api/checkout over 8s</span><span class="n">1,208</span></li>
+                <li><span class="t">TypeError</span><span class="m" title="Cannot read properties of undefined (reading 'items')">Cannot read 'items' of undefined</span><span class="n">233</span></li>
+                <li><span class="t">ChunkLoadError</span><span class="m">Loading chunk 31 failed</span><span class="n">61</span></li>
+              </ul>
+            </div>
+            <div class="d27-demo-state" data-d27-state="field-log">
+              <p class="d27-demo-status" data-status="success">Grouped by stack trace: 2.14.1 fixed 2</p>
+              <ul class="d27-demo-rows">
+                <li><span class="t">TimeoutError</span><span class="m">Resolved in 2.14.1</span><span class="n">1,208</span></li>
+                <li><span class="t">TypeError</span><span class="m">Resolved in 2.14.1</span><span class="n">233</span></li>
+                <li><span class="t">ChunkLoadError</span><span class="m">Open: assigned to web team</span><span class="n">61</span></li>
+              </ul>
+            </div>
+          </div>
+          <p class="d27-demo-vh" role="status" aria-live="polite" data-d27-demo-say></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="What Nightjar keeps">
+    <div class="wrap">
+      <ul>
+        <li><b>Errors</b><span>grouped by stack trace</span></li>
+        <li><b>Releases</b><span>every sighting knows its roost</span></li>
+        <li><b>Traces</b><span>the slow span, named</span></li>
+        <li><b>Sessions</b><span>what the user did before it broke</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="nightfall night" id="nightfall" aria-labelledby="nf-h">
+    <div class="wrap">
+      <div class="copy">
+        <p class="eyebrow"><b>01</b> Nightfall</p>
+        <h2 class="sec-h" id="nf-h">Nightfall: 24 raw events become 4 sightings</h2>
+        <p class="sec-p">When a release goes wrong, the pager does not need a thousand lines. It needs the one stack trace they share. Nightjar fingerprints each event and folds the repeats into a single sighting, so the count shows how big it is instead of how loud.</p>
+        <button class="sw" type="button" id="group-sw" aria-pressed="false"><i aria-hidden="true"></i><span>Group by stack trace</span></button>
+        <p class="tally" aria-live="polite"><b id="t-issues">24</b><span id="t-label">events, ungrouped</span></p>
+      </div>
+      <div class="stream" id="stream" aria-label="Sample event stream, 24 events"></div>
+    </div>
+  </section>
+
+  <section class="perch" id="perch" aria-labelledby="pe-h">
+    <div class="wrap">
+      <div class="perch-head">
+        <div>
+          
+          <h2 class="sec-h" id="pe-h">One perch, five views of the same night</h2>
+        </div>
+        <p class="sec-p">Nightjar keeps everything about a failure in one place: where it came from, when it started, how slow it was, who it hit and who gets woken up.</p>
+      </div>
+      <div class="bento">
+        <article class="tile t1">
+          <p class="kind">Errors</p>
+          <h3>Grouped by stack trace, not by message</h3>
+          <p>Two users, two error strings, one broken line. Nightjar groups on the frames, so a changed id in the message never splits a sighting.</p>
+          <div class="viz fold-viz" role="img" aria-label="Three similar error lines fold into one group of three events">
+            <div class="l"><span>TypeError: reading 'items' (user 8131)</span><span>TypeError: reading 'items' (user 2207)</span><span>TypeError: reading 'items' (user 5920)</span></div>
+            <span class="arr" aria-hidden="true">→</span>
+            <div class="grp"><b>TypeError</b><em>CartSummary.tsx:48</em><br><em>3 events, 1 sighting</em></div>
+          </div>
+        </article>
+        <article class="tile t2">
+          <p class="kind">Releases</p>
+          <h3>Every sighting knows its roost</h3>
+          <p>See the release that first brought a bug, and whether a fix actually held.</p>
+          <div class="viz rel-viz">
+            <svg viewBox="0 0 300 110" role="img" aria-label="Sample chart: events per day jump after release 2.14.0 and drop after 2.14.1">
+              <g class="sm"><rect x="10" y="88" width="14" height="12"/><rect x="30" y="86" width="14" height="14"/><rect x="50" y="90" width="14" height="10"/><rect x="70" y="87" width="14" height="13"/><rect x="90" y="89" width="14" height="11"/></g>
+              <g class="sa"><rect x="130" y="44" width="14" height="56"/><rect x="150" y="18" width="14" height="82"/><rect x="170" y="30" width="14" height="70"/></g>
+              <g class="sm"><rect x="210" y="76" width="14" height="24"/><rect x="230" y="88" width="14" height="12"/><rect x="250" y="90" width="14" height="10"/><rect x="270" y="89" width="14" height="11"/></g>
+              <g class="st" stroke-dasharray="3 3" stroke-width="1"><line x1="115" y1="8" x2="115" y2="100"/><line x1="196" y1="8" x2="196" y2="100"/></g>
+              <text x="119" y="14">2.14.0</text><text x="200" y="14">2.14.1</text>
+              <line class="st" x1="0" y1="100.5" x2="300" y2="100.5" stroke-width="1"/>
+            </svg>
+          </div>
+        </article>
+        <article class="tile t3">
+          <p class="kind">Performance</p>
+          <h3>The slow span, named</h3>
+          <p>Traces show where a request spent its time, down to the query.</p>
+          <div class="viz tr-viz">
+            <svg viewBox="0 0 280 110" role="img" aria-label="Sample trace waterfall: the database span is the slowest">
+              <rect class="sm" x="0" y="6" width="280" height="14"/><text x="4" y="17" style="fill:var(--d27-text)">GET /checkout</text>
+              <rect class="sx" x="20" y="28" width="60" height="14" opacity=".5"/><text x="24" y="39" style="fill:var(--d27-text)">auth</text>
+              <rect class="sa" x="84" y="50" width="170" height="14"/><text x="88" y="61" style="fill:var(--d27-on-accent)">db: SELECT orders</text>
+              <rect class="sx" x="256" y="72" width="22" height="14" opacity=".5"/><text x="150" y="83">render 22ms</text>
+            </svg>
+          </div>
+        </article>
+        <article class="tile t4">
+          <p class="kind">Alerts</p>
+          <h3>Wake the right person once</h3>
+          <p>Rules read like sentences and route to the owner of the code.</p>
+          <div class="viz rule-viz" role="img" aria-label="Sample rule: when an issue is new and has over 50 events in 10 minutes, notify the on-call channel">
+            <span class="k">When</span><span>an issue is new</span><span class="k">and</span><span>over 50 events in 10 min</span><span class="k">then</span><span class="hot">page on-call</span>
+          </div>
+        </article>
+        <article class="tile t5">
+          <p class="kind">Session context</p>
+          <h3>What happened just before</h3>
+          <p>Clicks, requests and navigation lead up to each error.</p>
+          <ol class="viz crumbs" aria-label="Sample breadcrumbs before an error">
+            <li><time>09:43:02</time><span>click “Pay now”</span></li>
+            <li><time>09:43:02</time><span>POST /api/checkout</span></li>
+            <li><time>09:43:10</time><span>net: timeout 8s</span></li>
+            <li class="err"><time>09:43:10</time><span>TimeoutError</span></li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="log" id="field-log" aria-labelledby="fl-h">
+    <div class="wrap">
+      
+      <h2 class="sec-h" id="fl-h">Your field log in three steps</h2>
+      <p class="sec-p">The commands and snippets below are samples that show the shape of the setup.</p>
+      <div class="steps">
+        <div class="step">
+          <span class="no" aria-hidden="true">1</span>
+          <div><h3>Set a watch</h3><p>Add the SDK to your app and name the release. Errors, traces and breadcrumbs start flowing.</p></div>
+          <figure class="code"><figcaption>Sample snippet</figcaption><pre><span class="c">// app entry</span>
+<span class="k">import</span> * <span class="k">as</span> nightjar <span class="k">from</span> <span class="s">"@nightjar/browser"</span>;
+nightjar.init({ dsn: <span class="s">"YOUR_DSN"</span>, release: <span class="s">"2.14.0"</span> });</pre></figure>
+        </div>
+        <div class="step">
+          <span class="no" aria-hidden="true">2</span>
+          <div><h3>Ship a release</h3><p>Mark the deploy, so a jump in events lines up with the change that caused it.</p></div>
+          <figure class="code"><figcaption>Sample command</figcaption><pre>$ nightjar release finalize 2.14.0
+<span class="c">release 2.14.0 marked at 09:42</span></pre></figure>
+        </div>
+        <div class="step">
+          <span class="no" aria-hidden="true">3</span>
+          <div><h3>Read the sighting</h3><p>Open the grouped issue: stack trace, release, trace and the session that led up to it.</p></div>
+          <figure class="code out"><figcaption>Sample result</figcaption><pre><b>TimeoutError</b>  POST /api/checkout over 8s
+<span class="c">first seen in 2.14.0 · 1,208 events · 3 traces</span>
+<span class="c">owner: payments → paged once</span></pre></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta night" id="start" aria-labelledby="cta-h">
+    <div class="wrap">
+      <div class="eye" aria-hidden="true">
+        <svg viewBox="0 0 200 100">
+          <defs><clipPath id="almond"><path d="M8 50 C56 2 144 2 192 50 C144 98 56 98 8 50Z"/></clipPath>
+          <radialGradient id="iris"><stop offset="0" style="stop-color:var(--d27-accent-200)"/><stop offset=".7" style="stop-color:var(--d27-accent-400)"/><stop offset="1" style="stop-color:var(--d27-accent-600)"/></radialGradient></defs>
+          <path d="M8 50 C56 2 144 2 192 50 C144 98 56 98 8 50Z" fill="var(--d27-neutral-900)" stroke="var(--d27-accent)" stroke-width="2"/>
+          <g clip-path="url(#almond)">
+            <g id="pupil"><circle cx="100" cy="50" r="34" fill="url(#iris)"/><ellipse cx="100" cy="50" rx="11" ry="27" fill="var(--d27-neutral-950)"/><circle cx="92" cy="38" r="5" fill="var(--d27-accent-100)"/></g>
+            <rect class="lidc" x="0" y="0" width="200" height="100" fill="var(--d27-neutral-900)"/>
+          </g>
+        </svg>
+      </div>
+      <h2 id="cta-h">Log your first sighting tonight</h2>
+      <p>Open the sample dashboard and read a real-shaped incident: grouped errors, a release marker, a stack trace and the session behind it.</p>
+      <div class="cta-actions">
+        <a class="btn btn--primary" href="dashboard.html">Open the sample dashboard <svg class="d27-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a class="btn" href="#nightfall">Replay the nightfall</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" data-d27-region="footer">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="Nightjar home"><img src="design27/logo/mark.svg" alt="" width="28" height="28"><span>Nightjar</span></a>
+        <p class="about">A sample brand for error and performance monitoring, built as a design study. It is not a live service.</p>
+      </div>
+      <div><h2>Product</h2><ul><li><a href="#nightfall">Nightfall</a></li><li><a href="#perch">Perch</a></li><li><a href="#field-log">Field log</a></li><li><a href="dashboard.html">Sample dashboard</a></li></ul></div>
+      <div data-d27-object="legal"><h2>Legal</h2><ul><li><a href="#start">Privacy</a></li><li><a href="#start">Terms</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a href="#start">hello@nightjar.example</a></li></ul></div>
+    </div>
+    <p class="fine"><span>&copy; Nightjar, sample site</span><span>All numbers, names and traces here are sample data.</span></p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Slop tailwind fixture</title>
+  <style>
+    :root { --surface-canvas: #FFFFFF; --ink-primary: #111318; --hero-a: oklch(55% 0.22 285); --hero-b: oklch(60% 0.2 310); }
+    body { margin: 0; font-family: system-ui, sans-serif; font-size: 1rem; background: var(--surface-canvas); color: var(--ink-primary); }
+    .hero { background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); }
+    button:focus-visible { outline: 2px solid #111318; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero bg-gradient-to-r from-violet-500 to-sky-400">
+      <h1>Plan your week</h1>
+      <button type="button">🦄 Start planning</button>
+      <button type="button">Submit order</button>
+    </section>
+  </main>
+</body>
+</html>
