@@ -1,0 +1,5 @@
+/* M13 fail: the near-zero duration hack instead of a designed twin. */
+.panel { transition: transform 300ms cubic-bezier(0.2, 0, 0, 1); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

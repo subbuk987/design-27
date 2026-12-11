@@ -1,0 +1,28 @@
+{
+  "name": "design-27",
+  "version": "5.0.0",
+  "description": "Web design skill that checks its own work.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "design27": "scripts/d27-cli.mjs",
+    "d27": "scripts/d27-cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node evals/run-eval.mjs",
+    "check": "node scripts/d27-cli.mjs check"
+  },
+  "files": [
+    "SKILL.md",
+    "references",
+    "scripts",
+    "README.md",
+    "LICENSE",
+    "commands",
+    "figures",
+    "data"
+  ]
+}

@@ -1,0 +1,28 @@
+Design27
+Copyright (c) Subbuk987. Licensed under the MIT License (see LICENSE).
+
+This repository does not ship font or icon packages. The commands `type`,
+`icons` and `logo` download them on demand from the URLs pinned in
+data/manifest/, and write a LICENSES.md file next to the files they use.
+
+Pinned third-party sources (listed by URL and SHA-256 only):
+- Google Fonts files: SIL Open Font License 1.1, or Apache License 2.0 for
+  the families marked "Apache-2.0" in data/manifest/fonts.json.
+- Lucide icons (lucide-static 1.89.0): ISC License.
+- Tabler icons (@tabler/icons 3.56.0): MIT License.
+- Phosphor icons (@phosphor-icons/core 2.1.1): MIT License.
+
+Third-party files in this repository:
+- evals/fixtures/fonts/figtree-*.{woff2,ttf}: Figtree, Copyright 2022 The
+  Figtree Project Authors, SIL Open Font License 1.1
+  (evals/fixtures/fonts/LICENSE.txt).
+- evals/fixtures/logo/latin-*.ttf: subsets of Inter Bold, Copyright 2020 The
+  Inter Project Authors, SIL Open Font License 1.1
+  (evals/fixtures/logo/OFL.txt).
+- assets/toolkit/: images made by Design27 commands. The type specimen,
+  logo images and page screenshot show Figtree (OFL 1.1). The icon image
+  shows the hand-made test icons in evals/fixtures/icons/lucide, not Lucide.
+
+Credits for ideas (no text or code copied): pbakaus/impeccable,
+Nutlope/hallmark, lucasmarkes/hairline, GoogleChrome/modern-web-guidance,
+emilkowalski/skills.

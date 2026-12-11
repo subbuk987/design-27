@@ -1,0 +1,15 @@
+{
+  "name": "design-27",
+  "description": "Design 27: the web design skill that checks its own work.",
+  "owner": {
+    "name": "Subbuk987",
+    "url": "https://github.com/Subbuk987"
+  },
+  "plugins": [
+    {
+      "name": "design-27",
+      "source": "./",
+      "description": "Web design for coding agents: websites, web apps, dashboards and UI motion. Every check ends with a receipt and a grade."
+    }
+  ]
+}

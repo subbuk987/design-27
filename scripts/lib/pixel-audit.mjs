@@ -1,5 +1,5 @@
 /**
- * Design 27 v4.0.0 — Pure 16x16 Mascot Negative-Space Cutout, Partial-Alpha Blur & Island Analyzer
+ * Design 27 — Pure 16x16 Mascot Negative-Space Cutout, Partial-Alpha Blur & Island Analyzer
  * Self-contained (zero outer closures/imports) so chrome-cdp.mjs can inject `.toString()`
  * into headless Chrome while evals/run-eval.mjs tests it deterministically in pure Node.
  */

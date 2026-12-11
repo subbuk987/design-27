@@ -1,0 +1,9 @@
+/* M5 fail: exit as long as enter. M6 fail: enter uses an accelerate curve. */
+:root {
+  --d27-dur-component: 300ms;
+  --d27-dur-component-exit: 300ms;
+  --d27-ease-enter: cubic-bezier(0.3, 0, 1, 1);
+}
+@media (prefers-reduced-motion: reduce) { :root { --d27-dur-component: 150ms; --d27-dur-component-exit: 100ms; } }
+.menu { animation: open var(--d27-dur-component) var(--d27-ease-enter) both; }
+@keyframes open { from { opacity: 0; } }

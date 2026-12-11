@@ -1,0 +1,77 @@
+{
+  "color": {
+    "$type": "color",
+    "light": {
+      "bg": {
+        "$value": "#ffffff"
+      },
+      "surface": {
+        "$value": "#f6f6f4"
+      },
+      "raised": {
+        "$value": "#ffffff"
+      },
+      "text": {
+        "$value": "#1a1a1a"
+      },
+      "muted": {
+        "$value": "#5c5c5c"
+      },
+      "link": {
+        "$value": "{color.light.accent}"
+      },
+      "accent": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0902,
+            0.2745,
+            0.8196
+          ],
+          "hex": "#1746d1"
+        }
+      },
+      "on-accent": {
+        "$value": "#ffffff"
+      },
+      "border-strong": {
+        "$value": "#767676"
+      },
+      "focus": {
+        "$value": "#1746d1"
+      }
+    },
+    "dark": {
+      "bg": {
+        "$value": "#141414"
+      },
+      "surface": {
+        "$value": "#1c1c1c"
+      },
+      "raised": {
+        "$value": "#242424"
+      },
+      "text": {
+        "$value": "#ededed"
+      },
+      "muted": {
+        "$value": "#a8a8a8"
+      },
+      "link": {
+        "$value": "#8fb0ff"
+      },
+      "accent": {
+        "$value": "#8fb0ff"
+      },
+      "on-accent": {
+        "$value": "#0b0b0b"
+      },
+      "border-strong": {
+        "$value": "#8a8a8a"
+      },
+      "focus": {
+        "$value": "#8fb0ff"
+      }
+    }
+  }
+}

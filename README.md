@@ -1,174 +1,202 @@
-# Design 27 (`v4.0.0`)
+# Design27
 
-**A design skill for coding agents that starts from an idea, deals a colour-and-type world to fit it, and fails the build when the agent ships purple gradients, `scale(0)` pops, 1.6:1 grey text or "delve".**
+![version v5.0.0](https://img.shields.io/badge/version-v5.0.0-1746D1) ![license MIT](https://img.shields.io/badge/license-MIT-065F46) [![evals](https://github.com/Subbuk987/design-27/actions/workflows/evals.yml/badge.svg)](https://github.com/Subbuk987/design-27/actions/workflows/evals.yml)
 
-Covers websites, UI animation, launch motion, books, mascots and thumbnails. `SKILL.md` routes the agent to 11 short craft modules. A zero-dependency Node CLI (`scripts/`) checks the output: contrast (WCAG + APCA), accessibility, motion determinism, prose tells and thumbnail safe zones, as JSON, SARIF or GitHub annotations. `node evals/run-eval.mjs` runs the 35 contract tests.
+**Design27 makes the parts and proves the page.**
 
-## Before & After (Same Prompt, Stock Agent vs. Design 27 `v4.0.0`)
+It writes the six parts of a web design as real files: colours, type with self-hosted fonts, icons, a logo, motion and a signature figure. It wires them into a page. Then an offline checker tests the page and prints a receipt.
 
-![Before vs After Web UI: Stock AI Agent vs Design 27](assets/before-after-web.svg)
+| Palette | Type | Icons |
+|---|---|---|
+| ![Palette sheet: accent and neutral scales in 11 steps, sequential, diverging and categorical chart sets](assets/toolkit/palette.png) | ![Type specimen: Figtree at seven scale steps from display to small](assets/toolkit/type.png) | ![Five icons on one grid and one stroke: home, search, menu, close, heart](assets/toolkit/icons.png) |
+| `palette`: WCAG 62/62 pairs pass, light and dark | `type`: 1 family, 20 KB of fonts, SHA-256 pinned | `icons`: 5/5 sanitised, stroke 1.75 from body weight 400 |
+| **Logo** | **Motion** | **Figure** |
+| ![Rivermark logo: a round mark with two chevrons, horizontal and stacked lockups, one-colour versions](assets/toolkit/logo.png) | ![Motion tokens, calm: enter, exit and reduced-motion durations per tier, and three easing curves](assets/toolkit/motion.png) | ![Cutfold gauge figure: a paper-cut dial with a needle and a blue red-line arc](assets/toolkit/figure-gauge.png) |
+| `logo`: glyphs 9/9, 16 px test, 18 files with favicons | `motion`: exit at most 0.85x enter, reduced twin | `figure`: 483 B brotli, contrast 8/8 pairs |
 
-![Before vs After Design 27 v4.0 Pillars: Mascot Cutouts, Thumbnail Dead-Zone Proof, and Humanized Book Typography](assets/before-after-pillars.svg)
+Every image above is real output from the commands on 2026-12-09, run in an empty folder for "Rivermark", a made-up product. The motion image draws the values in the generated `motion.tokens.json`. The icons are the offline test icons in Lucide's file layout, so the run needed no network.
 
-![Design 27 Deterministic CLI Checker Output](assets/d27-cli-proof.svg)
+## Try it in 30 seconds
 
-- **Zero-Dependency & Hardened:** `0` runtime npm deps · `0` binary downloads · `0` outbound network. `--render` drives system Chrome over `--remote-debugging-pipe`; pages load from a one-port `127.0.0.1` server jailed to the page's folder (no `file://`, no dotfiles, no other loopback ports). Writes refuse to follow symlinks. Hostile 500 KB inputs check in under 0.1 s.
-- **6 Focused Pillars:** **Websites** (apps, dashboards & dense `188×257mm` one-pagers), **UI Animations**, **Launch Motion Design**, **Book Writing & Editorial Publishing**, **Mascot Creation**, and **YouTube / Social Thumbnails**.
-- **Reproducible Proof:** Run `node evals/run-eval.mjs` or inspect the [6 adversarial trap prompts](evals/README.md).
-
----
-
-## What's New in `v4.0.0`
-
-| Pillar / Subsystem | `v3.0.0` Blind Gap | `v4.0.0` Architecture Upgrade |
-| :--- | :--- | :--- |
-| **Direction Engine (`d27-deal` v4)** | 7 font-only directions led to dark-charcoal + orange convergence and repeated `.ruled-row` layouts. | **19 OKLCH Material Worlds** (contrast-verified `>= 4.5:1`), dealt **Macrostructures**, and **Diegetic Metaphor + Interactive Proof** contracts (`/* D27-Lock: ... */`). |
-| **UI Animations (`animations.md`)** | UI choreography was buried inside video docs, so web builds shipped static pages or janky `scale(0)` bounces. | Dedicated `animations.md`: **Frequency Test** (`0–100ms` keyboard, `<300ms` overlays), trigger-anchored `transform-origin`, auto-play-once demos, springs, View Transitions, and `no-scale-zero-entrance` / `no-ease-in-ui-entrance` lint rules. |
-| **Launch Motion (`motion-design.md`)** | Standalone HTML motion builds lacked a deterministic scrubber hook; `--render` required Playwright. | Standardized **`window.__d27Seek(t)`** seekable contract, 2.5D camera rigs, seeded PRNG, `>= 1.2s` lockup hold, and **HTML motion frame capture** via `d27-frames` + zero-dep `chrome-cdp.mjs`. |
-| **Book Writing (`book-writing.md`)** | Focused on layout without prose quality gates, allowing AI cliché vocabulary and throat-clearing transitions. | **Book Charter + Chapter Beat Cards**, sentence burstiness, Tufte HTML web-books, Typst / `@page` spreads, and prose slop rules (`no-ai-slop-vocabulary`, `no-negative-parallelism-tic`, `no-throat-clearing-opener`, `no-double-signaled-paragraphs`). |
-| **Mascot Creation (`mascot-creation.md`)** | Cloned reference SVGs and `filter: brightness(0)` silhouettes crushed interior details at `64px`/`16px`. | **2-Noun Domain Metaphor Matrix**, **`--m-fill` / `--m-cut` negative-space cutout silhouettes**, interactive `<g id>` anatomy sheets, and `no-blind-silhouette-filter` / `require-svg-named-groups` checks. |
-| **Thumbnails (`thumbnails.md`)** | No live feed squint check or dead-zone geometry enforcement. | **Title+Thumbnail Curiosity-Gap Pairing**, `0–4` word hook ceiling, **`160×90` live feed context preview** with `14:28` overlay, and `thumbnail-word-ceiling` + `--render` `thumbnail-deadzone-collision` (`x: 1000–1280, y: 590–720`). |
-| **Zero-Dep `--render` (`chrome-cdp.mjs`)** | `--render` failed whenever `playwright` wasn't installed. | Automatic **system Chrome/Chromium `--remote-debugging-pipe` CDP** fallback (`renderAudit.engine: "chrome-cdp"`, Node 18+, pipe transport, works offline) for multi-viewport DOM, contrast, and thumbnail dead-zone verification. |
-
----
-
-## Quick Install
-
-Install globally via the [Agent Skills CLI](https://skills.sh):
+No clone. Run this in an empty folder (Node 18 or later):
 
 ```bash
-npx skills add Subbuk987/design-27 -g
+d27() { npx -y github:Subbuk987/design-27#v5.0.0 "$@"; }
+d27 brief --prompt "A field log for river survey teams" --category saas --tone calm
+d27 palette
+d27 motion calm
+d27 figure gauge
+d27 page --name "Rivermark"
+d27 check index.html --full
 ```
 
-### Multi-Harness Support
+None of these commands use the network. You get `.design27/` with the tokens and the figure, an `index.html` skeleton with copy slots, and a receipt line. In a chat agent, say `/design27 page` (or `/d27 page`) instead. The verbs are the same.
 
-| Harness | Install Command | Invoke |
-| :--- | :--- | :--- |
-| **Claude Code** | `npx skills add Subbuk987/design-27 -g --agent claude-code` | `/design-27 <prompt>` |
-| **Codex CLI** | `npx skills add Subbuk987/design-27 -g --agent codex` | `$design-27 <prompt>` |
-| **Cursor** | `npx skills add Subbuk987/design-27 -g --agent cursor` | `/design-27 <prompt>` |
-| **OpenCode / Antigravity** | `npx skills add Subbuk987/design-27 -g --agent opencode` | `/design-27 <prompt>` |
+![Rivermark page skeleton at 1440 px: the logo in the nav, a large name, one button, and the tape-reels figure in the hero](assets/toolkit/page-1440.png)
 
----
+`page` wrote this skeleton. The section titles ("Proof", "Features") are slots. The agent writes the real copy into them, then runs `check` again.
 
-## Deterministic Tooling (Zero Dependencies)
+After the agent fills the slots, the page looks like this. An agent built these two Tracewell pages with Design27 in our internal blind test (sample data, made-up product):
 
-Design 27 refuses pure-Markdown "sign-off theater." Run any tool through the unified CLI (`node scripts/d27-cli.mjs <command>`):
+| Landing page (1440 px) | Dashboard (1440 px) |
+|---|---|
+| ![Tracewell landing page: a mono headline about grouping errors by stack trace, a gold install button, and a seismograph figure in the hero](assets/toolkit/tracewell-landing-1440.png) | ![Tracewell dashboard: error groups table, a 14-day trend chart with deploy markers, filters and a detail panel with the stack trace](assets/toolkit/tracewell-dashboard-1440.png) |
 
-```bash
-node scripts/d27-cli.mjs doctor                                                    # Verify Node, Chrome CDP, Playwright, ffprobe, ffmpeg
-node scripts/d27-cli.mjs deal --prompt "Audio field recorder" --medium web --emotion inviting --out brief.json
-node scripts/d27-cli.mjs check ./index.html --brief brief.json --render --strict   # Zero-dep Chrome CDP DOM + static floor audit
-node scripts/d27-cli.mjs check ./chapter-4.md --medium=book --json                 # Anti-AI-prose & book typesetting lint
-node scripts/d27-cli.mjs check ./mascot.html --medium=mascot --json                # Negative-space cutout & named <g id> verification
-node scripts/d27-cli.mjs check ./thumb.html --medium=thumbnail --render --json     # 0–4 word hook & 14:28 dead-zone collision check
-node scripts/d27-cli.mjs check ./src --sarif                                       # SARIF 2.1.0 for GitHub Code Scanning
-node scripts/d27-cli.mjs frames sheet motion/index.html --beats 0,1.2,2.5,4.2      # Step window.__d27Seek(t) in headless Chrome
-node scripts/d27-cli.mjs frames verify motion/index.html --beats 0,0.6,1.2,2.4     # Reverse-seek bitwise determinism gate
-node scripts/d27-cli.mjs frames audit master.mp4 --max-static 3.0                  # Beat-boundary QC & sweep_static gate
-node scripts/d27-cli.mjs captions words.json --aspect 9:16 --format ass --validate
+## The 23 commands
+
+| Family | Command | What it does |
+|---|---|---|
+| Make | `brief` | Asks for the job, audience, material, tone and category. |
+| Make | `palette` | Colour scales and roles for light and dark. Its text pairs must pass WCAG contrast. |
+| Make | `type` | Up to 2 font families on disk, a fluid scale and matched fallbacks. |
+| Make | `icons` | One open icon set (Lucide, Tabler or Phosphor), cleaned and set to the body weight. |
+| Make | `logo` | A geometric mark, the name outlined from a font, lockups and favicons. |
+| Make | `motion` | Duration and easing tokens, CSS classes, and a reduced-motion twin for each. |
+| Make | `figure` | One Cutfold figure that shows one value and moves with pointer or keyboard. |
+| Make | `page` | A page skeleton for the category, with every part above wired in. Then a check. |
+| Refine | `polish` | Fixes alignment, spacing, states and small slips. |
+| Refine | `bolder` | Adds impact with what the design already owns. |
+| Refine | `quieter` | Lowers intensity and keeps the hierarchy. |
+| Refine | `simplify` | Removes parts and steps that do no work. |
+| Refine | `recolor` | Adds or moves colour, with a reason for each change. |
+| Refine | `typeset` | Fixes text hierarchy, line length, size and weight. |
+| Refine | `animate` | Adds motion from the motion tokens. |
+| Refine | `adapt` | Makes a target work at other sizes and inputs. |
+| Refine | `harden` | Handles bad data, errors, empty and loading states, and other languages. |
+| System | `extract` | Reads colours and font stacks from a local file, a screenshot or a localhost page. |
+| System | `export` | Writes the tokens as CSS variables, Tailwind v4, SCSS or a Figma (Tokens Studio) file. |
+| System | `doctor` | Checks Node, the Chrome render, the token files and stale exports. |
+| Show | `variants` | Puts 3 surface options on one skeleton, side by side. `pick <n>` keeps one. |
+| Show | `check` | Numbered findings with a fix for each, and a receipt with a grade. |
+| Show | `compare` | Puts two pages side by side with metric differences. |
+
+Make, System and Show commands are code in `scripts/`. Refine commands are instructions for the agent: it edits the target, then runs `check`. Run the CLI with no arguments to see a menu. Modifiers: `again` (new seed), `+ check`, `fix all` or `fix 1, 3`, `pick <n>`.
+
+Each command says what it will write before it writes. It does not replace a file you changed unless you add `--yes`.
+
+## How the receipt works
+
+A receipt is like a till slip. It lists what you got and what was checked, so you do not have to trust the shop.
+
+```mermaid
+flowchart LR
+  A[make command] --> B[files in .design27/]
+  A --> R1["3-line receipt: made, checks, next (+ fetched)"]
+  B --> P[page]
+  P --> C[check]
+  C --> S[static rules]
+  C --> J[offline render at 390 and 1440 px]
+  S --> R2{receipt grade}
+  J --> R2
+  R2 -->|FAIL| F[apply each Fix line]
+  F --> C
+  R2 -->|PASS-UNVERIFIED| U[say what did not run]
+  R2 -->|PASS| D[hand over]
 ```
 
-Drop into GitHub Actions Code Scanning:
-
-```yaml
-- name: Design 27 SARIF Audit
-  run: node scripts/d27-check.mjs --sarif --report-unused-ignores src/ > design27.sarif || test $? -eq 2
-- uses: github/codeql-action/upload-sarif@v3
-  if: always()
-  with: { sarif_file: design27.sarif, category: design27 }
-```
-
----
-
-## Why Design 27?
-
-- **Progressive Disclosure + `M·I·H·C·R` Pre-Emit Gate:** `SKILL.md` loads only the active pillar module(s) plus `qa-and-critique.md`, scoring Metaphor Specificity, Interactive Proof, Hierarchy, Contrast Math, and Rhythm Variety before emitting code.
-- **4 Surface Modes:** Calibrates ambition by *surface* — **Operate / Read** enforce quiet-chrome restraint, while **Persuade / Experience** (plus mascots, thumbnails, and motion) unlock bold display scale and expressive choreography.
-- **8 Steerable Studio Verbs:** Target existing code surgically with `polish`, `bolder`, `quieter`, `distill`, `clarify`, `harden`, `redesign`, or `critique` — honoring existing `DESIGN.md` systems and preserving clean screens.
-- **3-Tier QA Gates + Anti-False-Pass Evidence:** Separates **Tier 1 Floor** (unwaivable, script-verified), **Tier 2 Reflex** (waivable on-record only), and **Tier 3 Finish** checks — plus `renderAudit` honesty envelopes (`chrome-cdp` or `playwright`).
-
----
-
-## Repository Architecture
+Every Make command ends with three lines. Real output of `palette` from the run above:
 
 ```text
-design-27/
-├── README.md                              # Overview, v4.0.0 upgrades, 4-harness install & CLI usage
-├── SKILL.md                               # Lean core router (precedence, Tier 1 Floor, M·I·H·C·R gate, modes)
-├── LICENSE                                # MIT License
-├── assets/
-│   ├── before-after-web.svg               # Before/after web UI comparison plate
-│   ├── before-after-pillars.svg           # Before/after Mascot, Thumbnail & Book prose proof plate
-│   └── d27-cli-proof.svg                  # Deterministic CLI output proof plate
-├── docs/
-│   ├── index.html                         # Live interactive DOM gallery (Web, Mascot & Thumbnail fixtures)
-│   ├── v4-implementation-plan.md          # Locked v4.0.0 cross-track contracts
-│   ├── v4-neon-review-report.md           # Specialist Neon review audit & remediation log
-│   └── v4-research-and-action-plan.md     # Competitive benchmark autopsy & action plan
-├── evals/
-│   ├── README.md                          # 6 adversarial slop-trap prompts & pass criteria
-│   ├── run-eval.mjs                       # 35 contract tests: security, speed bounds, worlds, prose, a11y, 6 pillars
-│   ├── fixtures/
-│   │   ├── slop-saas.html                 # Stock AI web baseline (expected exit 2)
-│   │   ├── design27-saas.html             # Design 27 v4.0 web reference + live gain scrubber (exit 0)
-│   │   ├── slop-book.md                   # AI prose slop manuscript (expected exit 2)
-│   │   ├── clean-book.md                  # Cold-open technical monograph prose (expected exit 0)
-│   │   ├── slop-mascot.html               # Blind brightness(0) + unnamed SVG mascot (expected exit 2)
-│   │   ├── clean-mascot.html              # Cutout-rigged --m-cut + named <g id> mascot (expected exit 0)
-│   │   ├── slop-thumb.html                # 9-word dead-zone-colliding thumbnail (expected exit 2)
-│   │   ├── clean-thumb.html               # 3-word curiosity-gap thumbnail + 160x90 feed preview (exit 0)
-│   │   ├── slop-anim.html                 # scale(0) + ease-in + transition:all UI animation slop (expected exit 2)
-│   │   ├── clean-anim.html                # Trigger-anchored scale(0.95->1) + reduced-motion UI animation (exit 0)
-│   │   ├── slop-motion.html               # Math.random/Date.now/wall-clock CSS motion slop (expected exit 2)
-│   │   └── clean-motion.html              # Deterministic window.__d27Seek(t) + seeded PRNG motion scene (exit 0)
-│   └── showcase/                          # Benchmark harness: PROMPTS.md protocol + usage.mjs cost script (no stored results)
-├── scripts/
-│   ├── d27-cli.mjs                        # Unified zero-dep CLI dispatcher (check|deal|captions|frames|hook|doctor|eval)
-│   ├── d27-check.mjs                      # Orchestrator for static, brief, DOM & zero-dep CDP --render linting
-│   ├── d27-deal.mjs                       # Brief dealer: 19 worlds matched to the subject, --emotion tuning, --campaign reuse
-│   ├── d27-captions.mjs                   # Word-timestamp caption chunker (JSON/SRT/ASS burn-in + 17 CPS validator)
-│   ├── d27-frames.mjs                     # Beat-boundary contact-sheet extractor, HTML __d27Seek stepper & sweep_static audit
-│   ├── d27-hook.mjs                       # Zero-network two-tier edit-time agent hook (PostToolUse + Stop)
-│   └── lib/
-│       ├── cache.mjs                      # Symlink-safe private 0o700 XDG per-repo incremental cache
-│       ├── chrome-cdp.mjs                 # Zero-npm-dep pipe CDP driver, a11y/target-size audit, reverse-seek & 16x16 pixel audit
-│       ├── safe-io.mjs                    # Symlink-safe writes + jailed 127.0.0.1 page server for --render
-│       ├── version.mjs                    # Single VERSION constant
-│       ├── color-math.mjs                 # Pure-JS WCAG 2.1 contrast ratio & suggestedColor solver
-│       ├── ignores.mjs                    # Linear comment-only waiver parser blocking FLOOR wildcards
-│       ├── media-audit.mjs                # ISO BMFF faststart, ffprobe yuv420p/CFR/bt709 & ffmpeg ebur128 audit
-│       ├── pixel-audit.mjs                # Pure 16x16 BFS interior negative-space cutout bitmap analyzer
-│       ├── prose-audit.mjs                # Balanced-paren Typst & book anti-AI-prose audit
-│       ├── reporters.mjs                  # SARIF 2.1.0 (with partialFingerprints) & GitHub Actions formatters
-│       └── rules-catalog.mjs              # Canonical LINE_RULES, EXTRA_RULES & ALL_RULES registry
-└── references/
-    ├── emotion-science.md                 # Emotional Target bands (relative chroma, motion), lever summary, do-not-claim list
-    ├── emotion-evidence.md                # Graded (A/B/C) studies behind each lever; loaded only to justify a choice
-    ├── direction-matrix.md                # Idea-first direction, campaigns, Headline Law, one scale table, 19 worlds, M·I·H·C·R
-    ├── verbs.md                           # 8 steerable studio playbooks (polish, bolder, quieter, distill...)
-    ├── websites.md                        # 6 section grammars, tactile surfaces, interactive proof & dense 188×257mm one-pagers
-    ├── animations.md                      # UI choreography: Frequency Test, <300ms physics, trigger transform-origin, springs
-    ├── motion-design.md                   # Seekable HTML (__d27Seek), 2.5D camera rigs, Remotion/HyperFrames, FFmpeg loudnorm
-    ├── book-writing.md                    # Book Charter, Chapter Beat Cards, anti-AI-prose rules, Tufte HTML & Typst/@page
-    ├── mascot-creation.md                 # 2-Noun Metaphor Matrix, --m-fill/--m-cut cutout silhouettes, named <g id> anatomy
-    ├── thumbnails.md                      # Title+Thumbnail curiosity gap, 0–4 word ceiling, 160×90 feed & dead-zone math
-    └── qa-and-critique.md                 # 3-Tier, 7-Pass post-build audit & 8-line Art Director Sign-Off
+made:   .design27/tokens/color.tokens.json, .design27/palette.css, .design27/swatches.html
+checks: WCAG 62/62 pairs light+dark, CVD status gap, charts C14, 4 lightness shifts, review C23
+next:   /design27 type
 ```
 
----
+A fourth line, `fetched:`, lists each URL the command downloaded. It is absent when nothing was downloaded.
 
-## Tool & Stack Compatibility
+`check` ends with one line and a grade. Real output of `check index.html --full` on the Rivermark skeleton:
 
-- **Websites & Web Apps:** HTML/CSS, Tailwind CSS, React, Next.js, Svelte, Vue, Radix, CSS Paged Media dense one-pagers (`188×257mm`)
-- **UI Animations:** CSS Keyframes & Transitions, Interruptible RK4 Springs, View Transitions API, `@supports (animation-timeline: view())`, Framer Motion
-- **Motion & Launch Video:** Seekable HTML (`window.__d27Seek`), GSAP, Remotion, HyperFrames, Manim, Two-Pass FFmpeg (`loudnorm` / `yuv420p` / `bt709`)
-- **Book Writing & Editorial Publishing:** Tufte HTML Web-Books, CSS Paged Media (`@page` / WeasyPrint / Prince / Paged.js), Typst, Markdown manuscripts
-- **Mascot Creation:** Animation-ready SVG (`<g id>` rigged, `--m-fill`/`--m-cut` negative-space cutouts), locked prompts for Imagen / Flux / GPT Image
-- **Thumbnails:** HTML/CSS `1280×720` + `160×90` feed-context masters, SVG compositing, YouTube & social dead-zone safe templates
+```text
+Receipt: PASS | 1 file(s), 71 rules | HARD 0, SOFT 0, waived 0 | render: chrome-cdp 390x844 1440x900 1440x2600
+```
 
----
+- `PASS`: every rule ran and no HARD rule failed.
+- `PASS-UNVERIFIED`: no HARD rule failed, but a part did not run. The receipt names it, for example `unverified: render`.
+- `FAIL`: a HARD rule failed. The exit code is 2.
 
-## License
+Without Chrome, the render does not run, and the best grade is `PASS-UNVERIFIED`. A skipped render is never a `PASS`. A `PASS` means these rules passed. It does not make a page "accessible" by itself. SOFT rules can be waived with `/* d27-allow: <rule> - <reason of 20+ characters> */`. HARD rules cannot. The rule list is in [`scripts/lib/rules-catalog.mjs`](scripts/lib/rules-catalog.mjs).
 
-[MIT](LICENSE) © 2026 Subramanyam Kandlagunta (Sigma & Silicon) — use freely in personal, studio, and commercial agent workflows.
+## The network rule
+
+- `check` and the render never use the network. The render runs page JavaScript in a sandboxed Chrome with egress blocked, on `127.0.0.1` only.
+- Only `type`, `icons` and `logo` can download. They fetch only files listed in `data/manifest/`, at exact versions, from `fonts.googleapis.com`, `fonts.gstatic.com` and `cdn.jsdelivr.net`.
+- Each download must match its SHA-256 in the manifest. A mismatch stops the command. Your project's `.design27/assets.lock.json` records each file used.
+- Downloads go to a cache (`$XDG_CACHE_HOME/design-27/assets`, else `~/.cache/design-27/assets`), named by hash.
+- `--offline` turns any download into an error that names the missing file.
+- Fetched SVGs pass a sanitiser: no script, no event handlers, no external references, no `foreignObject`.
+- Zero runtime npm dependencies. Node built-ins only. No telemetry.
+
+Read [SECURITY.md](SECURITY.md) for the threat model and how to report a bug.
+
+## Install
+
+**Claude Code** (plugin):
+
+```bash
+/plugin marketplace add Subbuk987/design-27
+/plugin install design-27@design-27
+```
+
+**Codex, Cursor or Claude Code** (Agent Skills CLI). Pin the tag, so you get the release you read:
+
+```bash
+npx skills add Subbuk987/design-27#v5.0.0 -g --agent codex
+npx skills add Subbuk987/design-27#v5.0.0 -g --agent cursor
+npx skills add Subbuk987/design-27#v5.0.0 -g --agent claude-code
+```
+
+**Any agent** (git clone into the skills folder):
+
+```bash
+git clone --branch v5.0.0 https://github.com/Subbuk987/design-27 ~/.claude/skills/design-27
+```
+
+Requirements: Node 18 or later. Chrome is optional; set `D27_CHROME=/path/to/chrome` to pick one. Run `d27 doctor` to see what works on your machine.
+
+Check a built site in CI without the skill:
+
+```bash
+npx github:Subbuk987/design-27#v5.0.0 check site/ --full --sarif > d27.sarif
+```
+
+Optional edit-time hook: `node scripts/d27-cli.mjs hook --print` prints a settings snippet and writes nothing. Paste it into `.claude/settings.json` yourself.
+
+## Figures
+
+Cutfold is Design27's own figure style: a paper cut-out seen from the front, solid fills and a hard offset shadow. Each figure ships as plain ESM (`create(el, opts)`), a static SVG and a React wrapper. Under reduced motion, it lands in one frame. Run `d27 figure --list` for the catalogue.
+
+| | | |
+|---|---|---|
+| ![Gauge: a dial with a needle and a red-line arc](assets/toolkit/figure-gauge.png) | ![Lighthouse: a tower whose beam turns toward a small ship](assets/toolkit/figure-lighthouse.png) | ![Tape reels: two reels joined by a tape, with a progress bar](assets/toolkit/figure-tape-reels.png) |
+| `gauge`: load as a share of capacity | `lighthouse`: bearing of a watched service | `tape-reels`: position in an event stream |
+| ![Balance scale: a beam with two pans and a sliding weight](assets/toolkit/figure-balance-scale.png) | ![Orrery: rings around a centre, with planets on arms](assets/toolkit/figure-orrery.png) | ![Prism: a beam enters a triangle and splits into bands](assets/toolkit/figure-prism.png) |
+| `balance-scale`: budget left over or overspent | `orrery`: how many agents work in a run | `prism`: how many segments the data splits into |
+
+## Licences of fetched files
+
+- Design27 is MIT. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+- Fonts come from Google Fonts. Most pinned files are SIL Open Font License 1.1. Five families in the index are Apache 2.0 (Homemade Apple, Permanent Marker, Roboto Slab, Satisfy, Ultra). `type` writes `.design27/fonts/LICENSES.md` with the licence and source of each file it used.
+- Icons: Lucide (`lucide-static@1.89.0`, ISC), Tabler (`@tabler/icons@3.56.0`, MIT), Phosphor (`@phosphor-icons/core@2.1.1`, MIT). `icons` writes `.design27/icons/LICENSES.md` with the package licence text.
+- `logo` writes `.design27/logo/LICENSES.md` with the font it outlined. Read that font's licence for your use.
+
+## Inspired by
+
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable): the idea of command families for design work.
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark): the idea of a floor that cannot be waived, and a dealt direction against same-looking pages.
+- [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline): the idea of interactive figures that show a product's own domain. Cutfold is a different style, with its own code and its own objects.
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance): modern platform patterns.
+- [emilkowalski/skills](https://github.com/emilkowalski/skills): ideas on motion craft.
+
+No text or code is copied from these projects.
+
+## Blind tests
+
+We run internal blind tests against other design skills. The results are internal. We do not claim a rank.
+
+## Tests
+
+```bash
+node evals/run-eval.mjs
+```
+
+Release steps are in [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md) and [docs/launch-checklist.md](docs/launch-checklist.md).

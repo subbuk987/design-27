@@ -3,6 +3,7 @@
  */
 import fs from "node:fs";
 import http from "node:http";
+import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
 
@@ -30,22 +31,38 @@ const MIME = {
   ".ttf": "font/ttf", ".otf": "font/otf", ".mp4": "video/mp4", ".webm": "video/webm", ".mp3": "audio/mpeg", ".wav": "audio/wav",
 };
 
-/** Deepest directory containing every file. */
-export function commonDir(files) {
-  const dirs = files.map((f) => path.dirname(path.resolve(f)).split(path.sep));
-  const out = [];
-  for (let i = 0; i < dirs[0].length; i++) {
-    if (dirs.every((d) => d[i] === dirs[0][i])) out.push(dirs[0][i]); else break;
+// A page asset above this size is refused, so a giant file cannot stall the render or fill memory.
+export const MAX_FILE_BYTES = 20 * 1024 * 1024;
+
+/** Map of real parent folder -> files in it. Each folder gets its own jailed server. */
+export function groupByFolder(files) {
+  const groups = new Map();
+  for (const f of files) {
+    const dir = path.dirname(fs.realpathSync(f));
+    if (!groups.has(dir)) groups.set(dir, []);
+    groups.get(dir).push(f);
   }
-  return out.join(path.sep) || path.sep;
+  return groups;
+}
+
+/** Throw unless rootDir is a safe jail: not $HOME, not /, and inside process.cwd(). */
+export function assertSafeRoot(rootDir) {
+  const real = fs.realpathSync(rootDir);
+  const cwd = fs.realpathSync(process.cwd());
+  const reason =
+    real === path.parse(real).root ? "it is the filesystem root" :
+    real === fs.realpathSync(os.homedir()) ? "it is your home folder" :
+    real !== cwd && !real.startsWith(cwd + path.sep) ? `it is not inside the current folder (${cwd})` : null;
+  if (reason) throw new Error(`Refusing to serve ${real}: ${reason}. Run the check from a folder that contains the page.`);
+  return real;
 }
 
 /**
- * Serve `rootDir` on 127.0.0.1:<random port>. Pages loaded over http cannot frame file:// URLs, and every
+ * Serve `rootDir` on 127.0.0.1:<random port> (loopback only). Pages loaded over http cannot frame file:// URLs, and every
  * request is realpath-checked to stay inside rootDir; dotfiles (.env, .ssh, .git) are never served.
  */
 export async function serveDirectory(rootDir) {
-  const realRoot = fs.realpathSync(rootDir);
+  const realRoot = assertSafeRoot(rootDir);
   const server = http.createServer((req, res) => {
     const deny = (code) => { res.writeHead(code); res.end(); };
     if (req.method !== "GET" && req.method !== "HEAD") return deny(405);
@@ -66,7 +83,14 @@ export async function serveDirectory(rootDir) {
     let stat;
     try { stat = fs.statSync(real); } catch { return deny(404); }
     if (!stat.isFile()) return deny(404);
-    res.writeHead(200, { "content-type": MIME[path.extname(real).toLowerCase()] || "application/octet-stream", "content-length": stat.size });
+    if (stat.size > MAX_FILE_BYTES) return deny(413);
+    res.writeHead(200, {
+      "content-type": MIME[path.extname(real).toLowerCase()] || "application/octet-stream",
+      "content-length": stat.size,
+      // Second egress lock after CDP blocking: the page may only talk back to this jailed origin.
+      // default-src also covers service-worker importScripts and IP-literal hosts, which CDP Fetch on the page target misses.
+      "content-security-policy": "default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob:; style-src 'self' 'unsafe-inline' data: blob:; connect-src 'self'; frame-src 'self'; worker-src 'self'",
+    });
     if (req.method === "HEAD") return res.end();
     fs.createReadStream(real).pipe(res);
   });

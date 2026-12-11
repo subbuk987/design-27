@@ -1,0 +1,617 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Design 27 palette. Values are sRGB hex; $extensions.design27.oklch is the same colour in OKLCH.",
+    "$extensions": {
+      "design27": {
+        "generator": "design27 palette",
+        "seed": "fixture-good",
+        "aaa": false,
+        "mood": "default",
+        "world": "tactile-workshop"
+      }
+    },
+    "scale": {
+      "accent": {
+        "50": {
+          "$value": "#fff6f4",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.9796 0.0101 32.52)"
+            }
+          }
+        },
+        "100": {
+          "$value": "#fed1ca",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.8974 0.0519 28.45)"
+            }
+          }
+        },
+        "200": {
+          "$value": "#eeb2a8",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.8162 0.072 29.44)"
+            }
+          }
+        },
+        "300": {
+          "$value": "#db9489",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.7343 0.0881 29.07)"
+            }
+          }
+        },
+        "400": {
+          "$value": "#c4786d",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.6513 0.0975 28.86)"
+            }
+          }
+        },
+        "500": {
+          "$value": "#ab5f54",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.5704 0.1011 29.26)"
+            }
+          }
+        },
+        "600": {
+          "$value": "#8f483f",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.4878 0.0979 28.63)"
+            }
+          }
+        },
+        "700": {
+          "$value": "#71342d",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.4049 0.0879 28.26)"
+            }
+          }
+        },
+        "800": {
+          "$value": "#53231e",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.3237 0.0729 27.84)"
+            }
+          }
+        },
+        "900": {
+          "$value": "#351511",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.2431 0.0525 28.79)"
+            }
+          }
+        },
+        "950": {
+          "$value": "#180806",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.1595 0.0296 29.86)"
+            }
+          }
+        }
+      },
+      "neutral": {
+        "50": {
+          "$value": "#fbf8f3",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.9801 0.0074 80.72)"
+            }
+          }
+        },
+        "100": {
+          "$value": "#e0ddd8",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.8985 0.0075 80.72)"
+            }
+          }
+        },
+        "200": {
+          "$value": "#c5c2bd",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.815 0.0077 80.72)"
+            }
+          }
+        },
+        "300": {
+          "$value": "#aba8a3",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.7326 0.0079 80.72)"
+            }
+          }
+        },
+        "400": {
+          "$value": "#928f8a",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.6511 0.0081 80.71)"
+            }
+          }
+        },
+        "500": {
+          "$value": "#7a7772",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.5704 0.0084 80.71)"
+            }
+          }
+        },
+        "600": {
+          "$value": "#625f5b",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.487 0.0074 75.35)"
+            }
+          }
+        },
+        "700": {
+          "$value": "#4b4945",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.406 0.0071 84.59)"
+            }
+          }
+        },
+        "800": {
+          "$value": "#36332f",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.3228 0.0082 75.28)"
+            }
+          }
+        },
+        "900": {
+          "$value": "#221f1c",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.2415 0.0073 67.47)"
+            }
+          }
+        },
+        "950": {
+          "$value": "#0f0d09",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.16 0.0089 84.7)"
+            }
+          }
+        }
+      }
+    },
+    "light": {
+      "bg": {
+        "$value": "#f9f6f1",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.9741 0.0074 80.72)"
+          }
+        }
+      },
+      "surface": {
+        "$value": "#f2efe9",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.9528 0.0086 84.57)"
+          }
+        }
+      },
+      "raised": {
+        "$value": "#fffdfa",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.9947 0.0045 78.3)"
+          }
+        }
+      },
+      "text": {
+        "$value": "#201c17",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.2292 0.0112 73.36)"
+          }
+        }
+      },
+      "muted": {
+        "$value": "#5e5a54",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.4694 0.0108 78.22)"
+          }
+        }
+      },
+      "border": {
+        "$value": "#dad7d2",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.8801 0.0076 80.72)"
+          }
+        }
+      },
+      "border-strong": {
+        "$value": "#848078",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.6009 0.0128 84.59)"
+          }
+        }
+      },
+      "accent": {
+        "$value": "#a4594f",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.5496 0.1005 28.7)"
+          }
+        }
+      },
+      "on-accent": {
+        "$value": "#fffdfa",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.9947 0.0045 78.3)"
+          }
+        }
+      },
+      "link": {
+        "$value": "#944a41",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.4988 0.1014 28.39)"
+          }
+        }
+      },
+      "focus": {
+        "$value": "#a4594f",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.5496 0.1005 28.7)"
+          }
+        }
+      },
+      "success": {
+        "$value": "#319751",
+        "$description": "Status mark. Always pair with an icon or a text label (C10); palette.css adds one via [data-status].",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.6007 0.1403 150.13)"
+          }
+        }
+      },
+      "warning": {
+        "$value": "#bb7e00",
+        "$description": "Status mark. Always pair with an icon or a text label (C10); palette.css adds one via [data-status].",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.6397 0.1349 75.02)"
+          }
+        }
+      },
+      "danger": {
+        "$value": "#902824",
+        "$description": "Status mark. Always pair with an icon or a text label (C10); palette.css adds one via [data-status].",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.4398 0.1401 26.86)"
+          }
+        }
+      },
+      "info": {
+        "$value": "#1f74bf",
+        "$description": "Status mark. Always pair with an icon or a text label (C10); palette.css adds one via [data-status].",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.5488 0.1402 250.18)"
+          }
+        }
+      }
+    },
+    "dark": {
+      "bg": {
+        "$value": "#110f0c",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.1697 0.0069 78.11)"
+          }
+        }
+      },
+      "surface": {
+        "$value": "#1a1814",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.2098 0.0083 84.59)"
+          }
+        }
+      },
+      "raised": {
+        "$value": "#232120",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.2496 0.0036 48.58)"
+          }
+        }
+      },
+      "text": {
+        "$value": "#ece7df",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.9297 0.012 79.78)"
+          }
+        }
+      },
+      "muted": {
+        "$value": "#b5b0a9",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.7593 0.0114 76.58)"
+          }
+        }
+      },
+      "border": {
+        "$value": "#35322e",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.3188 0.0082 75.28)"
+          }
+        }
+      },
+      "border-strong": {
+        "$value": "#848078",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.6009 0.0128 84.59)"
+          }
+        }
+      },
+      "accent": {
+        "$value": "#e39c92",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.7596 0.087 28.15)"
+          }
+        }
+      },
+      "on-accent": {
+        "$value": "#191610",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.2016 0.0124 84.52)"
+          }
+        }
+      },
+      "link": {
+        "$value": "#f0a99e",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.7997 0.0859 28.92)"
+          }
+        }
+      },
+      "focus": {
+        "$value": "#e9a398",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.7801 0.0853 29.08)"
+          }
+        }
+      },
+      "success": {
+        "$value": "#86e79c",
+        "$description": "Status mark. Always pair with an icon or a text label (C10); palette.css adds one via [data-status].",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.8491 0.1396 149.9)"
+          }
+        }
+      },
+      "warning": {
+        "$value": "#ffc572",
+        "$description": "Status mark. Always pair with an icon or a text label (C10); palette.css adds one via [data-status].",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.8589 0.1205 74.88)"
+          }
+        }
+      },
+      "danger": {
+        "$value": "#e27368",
+        "$description": "Status mark. Always pair with an icon or a text label (C10); palette.css adds one via [data-status].",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.6812 0.1401 27.18)"
+          }
+        }
+      },
+      "info": {
+        "$value": "#60b0ff",
+        "$description": "Status mark. Always pair with an icon or a text label (C10); palette.css adds one via [data-status].",
+        "$extensions": {
+          "design27": {
+            "oklch": "oklch(0.74 0.1395 249.97)"
+          }
+        }
+      }
+    },
+    "chart": {
+      "sequential": {
+        "1": {
+          "$value": "#ffe9e5",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.9506 0.0247 29.93)"
+            }
+          }
+        },
+        "2": {
+          "$value": "#e3c2bd",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.8409 0.0384 28.08)"
+            }
+          }
+        },
+        "3": {
+          "$value": "#c79d97",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.733 0.0511 27.75)"
+            }
+          }
+        },
+        "4": {
+          "$value": "#ab7972",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.6246 0.0641 27.95)"
+            }
+          }
+        },
+        "5": {
+          "$value": "#8f574f",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.5179 0.0761 28.71)"
+            }
+          }
+        },
+        "6": {
+          "$value": "#72352d",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.4081 0.0879 29.12)"
+            }
+          }
+        },
+        "7": {
+          "$value": "#56110c",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.3007 0.1013 28.81)"
+            }
+          }
+        }
+      },
+      "diverging": {
+        "1": {
+          "$value": "#86281f",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.421 0.1299 29.14)"
+            }
+          }
+        },
+        "2": {
+          "$value": "#bb6e63",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.6204 0.1001 28.92)"
+            }
+          }
+        },
+        "3": {
+          "$value": "#e2b0a8",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.8004 0.0599 28.89)"
+            }
+          }
+        },
+        "4": {
+          "$value": "#f2eee7",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.9503 0.0103 81.79)"
+            }
+          }
+        },
+        "5": {
+          "$value": "#90c9d2",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.7998 0.06 208.25)"
+            }
+          }
+        },
+        "6": {
+          "$value": "#2096a6",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.619 0.0997 208.99)"
+            }
+          }
+        },
+        "7": {
+          "$value": "#005862",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.4211 0.0724 208.11)"
+            }
+          }
+        }
+      },
+      "categorical": {
+        "1": {
+          "$value": "#b54b3f",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.55 0.1405 28.9)"
+            }
+          }
+        },
+        "2": {
+          "$value": "#c29810",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.6994 0.1399 88.29)"
+            }
+          }
+        },
+        "3": {
+          "$value": "#3f9e56",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.6247 0.1393 148.77)"
+            }
+          }
+        },
+        "4": {
+          "$value": "#00808f",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.5492 0.0947 209.11)"
+            }
+          }
+        },
+        "5": {
+          "$value": "#7a99f5",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.6995 0.1398 268.55)"
+            }
+          }
+        },
+        "6": {
+          "$value": "#b566b1",
+          "$extensions": {
+            "design27": {
+              "oklch": "oklch(0.6257 0.14 328.94)"
+            }
+          }
+        }
+      }
+    }
+  }
+}

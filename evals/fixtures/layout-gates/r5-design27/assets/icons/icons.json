@@ -1,0 +1,34 @@
+{
+  "set": "lucide",
+  "pkg": "lucide-static",
+  "version": "1.89.0",
+  "style": "line",
+  "size": 24,
+  "bodyWeight": 400,
+  "radius": 0,
+  "stroke": 1.75,
+  "variant": "line",
+  "nouns": [
+    "terminal",
+    "copy",
+    "check",
+    "bell",
+    "lock",
+    "arrow-right",
+    "external-link"
+  ],
+  "files": [
+    "icons/LICENSES.md",
+    "icons/arrow-right.svg",
+    "icons/bell.svg",
+    "icons/check.svg",
+    "icons/contact.html",
+    "icons/copy.svg",
+    "icons/external-link.svg",
+    "icons/icons.css",
+    "icons/index.js",
+    "icons/lock.svg",
+    "icons/sprite.svg",
+    "icons/terminal.svg"
+  ]
+}

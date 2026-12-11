@@ -1,0 +1,19 @@
+/* Fixture for design27 extract: v5 contract names plus a dark override and a forced-colors block that must be ignored. */
+:root {
+  --surface-canvas: #f6f2e9;
+  --ink-primary: #1d1b16;
+  --ink-secondary: #4a463d;
+  --accent-focal: #8a2f10;
+  --accent-ink: #ffffff;
+  --color-border: var(--line-soft);
+  --line-soft: #d9d3c6;
+  --brand-sand: oklch(0.85 0.05 80);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --surface-canvas: #15130f; --ink-primary: #efe9dc; }
+}
+@media (forced-colors: active) {
+  :root { --accent-focal: LinkText; }
+}
+body { font-family: "Fraunces", Georgia, serif; background: var(--surface-canvas); color: var(--ink-primary); }
+.tag { color: #2f6b4f; border: 1px solid #2f6b4f; }

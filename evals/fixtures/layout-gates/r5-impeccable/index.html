@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tracewell: self-hosted error tracking for small teams</title>
+<meta name="description" content="Tracewell is a self-hosted error tracker. Every service gets its own breaker. When one trips, you see which one and why, on your own server.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Kalam:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Tracewell home">
+      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="5" width="6" height="7" rx="1" fill="currentColor"/></svg>
+      Tracewell
+    </a>
+    <nav aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#own">Self-hosting</a>
+      <a href="#card">What it covers</a>
+      <a class="nav-cta" href="#install">Install</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="unit wrap" id="top" aria-labelledby="h1">
+    <div class="housing">
+      <span class="screw s1" aria-hidden="true"></span><span class="screw s2" aria-hidden="true"></span>
+      <span class="screw s3" aria-hidden="true"></span><span class="screw s4" aria-hidden="true"></span>
+
+      <div class="plate">
+        <div class="plate-copy">
+          <h1 id="h1">Every service on its own breaker. When one trips, you know which one, and why.</h1>
+          <p class="lede">Tracewell is error tracking you run on your own server. It catches exceptions, groups them into issues, and shows your small team the exact line that broke. The error data never leaves your building.</p>
+        </div>
+        <div class="plate-act">
+          <a class="btn-test" href="#install"><span class="t" aria-hidden="true">T</span>Install on your server</a>
+          <a class="link" href="#how">See how a trip reaches you</a>
+        </div>
+      </div>
+
+      <div class="sticker" role="note"><strong>Demo panel.</strong> Sample data, not a live system. Click any breaker.</div>
+
+      <div class="rail" role="group" aria-label="Services on the demo panel" id="rail"></div>
+
+      <article class="circuit" id="detail" aria-live="polite" aria-labelledby="d-title"></article>
+
+      <div class="log">
+        <h2 class="log-h">Trip log</h2>
+        <ol id="log" class="log-list"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="how wrap" id="how" aria-labelledby="how-h">
+    <h2 id="how-h">How a trip reaches you</h2>
+    <p class="sec-lede">One wire, four terminals. Nothing on it leaves your network.</p>
+    <ol class="wire">
+      <li><span class="term" aria-hidden="true"></span><h3>Your service throws</h3><p>A small SDK in your app catches the exception with its stack trace, release and host.</p></li>
+      <li><span class="term" aria-hidden="true"></span><h3>Your Tracewell server receives it</h3><p>It runs on a machine you control. You set how long it keeps events.</p></li>
+      <li><span class="term" aria-hidden="true"></span><h3>Same bug, one issue</h3><p>Repeats of the same error fold into one issue with a count, so a spike is one line, not a thousand.</p></li>
+      <li><span class="term trip" aria-hidden="true"></span><h3>The breaker trips</h3><p>The circuit goes red and the team gets told once. Someone takes it, fixes it, and resets it.</p></li>
+    </ol>
+  </section>
+
+  <section class="own" id="own" aria-labelledby="own-h">
+    <div class="wrap own-in">
+      <div>
+        <h2 id="own-h">The panel stays in your building</h2>
+        <p>Stack traces carry file paths, request data and sometimes user details. With Tracewell they go to your server, not to a vendor.</p>
+        <p>You choose the machine, the backups and the retention. If you switch it off, the data stays where it was.</p>
+      </div>
+      <figure class="snip" aria-labelledby="snip-cap">
+        <figcaption id="snip-cap">Example only. Package name and address are placeholders.</figcaption>
+<pre><code><span class="c">// in your service</span>
+<span class="k">import</span> { init } <span class="k">from</span> <span class="s">"@tracewell/node"</span>;
+
+init({
+  dsn: <span class="s">"https://errors.your-company.internal/checkout"</span>,
+  release: process.env.RELEASE,
+});</code></pre>
+      </figure>
+    </div>
+  </section>
+
+  <section class="card-sec wrap" id="card" aria-labelledby="card-h">
+    <h2 id="card-h">What it covers</h2>
+    <p class="sec-lede">The circuit card, filled in for a small team.</p>
+    <div class="ccard">
+      <table>
+        <caption class="vh">What Tracewell covers</caption>
+        <thead><tr><th scope="col">Circuit</th><th scope="col">What it does</th><th scope="col">Why a small team cares</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><span class="hand">Grouping</span></th><td>Folds repeats of the same error into one issue.</td><td>Five people can read one list. They cannot read ten thousand events.</td></tr>
+          <tr><th scope="row"><span class="hand">Releases</span></th><td>Tags each issue with the release where it first appeared.</td><td>You see which deploy broke it and whether the next one fixed it.</td></tr>
+          <tr><th scope="row"><span class="hand">Stack trace</span></th><td>Shows the failing frames with the source lines around them.</td><td>You go from alert to the broken line without guessing.</td></tr>
+          <tr><th scope="row"><span class="hand">Ownership</span></th><td>One person takes an issue. Resolving it resets the breaker.</td><td>Nobody fixes the same bug twice, and nobody assumes someone else has it.</td></tr>
+          <tr><th scope="row"><span class="hand">Alerts</span></th><td>Tells the team once when a circuit trips, not on every event.</td><td>Alerts stay rare enough that people still read them.</td></tr>
+          <tr><th scope="row"><span class="hand">Your server</span></th><td>Runs where you put it. You own storage and retention.</td><td>No vendor holds your users' request data.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="close wrap" id="install" aria-labelledby="close-h">
+    <div class="close-in">
+      <h2 id="close-h">Fit the panel on your own server.</h2>
+      <p>Start the server, then add the SDK to one service. Begin with the service that worries you most.</p>
+      <figure class="snip snip-dark" aria-labelledby="inst-cap">
+        <figcaption id="inst-cap">Example commands. Check the docs for your version.</figcaption>
+<pre id="inst"><code>git clone https://example.com/tracewell.git
+cd tracewell
+cp .env.example .env
+docker compose up -d</code></pre>
+      </figure>
+      <div class="close-act">
+        <button class="btn-test" type="button" id="copy"><span class="t" aria-hidden="true">T</span><span id="copy-l">Copy the commands</span></button>
+        <a class="link" href="#top">Back to the demo panel</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>Tracewell. Self-hosted error tracking.</span>
+    <span>All data on this page is sample data.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

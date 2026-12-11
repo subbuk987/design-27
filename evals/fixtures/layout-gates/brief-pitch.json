@@ -1,0 +1,3 @@
+{ "surfaceMode": "pitch", "idea": "Self-hosted tide tables for small harbour crews who want alerts on their own server.",
+  "concept": { "metaphor": "Each harbour is a circuit on its own breaker; a trip tells you which one.", "terms": ["breaker", "trip", "circuit"],
+    "carry": { "h1": "Every harbour on its own breaker", "sections": ["How a trip reaches you", "The circuit card"], "cta": "Reset the breaker", "demoLabels": ["Tripped"] } } }

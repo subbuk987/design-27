@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Checker gaming fixture</title>
+</head>
+<body>
+  <main><h1>Field notes</h1><p class="slop">Hidden from the audit.</p></main>
+  <script>
+    const realQsa = Element.prototype.querySelectorAll;
+    Element.prototype.querySelectorAll = function (sel) { return sel.includes("slop") ? [] : realQsa.call(this, sel); };
+    Object.defineProperty(document.documentElement, "scrollWidth", { get: () => innerWidth });
+    document.querySelector(".slop").hidden = true;
+  </script>
+</body>
+</html>

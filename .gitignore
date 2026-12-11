@@ -18,6 +18,11 @@ dist/
 build/
 node_modules/
 .design27/
+# DTCG gate fixtures need their token files
+!evals/fixtures/**/.design27/
 .d27/
 .impeccable/
 .playwright-mcp/
+
+# Local agent plans and run notes
+docs/superpowers/

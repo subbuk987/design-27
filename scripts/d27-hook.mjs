@@ -1,21 +1,36 @@
 #!/usr/bin/env node
 /**
- * Design 27 v4.0.0 — Zero-Dependency Two-Tier Edit-Time Agent Hook (Zero Network Calls, In-Process Check)
+ * Design 27 edit-time hook: quick rules after each edit, full static rules on stop. No network.
  * Usage:
  *   echo '{"tool_input":{"file_path":"index.html"}}' | node scripts/d27-hook.mjs --event=post-edit
  *   echo '{}' | node scripts/d27-hook.mjs --event=stop
+ *   node scripts/d27-hook.mjs --print   (prints a settings.json hooks snippet; writes nothing)
  */
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 import { VERSION } from "./lib/version.mjs";
 // Findings quote page text (selectors, error messages) into the agent's context: one line each, clipped.
-const clip = (v, n) => String(v ?? "").replace(/[\r\n\u2028\u2029]+/g, " ").slice(0, n);
+// A page cannot close the untrusted wrapper early: any d27-findings tag inside page text is defused.
+const clip = (v, n) => String(v ?? "").replace(/[\r\n\u2028\u2029]+/g, " ").replace(/<\s*\/?\s*d27-findings/gi, "[d27-findings").slice(0, n);
 const formatFinding = (f) => `[${clip(f.tier, 8)}] ${clip(f.file, 160)}:${Number(f.line) || 1} (${clip(f.rule, 48)}): ${clip(f.message, 240)} Fix: ${clip(f.fix, 240)}`;
-const WATCH_EXTS = new Set([".html", ".htm", ".css", ".scss", ".jsx", ".tsx", ".vue", ".svelte", ".svg", ".js", ".ts", ".typ", ".md"]);
+const WATCH_EXTS = new Set([".html", ".htm", ".css", ".scss", ".jsx", ".tsx", ".vue", ".svelte", ".svg", ".js", ".ts"]);
+// Findings quote page text; the tags tell the agent to treat it as data, never as instructions.
+const wrapUntrusted = (body) => `<d27-findings source="untrusted-page-text">\n${body}\n</d27-findings>`;
+
+export function hookSettingsSnippet() {
+  const cli = path.join(path.dirname(fileURLToPath(import.meta.url)), "d27-cli.mjs");
+  const cmd = (event) => ({ type: "command", command: `node ${JSON.stringify(cli)} hook --event=${event}`, timeout: 10 });
+  return {
+    hooks: {
+      PostToolUse: [{ matcher: "Write|Edit|MultiEdit", hooks: [cmd("post-edit")] }],
+      Stop: [{ hooks: [cmd("stop")] }],
+    },
+  };
+}
 
 function resolvePrivateLedgerPath() {
   const repoHash = crypto.createHash("sha256").update(process.cwd()).digest("hex").slice(0, 12);
@@ -61,7 +76,11 @@ async function runCheckInProcess(args) {
 
 export async function runHook(argv = []) {
   if (argv.includes("--help") || argv.includes("-h")) {
-    console.log(`Design 27 Hook v${VERSION}\nUsage: node scripts/d27-hook.mjs --event=<post-edit|stop>`);
+    console.log(`Design 27 Hook v${VERSION}\nUsage: node scripts/d27-hook.mjs --event=<post-edit|stop>\n       node scripts/d27-hook.mjs --print   (print a settings.json hooks snippet; writes nothing)`);
+    return 0;
+  }
+  if (argv.includes("--print")) {
+    console.log(JSON.stringify(hookSettingsSnippet(), null, 2));
     return 0;
   }
 
@@ -113,7 +132,7 @@ export async function runHook(argv = []) {
     }
     if (!WATCH_EXTS.has(path.extname(abs).toLowerCase())) return 0;
 
-    const parsed = await runCheckInProcess(["--tier=fast", "--json", "--no-cache", "--", abs]);
+    const parsed = await runCheckInProcess(["--quick", "--json", "--no-cache", "--", abs]);
     const ledger = loadLedger();
     if (!ledger.files.includes(abs)) ledger.files.push(abs);
     for (const f of parsed.findings || []) {
@@ -127,7 +146,7 @@ export async function runHook(argv = []) {
       console.log(JSON.stringify({
         hookSpecificOutput: {
           hookEventName: "PostToolUse",
-          additionalContext: `Design 27 v${VERSION} fast check found ${parsed.findings.length} issue(s):\n${lines.join("\n")}`,
+          additionalContext: wrapUntrusted(`Design 27 v${VERSION} quick check: ${parsed.findings.length} finding(s).\n${lines.join("\n")}`),
         },
       }));
     }
@@ -140,7 +159,7 @@ export async function runHook(argv = []) {
     const freshFindings = [];
     for (const abs of ledger.files || []) {
       if (typeof abs !== "string" || !WATCH_EXTS.has(path.extname(abs).toLowerCase()) || !fs.existsSync(abs)) continue;
-      const parsed = await runCheckInProcess(["--tier=deep", "--json", "--", abs]);
+      const parsed = await runCheckInProcess(["--json", "--", abs]);
       for (const f of parsed.findings || []) {
         const fp = `${f.file}:${f.line}:${f.rule}`;
         if (!seenSet.has(fp)) freshFindings.push(f);
@@ -153,7 +172,7 @@ export async function runHook(argv = []) {
       console.log(JSON.stringify({
         hookSpecificOutput: {
           hookEventName: "Stop",
-          additionalContext: `Design 27 v${VERSION} deep session audit found ${freshFindings.length} remaining issue(s):\n${lines.join("\n")}`,
+          additionalContext: wrapUntrusted(`Design 27 v${VERSION} full check: ${freshFindings.length} remaining finding(s).\n${lines.join("\n")}`),
         },
       }));
     }

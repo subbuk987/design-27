@@ -1,5 +1,5 @@
 /**
- * Design 27 v4.0.0 — Zero-Dependency, Symlink-Safe Content-Addressed Incremental Cache
+ * Design 27 — Zero-Dependency, Symlink-Safe Content-Addressed Incremental Cache
  * Stored inside a private 0o700 per-repo XDG cache directory (never world-writable /tmp).
  */
 import crypto from "node:crypto";

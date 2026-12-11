@@ -1,0 +1,96 @@
+:root {
+  --tw-dur-feedback: 100ms;
+  --tw-dur-feedback-exit: 50ms;
+  --tw-dur-component: 200ms;
+  --tw-dur-component-exit: 150ms;
+  --tw-dur-surface: 300ms;
+  --tw-dur-surface-exit: 250ms;
+  --tw-ease-enter: cubic-bezier(0, 0, 0, 1);
+  --tw-ease-exit: cubic-bezier(0.3, 0, 1, 1);
+  --tw-ease-move: cubic-bezier(0.2, 0, 0, 1);
+  --tw-shift: 6px;
+  --tw-scale-from: 0.98;
+  --tw-press: 0.97;
+}
+
+/* Reduced-motion twin: moves become short fades; colour changes stay. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --tw-dur-feedback: 100ms;
+    --tw-dur-feedback-exit: 50ms;
+    --tw-dur-component: 150ms;
+    --tw-dur-component-exit: 100ms;
+    --tw-dur-surface: 150ms;
+    --tw-dur-surface-exit: 100ms;
+    --tw-shift: 0px;
+    --tw-scale-from: 1;
+    --tw-press: 1;
+  }
+}
+
+/* Colour and state changes (kept under reduced motion). */
+.tw-tint {
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color;
+  transition-duration: var(--tw-dur-feedback);
+  transition-timing-function: var(--tw-ease-move);
+}
+
+/* Press feedback for buttons and tappable cards. */
+.tw-press {
+  transition: transform var(--tw-dur-feedback) var(--tw-ease-move);
+}
+.tw-press:active {
+  transform: scale(var(--tw-press));
+}
+
+/* One-shot enter and exit for components (menus, toasts, cards). */
+.tw-enter {
+  animation: tw-enter var(--tw-dur-component) var(--tw-ease-enter) both;
+}
+.tw-exit {
+  animation: tw-exit var(--tw-dur-component-exit) var(--tw-ease-exit) both;
+}
+.tw-enter-surface {
+  animation: tw-enter var(--tw-dur-surface) var(--tw-ease-enter) both;
+}
+@keyframes tw-enter {
+  from { opacity: 0; transform: translateY(var(--tw-shift)) scale(var(--tw-scale-from)); }
+}
+@keyframes tw-exit {
+  to { opacity: 0; transform: translateY(var(--tw-shift)) scale(var(--tw-scale-from)); }
+}
+
+/* Dialogs and popovers: enter on open, exit on close, both interruptible. */
+.tw-overlay {
+  opacity: 0;
+  transform: translateY(var(--tw-shift)) scale(var(--tw-scale-from));
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: var(--tw-dur-component-exit);
+  transition-timing-function: var(--tw-ease-exit);
+  transition-behavior: allow-discrete;
+}
+.tw-overlay[open],
+.tw-overlay:popover-open {
+  opacity: 1;
+  transform: none;
+  transition-duration: var(--tw-dur-component);
+  transition-timing-function: var(--tw-ease-enter);
+}
+@starting-style {
+  .tw-overlay[open],
+  .tw-overlay:popover-open {
+    opacity: 0;
+    transform: translateY(var(--tw-shift)) scale(var(--tw-scale-from));
+  }
+}
+
+/* Scroll reveal: decoration only, so no fallback and nothing under reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    .tw-reveal {
+      animation: tw-enter var(--tw-ease-enter) both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Cascade contrast fixture</title>
+  <style>
+    :root {
+      --brand-bg: #FFFFFF;
+      --grey-300: #B8BCC2;
+      --text: var(--grey-300);
+      --loop-a: var(--loop-b);
+      --loop-b: var(--loop-a);
+    }
+    body { margin: 0; font-family: system-ui, sans-serif; font-size: 1.0625rem; background-color: var(--brand-bg); color: var(--text); }
+    .loop { color: var(--loop-a); background: var(--brand-bg); }
+    a:focus-visible { outline: 2px solid #1D4ED8; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Shipping status</h1>
+    <p class="loop">Parcel 4471 left the depot at 09:12.</p>
+    <a href="#track">Track parcel 4471</a>
+  </main>
+</body>
+</html>

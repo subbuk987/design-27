@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en" data-tw-category="landing" data-hero="split" data-hero-fill="surface">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Tracewell: self-hosted error tracking for small teams</title>
+<meta name="description" content="Tracewell groups your app errors into issues, alerts your team and keeps every stack trace on a server you run.">
+<link rel="preload" href="assets/fonts/ibm-plex-sans-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/palette.css">
+<link rel="stylesheet" href="assets/type.css">
+<link rel="stylesheet" href="assets/motion.css">
+<link rel="stylesheet" href="assets/icons/icons.css">
+<link rel="stylesheet" href="assets/figures/figure.css">
+<link rel="icon" href="assets/logo/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/logo/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+<style>
+:root { --g-radius: 0.625rem; --g-space: 1.375rem; --g-rule: 0px; --h1: clamp(2.4rem, 1.2rem + 4vw, 4.5rem); --measure: 62ch;
+  --ticks: repeating-linear-gradient(90deg, var(--tw-border-strong) 0 1px, transparent 1px 12px); }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--tw-bg); color: var(--tw-text); }
+h1, h2, h3 { margin: 0 0 calc(var(--g-space) * 0.75); min-inline-size: 0; overflow-wrap: break-word; }
+h1 { font-size: var(--h1); letter-spacing: -0.03em; line-height: 1.04; }
+h1 + p { margin-block-start: 0.5em; }
+p { max-inline-size: var(--measure); margin: 0 0 var(--g-space); text-wrap: pretty; }
+a { color: var(--tw-link); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--tw-focus); outline-offset: 2px; }
+img, svg { max-inline-size: 100%; block-size: auto; }
+code, pre { font-family: var(--font-mono); font-size: 0.94em; }
+.vh { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.tw-skip { position: absolute; inset-inline-start: 0.5rem; inset-block-start: -5rem; min-block-size: 44px; padding: 0.625rem 1rem; background: var(--tw-raised); color: var(--tw-text); z-index: 10; }
+.tw-skip:focus { inset-block-start: 0.5rem; }
+.tw-wrap { max-inline-size: 76rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.25rem); }
+
+/* header */
+[data-tw-region="header"] { border-block-end: 1px solid var(--tw-border); background: var(--tw-bg); }
+[data-tw-region="header"] > .tw-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem var(--g-space); min-block-size: 4rem; padding-block: 0.5rem; }
+[data-tw-region="header-start"] { margin-inline-end: auto; display: flex; align-items: center; }
+[data-tw-region="header-end"] { display: flex; align-items: center; gap: var(--g-space); }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem var(--g-space); }
+nav a { display: inline-flex; align-items: center; min-block-size: 44px; color: var(--tw-text); text-decoration: none; }
+nav a:hover { text-decoration: underline; text-underline-offset: 0.25em; }
+.tw-logo { display: inline-flex; align-items: center; min-block-size: 44px; border-radius: 2px; }
+.tw-logo img { display: block; inline-size: 145px; block-size: auto; }
+.tw-icon-link { display: inline-flex; align-items: center; min-block-size: 44px; color: var(--tw-text); }
+
+/* buttons: ledge style, motion from tokens */
+.tw-cta { display: inline-flex; align-items: center; gap: 0.5rem; min-block-size: 44px; padding-inline: 1.25rem; border: 1px solid var(--tw-text); border-radius: var(--g-radius);
+  background: var(--tw-accent); color: var(--tw-on-accent); font-weight: 600; text-decoration: none; box-shadow: 3px 3px 0 var(--tw-text);
+  transition-property: transform, box-shadow; transition-duration: var(--tw-dur-feedback); transition-timing-function: var(--tw-ease-move); }
+.tw-cta:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--tw-text); }
+.quiet { display: inline-flex; align-items: center; gap: 0.375rem; min-block-size: 44px; color: var(--tw-link); font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
+[data-tw-region="header"] .tw-cta { min-block-size: 40px; box-shadow: 2px 2px 0 var(--tw-text); }
+
+/* hero: seismograph drum paper */
+.tw-hero { position: relative; padding-block: clamp(2.5rem, 6vw, 5rem) clamp(3rem, 6vw, 5rem); background:
+  repeating-linear-gradient(180deg, transparent 0 39px, var(--tw-border) 39px 40px), var(--tw-surface); }
+.tw-hero::after { content: ""; position: absolute; inset-inline: 0; inset-block-end: 0; block-size: 10px; background: var(--ticks); opacity: 0.7; }
+.tw-hero > .tw-wrap { display: grid; gap: clamp(2rem, 4vw, 3.5rem); align-items: center; grid-template-columns: minmax(0, 13fr) minmax(0, 11fr); }
+.tag { display: inline-block; margin-block-end: 1.25rem; padding: 0.2rem 0.5rem; border: 1px solid var(--tw-border-strong); background: var(--tw-raised); font-family: var(--font-mono); font-size: var(--text-sm); color: var(--tw-muted); }
+.lede { font-size: var(--text-md); color: var(--tw-text); max-inline-size: 46ch; }
+.cmd { display: flex; align-items: stretch; max-inline-size: 30rem; margin-block: 1.75rem 1.75rem; border: 1px solid var(--tw-border-strong); border-radius: var(--g-radius); background: var(--tw-raised); overflow: hidden; }
+.cmd code { flex: 1; min-inline-size: 0; padding: 0.7rem 0.9rem; overflow-x: auto; white-space: nowrap; }
+.cmd code::before { content: "$ "; color: var(--tw-muted); }
+.copy { display: inline-flex; align-items: center; gap: 0.375rem; min-block-size: 44px; padding-inline: 0.875rem; border: 0; border-inline-start: 1px solid var(--tw-border-strong);
+  background: transparent; color: var(--tw-text); font: inherit; font-size: var(--text-sm); cursor: pointer; }
+.copy:hover { background: var(--tw-surface); }
+.drum { margin: 0; padding: 1rem; border: 1px solid var(--tw-border-strong); border-radius: var(--g-radius); background: var(--tw-raised); }
+.drum-mount { position: relative; aspect-ratio: 3 / 2; }
+.drum-mount > img, .drum-mount > svg { display: block; inline-size: 100%; block-size: auto; }
+.drum figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; padding-block-start: 0.75rem; border-block-start: 1px solid var(--tw-border); font-size: var(--text-sm); color: var(--tw-muted); }
+.drum figcaption output { font-family: var(--font-mono); color: var(--tw-text); }
+
+/* sections */
+section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.head { display: grid; gap: 0.25rem 2rem; grid-template-columns: minmax(0, 1fr); margin-block-end: 2.5rem; }
+.head h2 { max-inline-size: 22ch; }
+.head p { color: var(--tw-muted); margin: 0; }
+.num { display: block; inline-size: 8rem; block-size: 8px; margin-block-end: 1rem; background: var(--ticks); }
+
+/* grouping proof */
+.proof { border: 1px solid var(--tw-border-strong); border-radius: var(--g-radius); background: var(--tw-raised); overflow: hidden; }
+.proof-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.75rem 1rem; border-block-end: 1px solid var(--tw-border); background: var(--tw-surface); }
+.seg { display: inline-flex; border: 1px solid var(--tw-border-strong); border-radius: var(--g-radius); overflow: hidden; }
+.seg button { min-block-size: 44px; padding-inline: 1rem; border: 0; background: transparent; color: var(--tw-text); font: inherit; font-weight: 600; cursor: pointer; }
+.seg button + button { border-inline-start: 1px solid var(--tw-border-strong); }
+.seg button[aria-pressed="true"] { background: var(--tw-text); color: var(--tw-bg); }
+.sample { font-size: var(--text-sm); color: var(--tw-muted); margin: 0; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: grid; gap: 0.25rem 1rem; padding: 0.75rem 1rem; border-block-end: 1px solid var(--tw-border); grid-template-columns: 6.5rem minmax(0, 1fr); align-items: baseline; }
+.rows li:last-child { border-block-end: 0; }
+.rows li, .steps li { max-inline-size: none; }
+.rows time, .rows .where, .rows .n { font-family: var(--font-mono); font-size: var(--text-sm); color: var(--tw-muted); }
+.rows .msg { overflow-wrap: anywhere; }
+.rows .n { color: var(--tw-text); font-weight: 600; }
+.rows .where { grid-column: 2; }
+[hidden] { display: none !important; }
+
+/* install steps */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 0 1rem; padding-block: 1.75rem; border-block-start: 1px solid var(--tw-border-strong); }
+.steps li::before { content: counter(s, decimal-leading-zero); font-family: var(--font-mono); font-size: var(--text-lg); color: var(--tw-link); }
+.steps h3 { font-size: var(--text-lg); margin-block-end: 0.5rem; }
+.steps p { margin-block-end: 0.75rem; }
+pre { margin: 0; padding: 0.875rem 1rem; border: 1px solid var(--tw-border); border-radius: var(--g-radius); background: var(--tw-raised); overflow-x: auto; line-height: 1.6; max-inline-size: 44rem; }
+
+/* spec matrix */
+.alt { background: var(--tw-surface); border-block: 1px solid var(--tw-border); }
+.table-wrap { overflow-x: auto; border-block: 2px solid var(--tw-text); }
+table { inline-size: 100%; border-collapse: collapse; min-inline-size: 36rem; }
+th, td { text-align: start; vertical-align: top; padding: 0.875rem 1rem 0.875rem 0; border-block-end: 1px solid var(--tw-border-strong); }
+thead th { font-size: var(--text-sm); color: var(--tw-muted); font-weight: 600; }
+tbody th { font-family: var(--font-mono); font-weight: 600; font-size: var(--text-sm); white-space: nowrap; }
+tbody tr:last-child > * { border-block-end: 0; }
+td.here { font-family: var(--font-mono); font-size: var(--text-sm); }
+
+/* closing action */
+.close { text-align: start; }
+.close .tw-wrap { display: grid; gap: 2rem; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; }
+.close h2 { font-size: clamp(1.9rem, 1rem + 2.6vw, 3.25rem); max-inline-size: 18ch; }
+
+[data-tw-region="footer"] { border-block-start: 1px solid var(--tw-border); padding-block: 2rem; color: var(--tw-muted); }
+[data-tw-region="footer"] .tw-wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+[data-tw-region="footer"] a { color: var(--tw-muted); }
+[data-tw-region="footer"] p { margin: 0; }
+
+@media (max-width: 52rem) {
+  .tw-hero > .tw-wrap, .close .tw-wrap { grid-template-columns: minmax(0, 1fr); }
+  .rows li { grid-template-columns: minmax(0, 1fr); }
+  .rows .where { grid-column: 1; }
+  .steps li { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 40rem) {
+  [data-tw-region="header"] > .tw-wrap { gap: 0 0.75rem; }
+  [data-tw-region="header"] nav { order: 3; inline-size: 100%; }
+  [data-tw-region="header-end"] { gap: 0.75rem; }
+  .tw-logo img { inline-size: 118px; }
+  table { min-inline-size: 0; }
+  thead { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { display: grid; padding-block: 0.875rem; border-block-end: 1px solid var(--tw-border-strong); }
+  tbody th, tbody td { padding: 0; border: 0; }
+  tbody tr:last-child { border-block-end: 0; }
+  td.here { color: var(--tw-muted); }
+}
+.tw-logo .logo-dark { display: none; }
+@media (prefers-color-scheme: dark) { .tw-logo .logo-light { display: none; } .tw-logo .logo-dark { display: block; } }
+@media (prefers-reduced-motion: reduce) { .tw-cta:active { transform: none; } }
+</style>
+</head>
+<body>
+<a class="tw-skip" href="#main">Skip to content</a>
+<header data-tw-region="header"><div class="tw-wrap">
+  <div data-tw-region="header-start"><a href="/" class="tw-logo logo-link" data-tw-object="logo" aria-label="Tracewell home"><img class="logo-light" src="assets/logo/lockup-horizontal.svg" alt="" width="145" height="32"><img class="logo-dark" src="assets/logo/lockup-horizontal-white.svg" alt="" width="145" height="32"></a></div>
+  <nav data-tw-object="nav" aria-label="Main"><ul><li><a href="#grouping">Grouping</a></li><li><a href="#install">Install</a></li><li><a href="#records">What it keeps</a></li><li><a href="/docs">Docs</a></li></ul></nav>
+  <div data-tw-region="header-end"><a class="tw-icon-link" data-tw-object="account" href="/login"><span>Log in</span></a><a class="tw-cta" data-tw-object="cta" href="#install">Install Tracewell</a></div>
+</div></header>
+<main id="main">
+<section data-tw-region="hero" class="tw-hero" aria-labelledby="tw-h1"><div class="tw-wrap">
+  <div>
+    <p class="tag">Self-hosted error tracking</p>
+    <h1 id="tw-h1">Your stack traces stay on your server</h1>
+    <p class="lede">Tracewell groups your app errors into issues and alerts your team when something breaks. Every event lands on a machine you run, so a small team gets error tracking without sending its data away.</p>
+    <div class="cmd"><code id="cmd-hero">docker compose up -d</code><button class="copy tw-tint" type="button" data-copy="cmd-hero"><svg class="tw-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#tw-copy"/></svg><span>Copy</span></button></div>
+    <div class="actions">
+      <a class="tw-cta" data-tw-object="hero-cta" href="#install">Install Tracewell <svg class="tw-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#tw-arrow-right"/></svg></a>
+      <a class="quiet" href="#grouping">See how grouping works</a>
+    </div>
+  </div>
+  <figure class="drum" data-tw-object="figure" data-tw-figure="seismograph">
+    <div class="drum-mount" id="hero-figure"><img data-cf-static src="assets/figures/seismograph.svg" alt="Seismograph drum: a pen writes the size of the latest error spike" width="480" height="320" fetchpriority="high"></div>
+    <figcaption><span>Tap the drum or press Enter to send a test spike.</span><span>Latest spike: <output id="spike" for="hero-figure">quiet</output></span></figcaption>
+  </figure>
+</div></section>
+
+<section id="grouping" aria-labelledby="grouping-h"><div class="tw-wrap">
+  <div class="head"><span class="num" aria-hidden="true"></span>
+    <h2 id="grouping-h">Ten raw events, three issues to fix</h2>
+    <p>The same crash from many users is one bug. Tracewell groups events by their stack trace, so your team reads a short list of issues instead of a wall of logs.</p>
+  </div>
+  <div class="proof">
+    <div class="proof-bar">
+      <div class="seg" role="group" aria-label="View">
+        <button type="button" aria-pressed="true" data-view="raw">Raw events</button>
+        <button type="button" aria-pressed="false" data-view="grouped">Grouped issues</button>
+      </div>
+      <p class="sample" id="view-count" aria-live="polite">Sample data: 10 raw events</p>
+    </div>
+    <ol class="rows" data-panel="raw">
+      <li><time>14:02:51.204</time><span class="msg">TypeError: Cannot read properties of undefined (reading 'id')</span><span class="where">web/checkout.js:88</span></li>
+      <li><time>14:02:51.977</time><span class="msg">TypeError: Cannot read properties of undefined (reading 'id')</span><span class="where">web/checkout.js:88</span></li>
+      <li><time>14:02:53.410</time><span class="msg">ConnectionRefusedError: connect to db:5432 failed</span><span class="where">api/db/pool.py:41</span></li>
+      <li><time>14:02:54.018</time><span class="msg">TypeError: Cannot read properties of undefined (reading 'id')</span><span class="where">web/checkout.js:88</span></li>
+      <li><time>14:02:54.362</time><span class="msg">ConnectionRefusedError: connect to db:5432 failed</span><span class="where">api/db/pool.py:41</span></li>
+      <li><time>14:02:56.731</time><span class="msg">TypeError: Cannot read properties of undefined (reading 'id')</span><span class="where">web/checkout.js:88</span></li>
+      <li><time>14:02:58.105</time><span class="msg">KeyError: 'locale'</span><span class="where">api/i18n.py:17</span></li>
+      <li><time>14:02:59.480</time><span class="msg">TypeError: Cannot read properties of undefined (reading 'id')</span><span class="where">web/checkout.js:88</span></li>
+      <li><time>14:03:01.663</time><span class="msg">ConnectionRefusedError: connect to db:5432 failed</span><span class="where">api/db/pool.py:41</span></li>
+      <li><time>14:03:02.090</time><span class="msg">TypeError: Cannot read properties of undefined (reading 'id')</span><span class="where">web/checkout.js:88</span></li>
+    </ol>
+    <ol class="rows" data-panel="grouped" hidden>
+      <li><span class="n">6 events</span><span class="msg">TypeError: Cannot read properties of undefined (reading 'id')</span><span class="where">web/checkout.js:88 · first 14:02:51</span></li>
+      <li><span class="n">3 events</span><span class="msg">ConnectionRefusedError: connect to db:5432 failed</span><span class="where">api/db/pool.py:41 · first 14:02:53</span></li>
+      <li><span class="n">1 event</span><span class="msg">KeyError: 'locale'</span><span class="where">api/i18n.py:17 · first 14:02:58</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="install" class="alt" aria-labelledby="install-h"><div class="tw-wrap">
+  <div class="head"><span class="num" aria-hidden="true"></span>
+    <h2 id="install-h">Three steps from an empty server to your first error</h2>
+    <p>You need a machine with Docker. Tracewell runs next to your other services and stores events on its own disk.</p>
+  </div>
+  <ol class="steps">
+    <li><div><h3>Start the server</h3><p>Download the Tracewell release, then start it with Docker Compose. Open the web app and create a project.</p>
+      <pre><code>docker compose up -d</code></pre></div></li>
+    <li><div><h3>Add the SDK to your app</h3><p>Copy the project key from the web app. Put it in an environment variable, and start the SDK when your app boots.</p>
+      <pre><code>import { init } from "tracewell";
+
+init({ dsn: process.env.TRACEWELL_DSN });</code></pre></div></li>
+    <li><div><h3>Send a test error</h3><p>Throw one error on purpose. It shows up as a new issue, with its stack trace, and your team gets the alert.</p>
+      <pre><code>throw new Error("Tracewell test error");</code></pre></div></li>
+  </ol>
+</div></section>
+
+<section id="records" aria-labelledby="records-h"><div class="tw-wrap">
+  <div class="head"><span class="num" aria-hidden="true"></span>
+    <h2 id="records-h">Every record stays on hardware you run</h2>
+    <p>This is what Tracewell keeps for each error, and where it goes.</p>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="What Tracewell keeps">
+    <table>
+      <thead><tr><th scope="col">Record</th><th scope="col">What it holds</th><th scope="col">Where it goes</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">stack_trace</th><td>Frames, file paths, line numbers and the source lines around the crash</td><td class="here">your server</td></tr>
+        <tr><th scope="row">breadcrumbs</th><td>The log lines and requests just before the error</td><td class="here">your server</td></tr>
+        <tr><th scope="row">release</th><td>The version and environment that threw it, such as production or staging</td><td class="here">your server</td></tr>
+        <tr><th scope="row">alert</th><td>The issue title and a link back to it</td><td class="here">the email or webhook you set</td></tr>
+        <tr><th scope="row">telemetry</th><td>Nothing. Tracewell does not report usage to anyone.</td><td class="here">nowhere</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<section id="start" class="close alt" aria-labelledby="start-h"><div class="tw-wrap">
+  <div>
+    <span class="num" aria-hidden="true"></span>
+    <h2 id="start-h">Your next crash lands on your own disk</h2>
+    <p>Install Tracewell on one server, add the SDK, and send a test error. Your team sees the first issue in the same session.</p>
+  </div>
+  <div>
+    <div class="cmd"><code id="cmd-end">docker compose up -d</code><button class="copy tw-tint" type="button" data-copy="cmd-end"><svg class="tw-icon" aria-hidden="true"><use href="assets/icons/sprite.svg#tw-copy"/></svg><span>Copy</span></button></div>
+    <div class="actions"><a class="tw-cta" href="/docs/install">Read the install guide</a></div>
+  </div>
+</div></section>
+</main>
+<footer data-tw-region="footer"><div class="tw-wrap"><nav data-tw-object="legal" aria-label="Legal"><ul><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li><a href="/contact">Contact</a></li></ul></nav><p>&copy; Tracewell</p></div></footer>
+
+<script type="module">
+import { create } from "./assets/figures/seismograph.js";
+const mount = document.getElementById("hero-figure");
+const out = document.getElementById("spike");
+const fig = create(mount, { label: "Seismograph drum. Tap or press Enter to send a test error spike; the pen writes its size." });
+// Mirror the figure's polite read-out into the visible caption.
+const live = mount.querySelector(".cf-live");
+if (live) new MutationObserver(() => { out.value = live.textContent || "quiet"; }).observe(live, { childList: true, characterData: true, subtree: true });
+void fig;
+</script>
+<script>
+document.querySelectorAll("[data-copy]").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const label = btn.querySelector("span");
+    try {
+      await navigator.clipboard.writeText(document.getElementById(btn.dataset.copy).textContent);
+      label.textContent = "Copied";
+    } catch {
+      label.textContent = "Select and copy";
+    }
+    setTimeout(() => { label.textContent = "Copy"; }, 1600);
+  });
+});
+const views = document.querySelectorAll("[data-view]");
+const count = document.getElementById("view-count");
+views.forEach((btn) => btn.addEventListener("click", () => {
+  views.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+  document.querySelectorAll("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== btn.dataset.view; });
+  count.textContent = btn.dataset.view === "raw" ? "Sample data: 10 raw events" : "Sample data: 3 issues from 10 events";
+}));
+</script>
+</body>
+</html>
