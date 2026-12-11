@@ -65,12 +65,19 @@ jobs:
         with:
           chrome-version: 159.0.8154.59
           install-dependencies: true
-      - name: Contract tests with Chrome (render rules and the hostile fixture)
+      - name: Allow the Chrome sandbox
+        # Ubuntu 24.04 AppArmor blocks user namespaces for Chrome outside /opt/google/chrome, so the sandbox cannot start.
+        run: echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns
+      - name: Chrome starts headless with its sandbox on
         env:
           D27_CHROME: ${{ steps.chrome.outputs.chrome-path }}
         run: |
           "$D27_CHROME" --version
-          node evals/run-eval.mjs 2>&1 | tee eval-chrome.log
+          "$D27_CHROME" --headless=new --disable-gpu --dump-dom 'data:text/html,<p>ok</p>' | grep -q '<p>ok</p>'
+      - name: Contract tests with Chrome (render rules and the hostile fixture)
+        env:
+          D27_CHROME: ${{ steps.chrome.outputs.chrome-path }}
+        run: node evals/run-eval.mjs 2>&1 | tee eval-chrome.log
       - name: Dogfood the project site
         run: node scripts/d27-cli.mjs check docs/index.html --quick
       - name: Tests leave the tree clean

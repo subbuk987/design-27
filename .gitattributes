@@ -1,0 +1,2 @@
+# LF everywhere: CRLF checkouts on Windows break front matter parsing and byte budgets.
+* text=auto eol=lf
