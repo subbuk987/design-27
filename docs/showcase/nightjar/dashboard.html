@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-d27-category="app">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Nightjar dashboard: checkout timeouts after release 2.14.0 (sample data)</title>
+<meta name="description" content="Sample Nightjar dashboard: issues grouped by stack trace, a 14-day trend with release markers, a stack trace detail panel, releases and performance. All data is sample data.">
+<link rel="icon" href="design27/logo/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="design27/palette.css">
+<link rel="stylesheet" href="design27/type.css">
+<link rel="stylesheet" href="design27/motion.css">
+<link rel="stylesheet" href="design27/base.css">
+<link rel="stylesheet" href="app.css">
+<script>try{var t=localStorage.getItem('nj-theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the issue list</a>
+<div class="app" id="app">
+  <aside class="rail" id="rail" data-d27-region="nav" aria-label="Sidebar">
+    <div class="rail-head">
+      <a class="logo" href="index.html" data-d27-object="logo" aria-label="Nightjar home"><img src="design27/logo/mark.svg" alt="" width="28" height="28"><span class="lbl">Nightjar</span></a>
+      <button class="icon-btn rail-close" type="button" id="rail-close" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <p class="proj"><span class="lbl">Project</span><b>shop-web</b><span class="lbl sample">Sample data</span></p>
+    <nav data-d27-object="nav" aria-label="Product">
+      <ul>
+        <li><a href="#main" aria-current="page" data-ic="alert"><span class="lbl">Issues</span></a></li>
+        <li><a href="#releases" data-tab="releases" data-ic="code"><span class="lbl">Releases</span></a></li>
+        <li><a href="#releases" data-tab="performance" data-ic="chart"><span class="lbl">Performance</span></a></li>
+        <li><a href="#main" data-ic="bell"><span class="lbl">Alerts</span></a></li>
+        <li><a href="#main" data-ic="users"><span class="lbl">Sessions</span></a></li>
+        <li><a href="#main" data-ic="settings"><span class="lbl">Settings</span></a></li>
+      </ul>
+    </nav>
+    <p class="rail-foot lbl"><a href="index.html">Back to nightjar site</a></p>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <div class="col">
+    <header class="bar" data-d27-region="header">
+      <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Open menu" aria-controls="rail" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></button>
+      <nav class="crumb" aria-label="Breadcrumb"><span>shop-web</span><span aria-hidden="true">/</span><span aria-current="page">Issues</span></nav>
+      <div class="bar-end">
+        <span class="range">Last 14 days</span>
+        <button class="icon-btn" type="button" id="theme" aria-label="Switch to dark theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" id="theme-ic"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+        <button class="icon-btn" type="button" id="help-btn" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)"><span aria-hidden="true">?</span></button>
+      </div>
+    </header>
+
+    <div class="body">
+      <main id="main" class="list-col" tabindex="-1">
+        <section class="head" aria-labelledby="h1">
+          <div>
+            <p class="sample-tag">Sample data</p>
+            <h1 id="h1">Checkout timeouts peaked at 438 a day after release 2.14.0, and 2.14.1 cut them by 80%</h1>
+          </div>
+        </section>
+
+        <section class="kpis" aria-label="Summary for the last 14 days">
+          <dl>
+            <div><dt>Events</dt><dd id="k-events">0</dd><dd class="d" id="k-events-d"></dd></div>
+            <div><dt>Open issues</dt><dd id="k-open">0</dd><dd class="d" id="k-open-d"></dd></div>
+            <div><dt>Users affected</dt><dd id="k-users">0</dd><dd class="d">across open issues</dd></div>
+            <div><dt>Crash-free sessions</dt><dd>99.31%</dd><dd class="d">+0.42 pts vs release 2.14.0</dd></div>
+          </dl>
+        </section>
+
+        <section class="chart-card" aria-labelledby="chart-h">
+          <div class="chart-top">
+            <h2 id="chart-h">Sightings per day, by severity</h2>
+            <div class="legend" id="legend" aria-hidden="true"></div>
+            <button class="link-btn" type="button" id="tbl-btn" aria-pressed="false" aria-controls="chart-tbl">Show as table</button>
+          </div>
+          <div class="chart" id="chart" tabindex="0" role="group" aria-roledescription="chart" aria-label="Events per day. Use the left and right arrow keys to read each day."></div>
+          <p class="readout mono" id="readout" aria-live="polite"></p>
+          <p class="takeaway" id="takeaway">Release 2.14.0 on Dec 7 started the climb; release 2.14.1 on Dec 10 brought it back down.</p>
+          <div class="tbl-wrap" id="chart-tbl" hidden></div>
+        </section>
+
+        <section class="issues" aria-labelledby="iss-h">
+          <h2 class="vh" id="iss-h">Open sightings, grouped by stack trace</h2>
+          <form class="filters" id="filters" role="search" aria-label="Filter issues" onsubmit="return false">
+            <div class="f f-q"><label for="q">Search issues</label><input id="q" type="search" placeholder="Type, message or file" autocomplete="off"></div>
+            <div class="f"><label for="f-status">Status</label><select id="f-status"><option value="">All</option><option value="unresolved">Unresolved</option><option value="resolved">Resolved</option><option value="ignored">Ignored</option></select></div>
+            <div class="f"><label for="f-level">Level</label><select id="f-level"><option value="">All</option><option value="fatal">Fatal</option><option value="error">Error</option><option value="warning">Warning</option></select></div>
+            <div class="f"><label for="f-rel">First seen in</label><select id="f-rel"><option value="">Any release</option><option value="2.14.1">2.14.1</option><option value="2.14.0">2.14.0</option><option value="2.13.2">2.13.2</option><option value="2.13.1">2.13.1 or earlier</option></select></div>
+          </form>
+          <div class="fstate">
+            <p class="count" id="count" role="status" aria-live="polite"></p>
+            <ul class="chips" id="chips" aria-label="Active filters"></ul>
+            <button class="link-btn" type="button" id="clear" hidden>Clear filters</button>
+            <div class="sort" role="group" aria-label="Sort issues by">
+              <button type="button" data-sort="events" aria-pressed="true">Events</button>
+              <button type="button" data-sort="users" aria-pressed="false">Users</button>
+              <button type="button" data-sort="seen" aria-pressed="false">Last seen</button>
+            </div>
+          </div>
+          <ul class="rows" id="rows" aria-label="Issues"></ul>
+          <div class="empty" id="empty" hidden><p><b>No issues match these filters.</b></p><p>Clear a filter to see the grouped sightings again.</p><button class="btn btn--sm" type="button" id="empty-clear">Clear filters</button></div>
+        </section>
+
+        <section class="panel" id="releases" aria-labelledby="rp-h">
+          <div class="tabs-head">
+            <h2 id="rp-h">Roost: releases and performance</h2>
+            <div class="tabs" role="tablist" aria-label="Releases or performance">
+              <button role="tab" id="tab-releases" aria-selected="true" aria-controls="pane-releases" type="button">Releases</button>
+              <button role="tab" id="tab-performance" aria-selected="false" aria-controls="pane-performance" tabindex="-1" type="button">Performance</button>
+            </div>
+          </div>
+          <div role="tabpanel" id="pane-releases" aria-labelledby="tab-releases" tabindex="0">
+            <div class="scroll"><table class="data">
+              <caption class="vh">Releases, newest first</caption>
+              <thead><tr><th scope="col">Release</th><th scope="col">Deployed</th><th scope="col" class="num">New issues</th><th scope="col" class="num">Crash-free</th><th scope="col">Adoption</th></tr></thead>
+              <tbody id="rel-body"></tbody>
+            </table></div>
+          </div>
+          <div role="tabpanel" id="pane-performance" aria-labelledby="tab-performance" tabindex="0" hidden>
+            <div class="scroll"><table class="data">
+              <caption class="vh">Slowest transactions, last 14 days</caption>
+              <thead><tr><th scope="col">Transaction</th><th scope="col" class="num">p50</th><th scope="col" class="num">p95</th><th scope="col" class="num">Apdex</th><th scope="col">p95 over 14 days</th></tr></thead>
+              <tbody id="perf-body"></tbody>
+            </table></div>
+            <div class="trace" id="trace"></div>
+          </div>
+        </section>
+        <footer class="foot" data-d27-region="footer"><nav data-d27-object="legal" aria-label="Legal"><a href="index.html">Nightjar sample site</a> · <a href="#main">Privacy</a> · <a href="#main">Terms</a></nav><p>All data here is sample data.</p></footer>
+      </main>
+
+      <aside class="detail" id="detail" aria-label="Issue detail" tabindex="-1"></aside>
+    </div>
+  </div>
+</div>
+
+<dialog id="help" aria-labelledby="help-h">
+  <form method="dialog">
+    <h2 id="help-h">Keyboard shortcuts</h2>
+    <dl class="keys">
+      <div><dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Next, previous issue</dd></div>
+      <div><dt><kbd>Enter</kbd></dt><dd>Open the selected issue</dd></div>
+      <div><dt><kbd>e</kbd></dt><dd>Resolve or reopen the selected issue</dd></div>
+      <div><dt><kbd>/</kbd></dt><dd>Search issues</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Close the sheet or this help</dd></div>
+      <div><dt><kbd>?</kbd></dt><dd>Show this help</dd></div>
+    </dl>
+    <button class="btn btn--sm btn--primary" value="close" autofocus>Close</button>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
