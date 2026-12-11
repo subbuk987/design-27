@@ -70,6 +70,15 @@ const run = (script, args, opts = {}) => spawnSync(process.execPath, [script, ..
 const ruleSet = (j) => new Set((j?.findings || []).map((f) => f.rule));
 const tmp = (prefix) => fs.mkdtempSync(path.join(os.tmpdir(), prefix));
 
+// A gitignored fixture passes here but is missing in a clean clone (CI); fail before the push.
+{
+  const g = spawnSync("git", ["ls-files", "--others", "--ignored", "--exclude-standard", "--directory", "evals"], { cwd: root, encoding: "utf8" });
+  const junk = /(^|\/)(\.DS_Store|\._[^/]*|[^/]*\.swp|[^/]*~)$/;
+  const ignored = g.status === 0 ? g.stdout.split("\n").filter((l) => l && !junk.test(l)).join("\n") : "";
+  assert("Fixtures Tracked: no file under evals/ is hidden by .gitignore", ignored === "",
+    g.status === 0 ? (ignored ? `ignored: ${ignored.split("\n").join(", ")}` : "none ignored") : "not a git checkout, skipped");
+}
+
 // Web slop fails with exit 2
 {
   const r = run(checker, [fixtures.slopSaas, "--json"]);
