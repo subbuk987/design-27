@@ -1,6 +1,6 @@
 # Mascot: a static brand mascot
 
-Load this file only when the brief asks for a brand mascot. This file covers a static SVG mark. It does not cover rigging or animation.
+Load this file only when the brief asks for a brand mascot. This file covers a static SVG mark. For a character in showpiece hero art and its motion, also load [art](art.md).
 
 ## 1. Concept: two nouns
 

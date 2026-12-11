@@ -25,6 +25,15 @@ export const BRIEF_FIELDS = ["job", "audience", "material", "tone", "category"];
 const SURFACE_CATEGORY = { pitch: "landing", desk: "app", guide: "docs", stage: "portfolio" };
 const EMOTIONS = new Set(["calm", "focused", "trust", "inviting", "playful", "awe", "energetic", "urgent"]);
 const MAX_FIELD = 200;
+export const EXPRESSIONS = ["restrained", "showpiece"];
+// Words that ask for art and motion beyond the restrained default.
+const SHOWPIECE_RE = /\b(?:art|artwork|artful|illustrat\w*|animat\w*|playful|whimsical|creativ\w*|wow|showpiece|delight\w*|cinematic|immersive|expressive)\b/i;
+
+/** "showpiece" when the user asks for art or motion (or says so with --expression), else "restrained". */
+export function expressionOf(text, flag = null) {
+  if (flag) return flag;
+  return SHOWPIECE_RE.test(String(text || "")) ? "showpiece" : "restrained";
+}
 
 /** Read a brief (a file, or <cwd>/.design27/brief.json). A v5 brief gets the new fields filled from what it has. */
 export function readBrief(target = process.cwd()) {
@@ -40,18 +49,21 @@ export function readBrief(target = process.cwd()) {
     material: str(b.material),
     tone: str(b.tone) || str(b.emotion?.target),
     category: str(b.category) || SURFACE_CATEGORY[b.surfaceMode] || "landing",
+    expression: EXPRESSIONS.includes(b.expression) ? b.expression : "restrained",
   };
 }
 
 const USAGE = `Design 27 brief: deal a world and record the intake
 Usage: d27 brief [--job "<what the page must do>"] [--audience "<who>"] [--material "<real assets you have>"]
                  [--tone <word>] [--category <saas|shop|docs|portfolio|...>] [--seed <s>]
-                 [--metaphor "<one sentence>"] [--terms "<a>, <b>, <c>"] [--yes]
+                 [--metaphor "<one sentence>"] [--terms "<a>, <b>, <c>"] [--expression restrained|showpiece] [--yes]
                  [v5 flags: --prompt-file <path> --surface pitch|desk|guide|stage --emotion <target> --idea --campaign --no-save]
   Writes .design27/brief.json (or --out <file>). Refuses to replace a different file without --yes.
   With intake flags, also runs the concept step: excludes the category default and its opposite, rolls a world
   (seeded, offline, avoids the last 5 rolls in .design27/history.json) and writes brief.json.concept.
   --metaphor/--terms alone update the concept of the existing brief without a new roll.
+  --expression: showpiece adds hero art and choreographed motion (references/art.md). Without it, the brief
+  text decides: art, illustration, animation, playful, creative or wow mean showpiece.
   With none of --job/--audience/--material/--tone/--category, runs the v5 brief exactly as before.`;
 
 const clean = (v) => String(v).replace(/[\u0000-\u001f\u007f\u2028\u2029]+/g, " ").trim();
@@ -63,13 +75,14 @@ export async function run(args) {
   }
   const isNew = (a) => BRIEF_FIELDS.includes(a.split("=")[0].slice(2));
   const isConcept = (a) => /^--(metaphor|terms)(=|$)/.test(a);
-  if (!args.some(isNew) && args.some(isConcept)) return updateConcept(args);
-  if (!args.some(isNew)) {
+  const isExpression = (a) => /^--expression(=|$)/.test(a);
+  if (!args.some(isNew) && !args.some(isExpression) && args.some(isConcept)) return updateConcept(args);
+  if (!args.some(isNew) && !args.some(isExpression)) {
     return spawnSync(process.execPath, [LEGACY, ...args], { stdio: "inherit" }).status ?? 1;
   }
 
   const fields = {};
-  let out = null, yes = false, seed = null, metaphor = null, terms = null;
+  let out = null, yes = false, seed = null, metaphor = null, terms = null, expression = null;
   const legacy = [];
   for (let i = 0; i < args.length; i++) {
     const a = args[i];
@@ -81,6 +94,7 @@ export async function run(args) {
     else if (flag === "--seed") seed = clean(takeValue() ?? "");
     else if (flag === "--metaphor") metaphor = takeValue();
     else if (flag === "--terms") terms = takeValue();
+    else if (flag === "--expression") expression = String(takeValue() ?? "").toLowerCase();
     else if (isNew(a)) {
       const v = takeValue();
       if (v === undefined) { console.error(`${flag} needs a value.`); return 3; }
@@ -98,6 +112,7 @@ export async function run(args) {
     if (metaphor !== null) metaphor = parseMetaphor(metaphor);
     if (terms !== null) terms = parseTerms(terms);
   } catch (err) { console.error(err.message); return 3; }
+  if (expression !== null && !EXPRESSIONS.includes(expression)) { console.error(`--expression must be one of: ${EXPRESSIONS.join(", ")}.`); return 3; }
   if (seed !== null && !/^[\w.-]{1,64}$/.test(seed)) { console.error("--seed must be 1 to 64 letters, digits, '.', '_' or '-'."); return 3; }
   const hasPrompt = legacy.some((a) => /^--prompt(?:-file)?(?:=|$)/.test(a));
   if (!hasPrompt) legacy.push("--prompt", [fields.job, fields.audience, fields.material, fields.category].filter(Boolean).join(" ") || "default-brief");
@@ -136,6 +151,7 @@ export async function run(args) {
     material: fields.material || "",
     tone: fields.tone || contract.emotion?.target || "",
     category,
+    expression: expressionOf([fields.job, fields.audience, fields.material, fields.tone, promptOf(legacy)].join(" "), expression),
     concept,
   };
   const file = projectPath(out || path.join(designDir(process.cwd()), "brief.json"));
@@ -156,13 +172,22 @@ export async function run(args) {
   console.log(`excluded default: ${concept.excluded.default}`);
   console.log(`excluded opposite: ${concept.excluded.opposite}`);
   console.log(`metaphor (${concept.source}): ${concept.metaphor}`);
-  console.log(`world: ${brief.primary?.slug} (alternate ${brief.alternate?.slug}) | category: ${brief.category} | tone: ${brief.tone} | surface: ${brief.surfaceMode}`);
+  console.log(`world: ${brief.primary?.slug} (alternate ${brief.alternate?.slug}) | category: ${brief.category} | tone: ${brief.tone} | surface: ${brief.surfaceMode} | expression: ${brief.expression}`);
+  if (brief.expression === "showpiece") console.log("showpiece: load references/art.md before figure, page and animate");
   console.log(formatReceipt({
     made: [`${rel} (${state})`],
     checks: [`world contrast floor ${contract.verifiedContrast?.floorMet ? "met" : "not met"}`, conceptReceipt(concept)],
     next: concept.source === "draft" ? `finish ${path.join(path.relative(process.cwd(), path.dirname(file)) || ".", "concept-prompt.md")}, then /design27 palette` : "/design27 palette",
   }));
   return 0;
+}
+
+/** The brief text from --prompt or --prompt-file. Call it only after d27-brief has accepted the file and its size. */
+function promptOf(legacy) {
+  const at = (f) => { const i = legacy.findIndex((a) => a === f || a.startsWith(`${f}=`)); return i === -1 ? null : legacy[i].includes("=") ? legacy[i].slice(f.length + 1) : legacy[i + 1]; };
+  const file = at("--prompt-file");
+  if (file && file !== "-") try { return fs.readFileSync(file, "utf8").slice(0, 8192); } catch { return ""; }
+  return at("--prompt") || "";
 }
 
 /** Re-run the v5 deal with the rolled world forced through --campaign, so tokens and contrast match the pick. */

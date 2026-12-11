@@ -635,12 +635,13 @@ const canRender = Boolean(doctor?.chromeCdp?.available);
   const desc = fm.match(/^description:\s*(?:>-?\s*\n)?([\s\S]*?)(?=\r?\n[a-z_-]+:|$)/m)?.[1]?.trim() || "";
   if (!desc) problems.push("SKILL.md front-matter description missing");
   else if (Buffer.byteLength(desc) > 400) problems.push(`description ${Buffer.byteLength(desc)} > 400`);
-  const refBudgets = { pages: 10240, apps: 7168, interaction: 6144, worlds: 5120, review: 3584, words: 3584, mascot: 3584, stacks: 3584, moves: 2048 };
+  const refBudgets = { pages: 10240, apps: 7168, interaction: 6144, worlds: 5120, review: 3584, words: 3584, mascot: 3584, stacks: 3584, moves: 2048, art: 5120 };
   for (const [name, max] of Object.entries(refBudgets)) within(`references/${name}.md`, max);
   const sets = {
     Pitch: [["SKILL.md", "references/pages.md", "references/worlds.md", "references/words.md"], 25600],
     Desk: [["SKILL.md", "references/apps.md", "references/interaction.md"], 20480],
     read: [["SKILL.md", "references/review.md"], 10240],
+    Showpiece: [["SKILL.md", "references/pages.md", "references/words.md", "references/art.md"], 25600],
   };
   const setBytes = {};
   for (const [name, [files, max]] of Object.entries(sets)) {

@@ -30,6 +30,7 @@ Ask at most 5 short questions in one message. If the user says "go ahead", infer
 
 3. The command says what it will write, then writes `.design27/brief.json`. It refuses to replace a different brief. Add `--yes` only when the user agrees to replace it.
 4. Read the receipt. Use the dealt world as the seed for `palette` and `type`.
+5. Read `expression` in the receipt. `showpiece` means the user asked for art, illustration, animation, play or "wow": load `references/art.md` before `figure`, `page` and `animate`. Set it yourself with `--expression showpiece` or `--expression restrained`.
 
 ## Concept
 

@@ -51,10 +51,10 @@ Load only `commands/<verb>.md` for the verb in use. No verb: run the CLI bare an
 **Show**
 - `variants`: 3 surface options side by side; `pick <n>` keeps one.
 - `check`: numbered findings with fixes and a receipt.
-- `compare`: two targets side by side with metric diffs.
-- `review`: a fresh reviewer scores renders; keep the best.
+- `compare`: two targets side by side, metric diffs.
+- `review`: a fresh reviewer scores renders.
 
-Modifiers: `again` (new seed), `+ check`, `fix all` / `fix 1, 3`, `pick <n>`. Every command says what it will write, needs `--yes` to replace a user file, and ends with a 3-line receipt.
+Modifiers: `again` (new seed), `+ check`, `fix all` / `fix 1, 3`, `pick <n>`. Every command needs `--yes` to replace a user file and ends with a 3-line receipt.
 
 ## The Hard Line
 (H) HARD, (S) SOFT. Both bind.
@@ -76,11 +76,11 @@ Modifiers: `again` (new seed), `+ check`, `fix all` / `fix 1, 3`, `pick <n>`. Ev
 | **Guide** (docs, long reading) | Measure, navigation, calm chrome | [pages](references/pages.md) + [words](references/words.md) |
 | **Stage** (portfolio, campaign) | One strong idea, scale, a world | [pages](references/pages.md) + [interaction](references/interaction.md) |
 
-Only load [worlds](references/worlds.md) to override a seed, [mascot](references/mascot.md) for a mascot, [stacks](references/stacks.md) for a framework, [review](references/review.md) for review.
+Only load [worlds](references/worlds.md) to override a seed, [mascot](references/mascot.md) for a mascot, [stacks](references/stacks.md) for a framework, [review](references/review.md) for review, [art](references/art.md) for a `showpiece` brief.
 
 ## Flow
 1. `brief` (concept), colour strategy, needed parts, then `page`. Concept terms go in the H1, 3+ section heads, CTA, demo labels (`concept-carry`).
-   Pitch: score 3 directions (`commands/page.md`), log one line, build the top one on a `figure --kind demo` hero, fill every slot. Autonomous: do it yourself.
+   Pitch: score 3 directions (`commands/page.md`), log one line, build the top one on a `figure --kind demo` hero (showpiece: in hero art), fill every slot.
 2. `check <path> --quick` after each file (or `hook --print`); at the end `check <path> --full --brief .design27/brief.json`. Apply each `fix` and `suggestedColor`, at most 2 rounds.
 3. `review <page>` via a fresh subagent, else `review: unverified`; keep the best (`--deep`: 2 cycles).
 

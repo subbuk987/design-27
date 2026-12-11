@@ -83,12 +83,12 @@ Put the headline, a one-line deck, the main visual and the main action in the fi
 | **Masthead** | Masthead rule, 8-column lead, 4-column index | Magazines, docs portals |
 
 Hero rules:
-- **Proof on screen.** Show the one claim as a thing the visitor can measure or toggle. Examples: a "Bytes sent outside: 0" counter, a raw-log vs grouped toggle, a build timer that stops at 1.8 s.
+- **Proof on screen.** Show the one claim as a thing the visitor can measure or toggle. Examples: a "Bytes sent outside: 0" counter, a raw-log vs grouped toggle.
 - **No locked hero** (`no-vh-locked-hero` S): never lock the hero to `100vh`, `dvh` or `svh`. Size it by its content. Show the top edge of the next section above the fold.
 - Use 1 main action and 1 quiet second action at most.
 - No logo rows or 4-stat boxes in the hero unless the user asks.
-- Pitch centrepiece: `figure --kind demo`, a working product slice in the world's tokens, labelled sample data. Stage and Guide: real media, big type or a precise diagram. Figures go to secondary slots.
-- Never use fake dashboard mockups, gradient blobs or hand-drawn clip-art (`no-freehand-svg-clipart`, `no-purple-slop-gradient`).
+- Pitch centrepiece: `figure --kind demo`, a working product slice in the world's tokens, labelled sample data. Showpiece briefs stage it inside hero art ([art](art.md)). Stage and Guide: real media, big type or a precise diagram.
+- Never use fake dashboard mockups, gradient blobs or unlayered clip-art (`no-freehand-svg-clipart`, `no-purple-slop-gradient`).
 
 **The eyebrow rule** (`no-eyebrow-spam`): one small tracked-caps label on a page is fine. Three or more is spam. On inner sections, lead with a clear h2. Use an inline number beside the title, or a rule and a size jump.
 

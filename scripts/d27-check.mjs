@@ -1106,6 +1106,17 @@ export async function runCheck(rawArgs = [], io = { stdout: process.stdout, stde
             }, directives);
           }
 
+          // WCAG 2.2.2: a loop that never ends needs a stop for people who never set reduced motion.
+          const loopsForever = /\banimation(?:-iteration-count)?\s*:[^;{}]*\binfinite\b/i.test(codeOnly);
+          const canPause = /animation-play-state\s*:\s*paused/i.test(codeOnly + linkedCss) || /\bdata-d27-pause\b/i.test(content);
+          if (loopsForever && !canPause) {
+            recordFinding({
+              file: rel, line: 1, tier: "SOFT", rule: "infinite-animation-needs-pause",
+              message: "A CSS animation loops forever (`infinite`) and the page has no way to pause it (WCAG 2.2.2).",
+              fix: "Add a pause button that sets `animation-play-state: paused` (mark it `data-d27-pause`), or stop the loop after 5 s. A loading spinner may waive this.",
+            }, directives);
+          }
+
           const hasInteractive = /<(?:button|a|input|select)\b/i.test(content);
           const hasFocusVisible = /:focus-visible[^{]{0,200}\{[^}]{0,400}(?:outline(?:-color|-style|-width)?\s*:(?!\s*(?:none|0)\b)|box-shadow\s*:(?!\s*none\b))/i.test(codeOnly + linkedCss);
           const removesFocus = /:focus(?!-within)[^{]{0,200}\{[^}]{0,400}outline(?:-style|-width)?\s*:\s*(?:none|0)\b/i.test(codeOnly);

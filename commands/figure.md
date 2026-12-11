@@ -35,6 +35,8 @@ brief.json.concept ──> figure --kind demo ──> .design27/demo/ ──> pa
 4. Run `npx design27 page`. On a Pitch page, the skeleton puts the demo in the hero. It moves any Cutfold figure to a section break below the proof.
 5. Write the demo slots in the page (`demo-frame` and one per state). Use the product's own nouns and the concept terms. Use sample numbers that a real user of the product would see.
 6. Keep the "Sample data" label visible. Do not remove it.
+7. Size the frame's `aspect-ratio` to the tallest state. Give short states more rows or bigger type, so no state leaves an empty part of the panel.
+8. Showpiece brief (`brief.json.expression` is `showpiece`): draw hero art and put the demo inside the scene. Follow `references/art.md`. Cutfold figures still go to section breaks.
 
 The command checks these rules before it writes (`validateDemo` in `scripts/lib/demo-hero.mjs`):
 
